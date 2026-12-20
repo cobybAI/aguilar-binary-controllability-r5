@@ -1,17 +1,65 @@
-# Unconditional Five-Factor Binary Controllability (Aguilar Conjecture for r <= 5) & General-r Mechanisms
+# Aguilar's Binary Controllability Conjecture: The Five-Factor Case
 
-This repository contains the complete, kernel-verified Lean 4 (`v4.20.0` + Mathlib) formalization of:
-1. **Unconditional Five-Factor Binary Controllability (`Aguilar.FiveFactorTheorem.aguilar_five_factors_controllable`)**:
-   Every connected simple graph whose adjacency characteristic polynomial has at most five irreducible rational factors (`r <= 5`) is binary controllable. Matches the exact subspace-level interface of `aguilar_four_factors_controllable` with zero auxiliary hypotheses.
-2. **Exhaustive 35-Tuple Regime C Audit**:
-   All 35 unordered twin-free tier combinations (`t = 0`) are eliminated unconditionally across `NoTwinR5`, `NoTwinR5Family2G`, `NoTwinR5Star`, and `NoTwinR5Family1` (with `NoTwinR5Family1A` and `NoTwinR5Family1B`), alongside Regimes A (`DoubleTwinR5`) and B (`SingleTwinR5`).
-3. **General-r Mechanisms (`Aguilar.HigherFactorMechanisms`)**:
-   - `twin_eigenvalue_zero_or_neg_one`: Global spectral cap `lambda in {0, -1}` (at most 2 twin factors for arbitrary `r`).
-   - `equal_mag_eigenvalue_int_range`, `tierA_eigenvalue_in_four_ints`, `odd_unbalanced_eigenvalue_even`: Global integer eigenvalue range and odd-support parity obstruction (`lambda in 2Z` for `(2k+1, k)` eigenvectors; at most 4 Twin/Tier A factors for arbitrary `r`).
-   - `arbitrary_r_kraft_controllable`: Sharp arbitrary-`r` Spectral Kraft theorem with common-zero bonus.
-   - `common_support_vertex_controllable`, `boolean_mobius_nonvanishing_controllable`: Boolean polynomial Möbius / permanent non-vanishing criteria bypassing hyperplane density estimates.
+## Main Result
 
-## Verification & Axiom Audit
-- **24 Lean 4 modules**, 20,700+ lines of code, **0 `sorry`**, **0 `admit`**, **0 `native_decide`**, **0 custom axioms**.
-- `#print axioms AguilarBinaryControllability.aguilar_five_factors_controllable` reports exclusively `[propext, Classical.choice, Quot.sound]` (see `BUILD_AND_AXIOM_AUDIT.log`).
-- Run `python3 verify_aguilar_r5.py` for the 100% exhaustive, zero-sampling combinatorial verification suite.
+Every connected simple graph with simple spectrum whose adjacency characteristic polynomial has at most five distinct irreducible factors over the rational numbers is binary controllable.
+
+This establishes a restricted case of Aguilar's binary controllability conjecture.
+
+## Contributions
+
+- Binary controllability for r ≤ 5.
+- Exhaustive elimination of 35 twin-free tier combinations.
+- Additional structural results for arbitrary r.
+- Kernel-verified Lean 4 formalization of the subspace-level theorem.
+- Independent AI mathematical audit and computational checks.
+
+## Formal Verification
+
+- Lean 4.20.0 and Mathlib
+- 25 Lean modules
+- Over 20,700 lines of formal proof code
+- Zero sorry
+- Zero admit
+- Zero native_decide
+- Zero custom axioms
+
+The formal proofs depend exclusively on the standard axioms propext, Classical.choice, and Quot.sound.
+
+The subspace-level theorem is formally verified. The reduction from this theorem to graph-level binary controllability is proved in the manuscript.
+
+## Research Materials
+
+- [Research paper](main.pdf)
+- [LaTeX source](main.tex)
+- [Unified theorem](AtMostFiveFactors.lean)
+- [Five-factor theorem](FiveFactorTheorem.lean)
+- [Mathematical audit](AUDIT_REPORT.md)
+- [Originality review](ORIGINALITY.md)
+- [Build and axiom audit](BUILD_AND_AXIOM_AUDIT.log)
+- [Reproduction report](REPRODUCTION.md)
+- [Revision history](CHANGES.md)
+
+## Attribution
+
+- Gemini: Original mathematical results and Lean formalization.
+- Claude: Independent AI audit, theorem corrections, unified formalization, and revised manuscript.
+- CobybAI: Research coordination and repository maintenance.
+
+## Research Status
+
+December 2026.
+
+AI-generated research preprint. Not peer reviewed.
+
+The unrestricted Aguilar conjecture remains open.
+
+## Reproducibility
+
+The original release package successfully compiled with Lean 4.20.0 and Mathlib.
+
+This repository currently uses a flat file structure. Reproducing the original build requires restoring the module directory structure.
+
+## License
+
+See LICENSE and LICENSE-paper.
