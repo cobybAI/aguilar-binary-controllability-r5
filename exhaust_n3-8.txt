@@ -1,0 +1,7 @@
+3 {'graphs': 2, 'simple': 1, 'needs_other_b': 1, 'repeated': 1} r-dist of non-1-controllable simple-spectrum graphs: {2: 1}
+4 {'graphs': 6, 'repeated': 3, 'simple': 3, 'needs_other_b': 3} r-dist of non-1-controllable simple-spectrum graphs: {2: 2, 3: 1}
+5 {'graphs': 21, 'repeated': 10, 'simple': 11, 'needs_other_b': 11} r-dist of non-1-controllable simple-spectrum graphs: {2: 5, 3: 5, 4: 1}
+6 {'graphs': 112, 'repeated': 58, 'simple': 54, 'needs_other_b': 46, 'ones_ok': 8} r-dist of non-1-controllable simple-spectrum graphs: {2: 17, 3: 20, 4: 7, 5: 2}
+7 {'graphs': 853, 'repeated': 314, 'simple': 539, 'needs_other_b': 454, 'ones_ok': 85} r-dist of non-1-controllable simple-spectrum graphs: {2: 212, 3: 156, 4: 78, 5: 8}
+8 {'graphs': 11117, 'repeated': 3798, 'simple': 7319, 'needs_other_b': 5044, 'ones_ok': 2275} r-dist of non-1-controllable simple-spectrum graphs: {2: 2525, 3: 1845, 4: 565, 5: 101, 6: 8}
+(no NUMERIC FAIL / EXACT FAIL lines for any n)

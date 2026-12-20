@@ -1,0 +1,78 @@
+ℹ [2828/2840] Replayed Aguilar.SubspaceCube
+info: /tmp/leanproj/Aguilar/SubspaceCube.lean:176:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/SubspaceCube.lean:177:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/SubspaceCube.lean:178:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2829/2840] Replayed Aguilar.HyperplaneCover
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:807:0: 'AguilarBinaryControllability.two_affine_hyperplane_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:808:0: 'AguilarBinaryControllability.two_affine_hyperplane_support_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:809:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:810:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:811:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:812:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2830/2840] Built Mathlib.Data.Finset.Slice
+✔ [2832/2840] Built Mathlib.Combinatorics.Enumerative.DoubleCounting
+✔ [2833/2840] Built Mathlib.Order.Grade
+✔ [2834/2840] Built Mathlib.Data.Finset.Grade
+✔ [2835/2840] Built Mathlib.Data.Set.Sups
+✔ [2836/2840] Built Mathlib.Data.Finset.Sups
+✔ [2837/2840] Built Mathlib.Combinatorics.SetFamily.Shadow
+✔ [2838/2840] Built Mathlib.Combinatorics.SetFamily.LYM
+ℹ [2839/2840] Built Aguilar.LittlewoodOffordOverlap
+info: /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean:1867:0: 'AguilarBinaryControllability.card_hyperplane_eq_subset_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean:1868:0: 'AguilarBinaryControllability.card_subset_sum_zero_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean:1869:0: 'AguilarBinaryControllability.choose_middle_le_five_sixteenths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean:1870:0: 'AguilarBinaryControllability.littlewood_offord_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean:1871:0: 'AguilarBinaryControllability.orthogonal_overlap_ge_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean:1872:0: 'AguilarBinaryControllability.no_twin_three_hyperplane_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2840/2840] Built Aguilar.MainTheorem
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:535:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:536:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:537:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:538:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:539:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:540:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:541:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:542:0: 'AguilarBinaryControllability.littlewood_offord_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:543:0: 'AguilarBinaryControllability.orthogonal_overlap_ge_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:544:0: 'AguilarBinaryControllability.no_twin_three_hyperplane_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:545:0: 'AguilarBinaryControllability.exists_eigenvector_of_symm_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:548:0: 'AguilarBinaryControllability.aguilar_three_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:549:0: 'AguilarBinaryControllability.aguilar_four_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/MainTheorem.lean:550:0: 'AguilarBinaryControllability.linear_algebraic_barrier_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

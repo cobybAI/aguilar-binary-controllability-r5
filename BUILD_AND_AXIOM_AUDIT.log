@@ -1,0 +1,181 @@
+@AguilarBinaryControllability.aguilar_five_factors_controllable : ∀ {n : ℕ} {A : Fin n → Fin n → ℝ},
+  AguilarBinaryControllability.IsSimpleAdj A →
+    ∀ {v1 : Fin n → ℝ},
+      (∀ (x : Fin n), 0 < v1 x) →
+        ∀ (W2 W3 W4 W5 : Submodule ℝ (Fin n → ℝ)),
+          (∃ w2 ∈ W2, w2 ≠ 0) →
+            (∃ w3 ∈ W3, w3 ≠ 0) →
+              (∃ w4 ∈ W4, w4 ≠ 0) →
+                (∃ w5 ∈ W5, w5 ≠ 0) →
+                  (∀ w ∈ W2, AguilarBinaryControllability.matVec A w ∈ W2) →
+                    (∀ w ∈ W3, AguilarBinaryControllability.matVec A w ∈ W3) →
+                      (∀ w ∈ W4, AguilarBinaryControllability.matVec A w ∈ W4) →
+                        (∀ w ∈ W5, AguilarBinaryControllability.matVec A w ∈ W5) →
+                          (∀ w ∈ W2, AguilarBinaryControllability.dot w v1 = 0) →
+                            (∀ w ∈ W3, AguilarBinaryControllability.dot w v1 = 0) →
+                              (∀ w ∈ W4, AguilarBinaryControllability.dot w v1 = 0) →
+                                (∀ w ∈ W5, AguilarBinaryControllability.dot w v1 = 0) →
+                                  (∀ w2 ∈ W2, ∀ w3 ∈ W3, AguilarBinaryControllability.dot w2 w3 = 0) →
+                                    (∀ w2 ∈ W2, ∀ w4 ∈ W4, AguilarBinaryControllability.dot w2 w4 = 0) →
+                                      (∀ w2 ∈ W2, ∀ w5 ∈ W5, AguilarBinaryControllability.dot w2 w5 = 0) →
+                                        (∀ w3 ∈ W3, ∀ w4 ∈ W4, AguilarBinaryControllability.dot w3 w4 = 0) →
+                                          (∀ w3 ∈ W3, ∀ w5 ∈ W5, AguilarBinaryControllability.dot w3 w5 = 0) →
+                                            (∀ w4 ∈ W4, ∀ w5 ∈ W5, AguilarBinaryControllability.dot w4 w5 = 0) →
+                                              (∀ (lam : ℝ),
+                                                  ∀ w2 ∈ W2,
+                                                    w2 ≠ 0 →
+                                                      AguilarBinaryControllability.matVec A w2 = lam • w2 →
+                                                        ∀ w3 ∈ W3,
+                                                          w3 ≠ 0 →
+                                                            AguilarBinaryControllability.matVec A w3 ≠ lam • w3) →
+                                                (∀ (lam : ℝ),
+                                                    ∀ w2 ∈ W2,
+                                                      w2 ≠ 0 →
+                                                        AguilarBinaryControllability.matVec A w2 = lam • w2 →
+                                                          ∀ w4 ∈ W4,
+                                                            w4 ≠ 0 →
+                                                              AguilarBinaryControllability.matVec A w4 ≠ lam • w4) →
+                                                  (∀ (lam : ℝ),
+                                                      ∀ w2 ∈ W2,
+                                                        w2 ≠ 0 →
+                                                          AguilarBinaryControllability.matVec A w2 = lam • w2 →
+                                                            ∀ w5 ∈ W5,
+                                                              w5 ≠ 0 →
+                                                                AguilarBinaryControllability.matVec A w5 ≠ lam • w5) →
+                                                    (∀ (lam : ℝ),
+                                                        ∀ w3 ∈ W3,
+                                                          w3 ≠ 0 →
+                                                            AguilarBinaryControllability.matVec A w3 = lam • w3 →
+                                                              ∀ w4 ∈ W4,
+                                                                w4 ≠ 0 →
+                                                                  AguilarBinaryControllability.matVec A w4 ≠ lam • w4) →
+                                                      (∀ (lam : ℝ),
+                                                          ∀ w3 ∈ W3,
+                                                            w3 ≠ 0 →
+                                                              AguilarBinaryControllability.matVec A w3 = lam • w3 →
+                                                                ∀ w5 ∈ W5,
+                                                                  w5 ≠ 0 →
+                                                                    AguilarBinaryControllability.matVec A w5 ≠
+                                                                      lam • w5) →
+                                                        (∀ (lam : ℝ),
+                                                            ∀ w4 ∈ W4,
+                                                              w4 ≠ 0 →
+                                                                AguilarBinaryControllability.matVec A w4 = lam • w4 →
+                                                                  ∀ w5 ∈ W5,
+                                                                    w5 ≠ 0 →
+                                                                      AguilarBinaryControllability.matVec A w5 ≠
+                                                                        lam • w5) →
+                                                          ∃ b ∈ AguilarBinaryControllability.boolCubeOn (Fin n),
+                                                            b ≠ 0 ∧
+                                                              0 < AguilarBinaryControllability.dot b v1 ∧
+                                                                (∃ w2 ∈ W2, AguilarBinaryControllability.dot b w2 ≠ 0) ∧
+                                                                  (∃ w3 ∈ W3,
+                                                                      AguilarBinaryControllability.dot b w3 ≠ 0) ∧
+                                                                    (∃ w4 ∈ W4,
+                                                                        AguilarBinaryControllability.dot b w4 ≠ 0) ∧
+                                                                      ∃ w5 ∈ W5,
+                                                                        AguilarBinaryControllability.dot b w5 ≠ 0
+@AguilarBinaryControllability.aguilar_five_factors_eigenvectors_controllable : ∀ {n : ℕ} {A : Fin n → Fin n → ℝ},
+  AguilarBinaryControllability.IsSimpleAdj A →
+    ∀ {v1 v2 v3 v4 v5 : Fin n → ℝ},
+      (∀ (i : Fin n), 0 < v1 i) →
+        v2 ≠ 0 →
+          v3 ≠ 0 →
+            v4 ≠ 0 →
+              v5 ≠ 0 →
+                AguilarBinaryControllability.dot v2 v1 = 0 →
+                  AguilarBinaryControllability.dot v3 v1 = 0 →
+                    AguilarBinaryControllability.dot v4 v1 = 0 →
+                      AguilarBinaryControllability.dot v5 v1 = 0 →
+                        AguilarBinaryControllability.dot v2 v3 = 0 →
+                          AguilarBinaryControllability.dot v2 v4 = 0 →
+                            AguilarBinaryControllability.dot v2 v5 = 0 →
+                              AguilarBinaryControllability.dot v3 v4 = 0 →
+                                AguilarBinaryControllability.dot v3 v5 = 0 →
+                                  AguilarBinaryControllability.dot v4 v5 = 0 →
+                                    ∀ {lam2 lam3 lam4 lam5 : ℝ},
+                                      AguilarBinaryControllability.matVec A v2 = lam2 • v2 →
+                                        AguilarBinaryControllability.matVec A v3 = lam3 • v3 →
+                                          AguilarBinaryControllability.matVec A v4 = lam4 • v4 →
+                                            AguilarBinaryControllability.matVec A v5 = lam5 • v5 →
+                                              lam2 ≠ lam3 →
+                                                lam2 ≠ lam4 →
+                                                  lam2 ≠ lam5 →
+                                                    lam3 ≠ lam4 →
+                                                      lam3 ≠ lam5 →
+                                                        lam4 ≠ lam5 →
+                                                          ∃ b ∈ AguilarBinaryControllability.boolCubeOn (Fin n),
+                                                            b ≠ 0 ∧
+                                                              0 < AguilarBinaryControllability.dot b v1 ∧
+                                                                AguilarBinaryControllability.dot b v2 ≠ 0 ∧
+                                                                  AguilarBinaryControllability.dot b v3 ≠ 0 ∧
+                                                                    AguilarBinaryControllability.dot b v4 ≠ 0 ∧
+                                                                      AguilarBinaryControllability.dot b v5 ≠ 0
+'AguilarBinaryControllability.aguilar_five_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_five_factors_eigenvectors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== SORRY / ADMIT / AXIOM / NATIVE_DECIDE CHECK ===
+=== MODULE LIST & LINE COUNTS ===
+    715 Aguilar/DoubleTwinR5.lean
+    809 Aguilar/EqualMagSlice.lean
+    487 Aguilar/FiveFactorTheorem.lean
+    814 Aguilar/HyperplaneCover.lean
+   1874 Aguilar/LittlewoodOffordOverlap.lean
+    552 Aguilar/MainTheorem.lean
+    825 Aguilar/NoTwinR5.lean
+   2342 Aguilar/NoTwinR5Family1.lean
+    884 Aguilar/NoTwinR5Family1A.lean
+   1511 Aguilar/NoTwinR5Family1B.lean
+    391 Aguilar/NoTwinR5Family2A.lean
+    624 Aguilar/NoTwinR5Family2B.lean
+    495 Aguilar/NoTwinR5Family2C.lean
+    941 Aguilar/NoTwinR5Family2D.lean
+    444 Aguilar/NoTwinR5Family2E.lean
+    563 Aguilar/NoTwinR5Family2ECert.lean
+   1234 Aguilar/NoTwinR5Family2F.lean
+   1873 Aguilar/NoTwinR5Family2G.lean
+    967 Aguilar/NoTwinR5Part2.lean
+    162 Aguilar/NoTwinR5Star.lean
+   1236 Aguilar/SingleTwinR5.lean
+    378 Aguilar/SpectralKraft.lean
+    180 Aguilar/SubspaceCube.lean
+  20301 total
+-rw-r--r-- 1 spark spark 3.1M Dec 17 20:21 .lake/build/lib/lean/Aguilar/DoubleTwinR5.olean
+-rw-r--r-- 1 spark spark 2.4M Dec 17 20:27 .lake/build/lib/lean/Aguilar/EqualMagSlice.olean
+-rw-r--r-- 1 spark spark 1.2M Dec 18 03:13 .lake/build/lib/lean/Aguilar/FiveFactorTheorem.olean
+-rw-r--r-- 1 spark spark 2.0M Dec 17 20:08 .lake/build/lib/lean/Aguilar/HyperplaneCover.olean
+-rw-r--r-- 1 spark spark 5.8M Dec 17 20:13 .lake/build/lib/lean/Aguilar/LittlewoodOffordOverlap.olean
+-rw-r--r-- 1 spark spark 2.2M Dec 17 20:13 .lake/build/lib/lean/Aguilar/MainTheorem.olean
+-rw-r--r-- 1 spark spark 2.8M Dec 17 21:18 .lake/build/lib/lean/Aguilar/NoTwinR5.olean
+-rw-r--r-- 1 spark spark  30M Dec 18 03:10 .lake/build/lib/lean/Aguilar/NoTwinR5Family1.olean
+-rw-r--r-- 1 spark spark 5.0M Dec 18 02:10 .lake/build/lib/lean/Aguilar/NoTwinR5Family1A.olean
+-rw-r--r-- 1 spark spark 6.2M Dec 18 02:47 .lake/build/lib/lean/Aguilar/NoTwinR5Family1B.olean
+-rw-r--r-- 1 spark spark 1.2M Dec 17 22:59 .lake/build/lib/lean/Aguilar/NoTwinR5Family2A.olean
+-rw-r--r-- 1 spark spark 3.3M Dec 17 23:07 .lake/build/lib/lean/Aguilar/NoTwinR5Family2B.olean
+-rw-r--r-- 1 spark spark 2.9M Dec 17 23:16 .lake/build/lib/lean/Aguilar/NoTwinR5Family2C.olean
+-rw-r--r-- 1 spark spark 3.8M Dec 17 23:22 .lake/build/lib/lean/Aguilar/NoTwinR5Family2D.olean
+-rw-r--r-- 1 spark spark 1.4M Dec 17 23:42 .lake/build/lib/lean/Aguilar/NoTwinR5Family2E.olean
+-rw-r--r-- 1 spark spark 2.3M Dec 17 23:58 .lake/build/lib/lean/Aguilar/NoTwinR5Family2ECert.olean
+-rw-r--r-- 1 spark spark 8.3M Dec 18 00:39 .lake/build/lib/lean/Aguilar/NoTwinR5Family2F.olean
+-rw-r--r-- 1 spark spark 9.9M Dec 18 01:14 .lake/build/lib/lean/Aguilar/NoTwinR5Family2G.olean
+-rw-r--r-- 1 spark spark 4.4M Dec 17 21:37 .lake/build/lib/lean/Aguilar/NoTwinR5Part2.olean
+-rw-r--r-- 1 spark spark 484K Dec 18 01:56 .lake/build/lib/lean/Aguilar/NoTwinR5Star.olean
+-rw-r--r-- 1 spark spark 5.1M Dec 17 20:53 .lake/build/lib/lean/Aguilar/SingleTwinR5.olean
+-rw-r--r-- 1 spark spark 899K Dec 17 20:15 .lake/build/lib/lean/Aguilar/SpectralKraft.olean
+-rw-r--r-- 1 spark spark 516K Dec 17 20:08 .lake/build/lib/lean/Aguilar/SubspaceCube.olean
+'AguilarBinaryControllability.twin_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.equal_mag_eigenvalue_int_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.tierA_eigenvalue_in_four_ints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.odd_unbalanced_eigenvalue_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.arbitrary_r_kraft_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.common_support_vertex_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.boolean_mobius_nonvanishing_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

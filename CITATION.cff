@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. It was produced by AI systems; no human author is claimed."
+title: "Binary controllability of graphs whose characteristic polynomial has at most five rational factors"
+type: software
+authors:
+  - name: "Gemini (Google), mathematical discovery and original Lean development"
+  - name: "Claude (Anthropic), independent verification, repairs and manuscript"
+date-released: "2026-12-19"
+version: "1.0.0-rc2"
+license: Apache-2.0
+keywords: [graph controllability, Aguilar conjecture, adjacency matrix, Lean 4, Mathlib, formal verification]
+references:
+  - type: article
+    authors: [{family-names: Aguilar, given-names: "Cesar O."}]
+    title: "Strongly uncontrollable network topologies"
+    journal: "IEEE Transactions on Control of Network Systems"
+    volume: 7
+    issue: 2
+    start: 878
+    end: 886
+    year: 2020
+    doi: "10.1109/TCNS.2019.2951665"

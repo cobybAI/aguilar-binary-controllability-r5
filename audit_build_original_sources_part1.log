@@ -1,0 +1,3179 @@
+✔ [6/202] Built Aesop.Search.Expansion.Simp
+✔ [7/202] Built Mathlib.Tactic.Linter.DirectoryDependency
+✔ [8/202] Built Aesop.RuleSet.Name
+✔ [9/202] Built Aesop.Exception
+✔ [10/202] Built Aesop.Frontend.Basic
+✔ [11/202] Built Aesop.Script.OptimizeSyntax
+✔ [12/202] Built Aesop.Script.GoalWithMVars
+✔ [13/202] Built Aesop.ElabM
+✔ [14/202] Built Aesop.Percent
+✔ [15/202] Built Aesop.Script.Tactic
+✔ [16/202] Built Aesop.Util.Tactic.Unfold
+✔ [17/202] Built Aesop.Nanos
+✔ [18/202] Built Aesop.Rule.Name
+✔ [19/202] Built Aesop.RuleTac.FVarIdSubst
+✔ [20/202] Built Aesop.Forward.LevelIndex
+✔ [21/202] Built Aesop.Util.UnionFind
+✔ [22/202] Built Aesop.Forward.PremiseIndex
+✔ [23/202] Built Aesop.Forward.SlotIndex
+✔ [24/203] Built Aesop.Index.DiscrTreeConfig
+✔ [27/203] Built Batteries.Data.NameSet
+✔ [28/203] Built Aesop.Check
+✔ [29/203] Built Batteries.Util.LibraryNote
+✔ [30/203] Built Aesop.Options.Public
+✔ [31/203] Built Batteries.Tactic.Lint.Basic
+✔ [32/203] Built Batteries.Tactic.Unreachable
+✔ [33/203] Built Batteries.Control.ForInStep.Basic
+✔ [34/203] Built Batteries.Tactic.Init
+✔ [35/203] Built Batteries.Lean.HashSet
+✔ [36/203] Built Batteries.Tactic.SeqFocus
+✔ [37/203] Built Batteries.Lean.PersistentHashMap
+✔ [38/203] Built Batteries.Lean.PersistentHashSet
+✔ [39/203] Built Batteries.Lean.Meta.Expr
+✔ [40/203] Built Batteries.Data.List.Init.Lemmas
+✔ [41/203] Built Batteries.Lean.Meta.Inaccessible
+✔ [42/203] Built Batteries.Lean.MonadBacktrack
+✔ [43/203] Built Batteries.Data.Array.Init.Lemmas
+✔ [44/203] Built Batteries.Lean.Meta.Basic
+✔ [45/203] Built Batteries.Tactic.OpenPrivate
+✔ [46/203] Built Batteries.Data.String.Basic
+✔ [47/203] Built Batteries.Lean.Expr
+✔ [48/203] Built Batteries.CodeAction.Attr
+✔ [49/203] Built Aesop.Constants
+✔ [50/203] Built Aesop.RuleTac.ElabRuleTerm
+✔ [51/205] Built Mathlib.Tactic.Linter.Header
+✔ [52/205] Built Aesop.RuleTac.RuleTerm
+✔ [53/205] Built Aesop.RuleSet.Filter
+✔ [54/205] Built ImportGraph.RequiredModules
+✔ [55/205] Built Aesop.Options.Internal
+✔ [56/205] Built Batteries.Tactic.Lint.TypeClass
+✔ [57/205] Built Aesop.RPINF.Basic
+✔ [58/205] Built Batteries.Control.ForInStep.Lemmas
+✔ [59/205] Built Batteries.Lean.Meta.InstantiateMVars
+✔ [60/205] Built Batteries.Linter.UnreachableTactic
+✔ [61/205] Built Batteries.Lean.Meta.SavedState
+✔ [62/205] Built Batteries.Classes.Order
+✔ [63/205] Built Batteries.Tactic.Lint.Misc
+✔ [64/205] Built Aesop.Script.TacticState
+✔ [65/205] Built Batteries.Tactic.Lint.Simp
+✔ [66/205] Built Aesop.Util.Tactic
+✔ [67/205] Built Batteries.Lean.Meta.UnusedNames
+✔ [68/205] Built Batteries.Tactic.Lint.Frontend
+✔ [69/205] Built Batteries.CodeAction.Basic
+✔ [70/205] Built Mathlib.Tactic.Linter.UnusedTacticExtension
+✔ [71/205] Built Mathlib.Tactic.Linter.OldObtain
+✔ [72/205] Built Mathlib.Tactic.DeclarationNames
+✔ [73/205] Built Aesop.Util.EqualUpToIds
+✔ [74/205] Built Mathlib.Tactic.Linter.Multigoal
+✔ [75/205] Built Mathlib.Tactic.Linter.HashCommandLinter
+✔ [76/205] Built Mathlib.Tactic.Linter.GlobalAttributeIn
+✔ [77/208] Built Mathlib.Tactic.Linter.DocPrime
+✔ [78/210] Built Mathlib.Tactic.Linter.DocString
+✔ [79/210] Built Mathlib.Tactic.Linter.DeprecatedSyntaxLinter
+✔ [80/210] Built Batteries.Lean.NameMapAttribute
+✔ [81/210] Built ImportGraph.Imports
+✔ [82/210] Built Aesop.Options
+✔ [83/210] Built Mathlib.Tactic.Linter.FlexibleLinter
+✔ [84/210] Built Batteries.Tactic.Lint
+✔ [85/213] Built Batteries.CodeAction.Deprecated
+✔ [86/213] Built Mathlib.Tactic.Linter.UnusedTactic
+✔ [87/213] Built Mathlib.Tactic.Linter.Lint
+✔ [88/213] Built Mathlib.Tactic.MinImports
+✔ [89/221] Built Mathlib.Tactic.Linter.Style
+✔ [90/223] Built Mathlib.Init
+✔ [91/225] Built Batteries.Util.ExtendedBinder
+✔ [92/225] Built Mathlib.Tactic.PPWithUniv
+✔ [93/225] Built Batteries.Tactic.Alias
+✔ [94/225] Built Mathlib.Util.AssertExistsExt
+✔ [95/225] Built Mathlib.Data.Nat.Notation
+✔ [96/225] Built Mathlib.Data.Int.Notation
+✔ [97/225] Built Mathlib.Tactic.TypeStar
+✔ [98/225] Built Mathlib.Tactic.Eqns
+✔ [99/225] Built Batteries.Data.BinomialHeap.Basic
+✔ [100/225] Built Mathlib.Tactic.Lemma
+✔ [101/225] Built Mathlib.Tactic.CasesM
+✔ [102/227] Built Mathlib.Tactic.AdaptationNote
+✔ [103/227] Built Mathlib.Control.Combinators
+✔ [104/227] Built Mathlib.Tactic.Attr.Register
+✔ [105/228] Built Mathlib.Tactic.ExtendDoc
+✔ [106/228] Built Mathlib.Tactic.Simproc.ExistsAndEq
+✔ [107/228] Built Batteries.Logic
+✔ [108/228] Built Mathlib.Util.AssertExists
+✔ [109/228] Built Mathlib.Data.Set.Defs
+✔ [110/228] Built Batteries.Data.Array.Basic
+✔ [111/228] Built Mathlib.Tactic.Attr.Core
+✔ [112/228] Built Mathlib.Data.Ordering.Basic
+✔ [113/228] Built Batteries.Data.Array.Merge
+✔ [114/231] Built Batteries.Tactic.Trans
+✔ [115/236] Built Mathlib.Logic.Function.Defs
+✔ [116/236] Built Mathlib.Tactic.Basic
+✔ [117/236] Built Batteries.Lean.Meta.DiscrTree
+✔ [118/236] Built Mathlib.Data.Nat.Init
+✔ [119/236] Built Aesop.Util.UnorderedArraySet
+✔ [120/236] Built Mathlib.Lean.Expr.Basic
+✔ [121/238] Built Batteries.Data.List.Basic
+✔ [122/238] Built Mathlib.Logic.Nontrivial.Defs
+✔ [123/238] Built Mathlib.Control.Basic
+✔ [124/238] Built Mathlib.Tactic.Conv
+✔ [125/238] Built Mathlib.Tactic.Core
+✔ [126/238] Built Batteries.Tactic.PermuteGoals
+✔ [127/238] Built Batteries.Lean.Except
+✔ [128/238] Built Mathlib.Logic.Basic
+✔ [129/248] Built Batteries.Tactic.Exact
+✔ [130/248] Built Batteries.Lean.TagAttribute
+✔ [131/249] Built Aesop.Util.Basic
+✔ [132/249] Built Batteries.Util.ProofWanted
+✔ [133/249] Built Batteries.Lean.AttributeExtra
+✔ [134/249] Built Batteries.Data.List.Lemmas
+✔ [135/249] Built Aesop.Forward.Substitution
+✔ [136/249] Built Aesop.RuleTac.Forward.Basic
+✔ [137/249] Built Aesop.Script.Util
+✔ [138/251] Built Aesop.Script.CtorNames
+✔ [139/251] Built Aesop.Tracing
+✔ [140/251] Built Mathlib.Data.Option.Defs
+✔ [141/253] Built Batteries.Data.List.Count
+✔ [142/253] Built Mathlib.Tactic.SplitIfs
+✔ [143/257] Built Aesop.RulePattern.Cache
+✔ [144/257] Built Batteries.Linter.UnnecessarySeqFocus
+✔ [145/257] Built Mathlib.Logic.Nonempty
+✔ [146/257] Built Mathlib.Logic.ExistsUnique
+✔ [147/257] Built Mathlib.Order.Defs.Unbundled
+✔ [148/257] Built Aesop.Stats.Basic
+✔ [149/257] Built Aesop.Script.Step
+✔ [150/257] Built Aesop.Util.Tactic.Ext
+✔ [151/257] Built Batteries.Data.List.Pairwise
+✔ [152/258] Built Batteries.Linter
+✔ [153/258] Built Mathlib.Logic.Relator
+✔ [154/258] Built Mathlib.Order.Defs.PartialOrder
+✔ [155/258] Built Aesop.Stats.Extension
+✔ [156/258] Built Aesop.BaseM
+✔ [157/258] Built Mathlib.Util.CompileInductive
+✔ [158/258] Built Aesop.Script.SScript
+✔ [159/258] Built Aesop.Script.UScript
+✔ [160/258] Built Batteries.Tactic.Basic
+✔ [161/258] Built Mathlib.Logic.Function.Basic
+✔ [162/263] Built Mathlib.Control.Functor
+✔ [163/263] Built Batteries.Data.List.Perm
+✔ [164/264] Built Aesop.Script.ScriptM
+✔ [165/264] Built Mathlib.Order.Defs.LinearOrder
+✔ [166/264] Built Aesop.Stats.Report
+✔ [167/264] Built Aesop.RPINF
+✔ [168/265] Built Mathlib.Tactic.GCongr.ForwardAttr
+✔ [169/265] Built Aesop.Script.Check
+✔ [170/265] Built Mathlib.Util.WhatsNew
+✔ [171/265] Built Mathlib.Data.List.Monad
+✔ [172/265] Built Aesop.Script.UScriptToSScript
+✔ [173/265] Built Mathlib.Logic.IsEmpty
+✔ [174/265] Built Mathlib.Logic.OpClass
+✔ [175/267] Built Aesop.Script.SpecificTactics
+✔ [176/267] Built Aesop.RulePattern
+✔ [177/267] Built Aesop.RuleTac.GoalDiff
+✔ [178/267] Built Mathlib.Tactic.Inhabit
+✔ [179/267] Built Mathlib.Tactic.ToExpr
+✔ [180/267] Built Aesop.Script.StructureStatic
+✔ [181/270] Built Mathlib.Tactic.Push
+✔ [182/272] Built Aesop.Script.StructureDynamic
+✔ [183/272] Built Mathlib.Logic.Unique
+✔ [184/272] Built Aesop.Forward.RuleInfo
+✔ [185/272] Built Mathlib.Tactic.GCongr.Core
+✔ [186/272] Built Mathlib.Tactic.Simps.NotationClass
+✔ [189/272] Built Mathlib.Tactic.FBinop
+✔ [190/274] Built Aesop.Rule.Forward
+✔ [191/274] Built Mathlib.Tactic.Contrapose
+✔ [192/276] Built Aesop.Script.Main
+✔ [193/276] Built Mathlib.Tactic.GCongr.CoreAttrs
+✔ [194/277] Built Mathlib.Data.SProd
+✔ [195/278] Built Qq.ForLean.ReduceEval
+✔ [196/278] Built Qq.ForLean.ToExpr
+✔ [197/279] Built Qq.Typ
+✔ [198/279] Built Aesop.Forward.Match.Types
+✔ [199/280] Built Mathlib.Data.Nat.Basic
+✔ [200/282] Built Aesop.Index.Basic
+✔ [201/284] Built Mathlib.Data.List.Defs
+✔ [202/284] Built Qq.ForLean.Do
+✔ [203/284] Built Qq.SortLocalDecls
+✔ [204/284] Built Aesop.RuleTac.Basic
+✔ [205/287] Built Aesop.Index.Forward
+✔ [206/287] Built Mathlib.Lean.PrettyPrinter.Delaborator
+✔ [207/287] Built Aesop.Index.RulePattern
+✔ [208/287] Built Mathlib.Tactic.Simps.Basic
+✔ [209/287] Built Aesop.Search.Expansion.Basic
+✔ [210/287] Built Aesop.RuleTac.Preprocess
+✔ [211/287] Built Aesop.RuleTac.Tactic
+✔ [212/287] Built Aesop.RuleTac.Cases
+✔ [213/287] Built Aesop.RuleTac.Apply
+✔ [214/292] Built Aesop.RuleTac.Descr
+✔ [215/292] Built Mathlib.Tactic.Spread
+✔ [216/294] Built Mathlib.Data.Subtype
+✔ [217/296] Built Mathlib.Tactic.SimpRw
+✔ [220/298] Built Plausible.Random
+✔ [221/300] Built Aesop.Rule.Basic
+✔ [222/302] Built Mathlib.Lean.Meta.CongrTheorems
+✔ [223/305] Built Plausible.Gen
+✔ [224/305] Built Qq.Macro
+✔ [225/305] Built Plausible.Attr
+✔ [227/307] Built Aesop.Rule
+✔ [229/307] Built Plausible.Sampleable
+✔ [230/309] Built LeanSearchClient.Basic
+✔ [231/309] Built Qq.Delab
+✔ [232/309] Built Aesop.Tree.UnsafeQueue
+✔ [233/310] Built Mathlib.Tactic.CongrExclamation
+✔ [234/310] Built Aesop.RuleSet.Member
+✔ [235/312] Built Aesop.Forward.Match
+✔ [236/312] Built Mathlib.Tactic.ApplyCongr
+✔ [237/313] Built Qq.MetaM
+✔ [238/313] Built Batteries.Tactic.HelpCmd
+✔ [239/313] Built Plausible.Testable
+✔ [240/314] Built Mathlib.Lean.Meta.Basic
+✔ [241/314] Built Aesop.Builder.Basic
+✔ [242/314] Built LeanSearchClient.Syntax
+✔ [243/314] Built Mathlib.Tactic.Convert
+✔ [244/314] Built Aesop.Tree.Data.ForwardRuleMatches
+✔ [245/314] Built Aesop.RuleTac.Forward
+✔ [246/315] Built Aesop.Index
+✔ [247/315] Built Mathlib.Tactic.ApplyWith
+✔ [248/315] Built Qq.Simp
+✔ [249/316] Built Qq.AssertInstancesCommute
+✔ [250/316] Built Mathlib.Tactic.ByContra
+✔ [251/316] Built Plausible.Functions
+✔ [252/316] Built Plausible.Tactic
+✔ [253/316] Built Mathlib.Tactic.ApplyAt
+✔ [254/316] Built Aesop.Forward.State
+✔ [255/316] Built Aesop.Builder.Unfold
+✔ [256/316] Built Aesop.Builder.Apply
+✔ [257/316] Built Mathlib.Tactic.Cases
+✔ [258/316] Built Aesop.Builder.Forward
+✔ [259/316] Built Aesop.Builder.Tactic
+✔ [260/316] Built Aesop.Builder.NormSimp
+✔ [261/316] Built Aesop.Builder.Constructors
+✔ [262/316] Built Qq.Match
+✔ [263/316] Built Aesop.Builder.Cases
+✔ [264/319] Built Aesop.RuleTac
+✔ [265/319] Built Plausible
+✔ [266/320] Built LeanSearchClient.LoogleSyntax
+✔ [267/320] Built Mathlib.Tactic.Check
+✔ [268/320] Built Mathlib.Util.Tactic
+✔ [269/320] Built Aesop.Builder.Default
+✔ [270/321] Built Qq
+✔ [271/322] Built Mathlib.Tactic.ClearExclamation
+✔ [272/322] Built Mathlib.Tactic.ClearExcept
+✔ [273/322] Built LeanSearchClient
+✔ [274/322] Built Aesop.RuleSet
+✔ [275/322] Built Mathlib.Tactic.Clear_
+✔ [276/322] Built Aesop.Tree.Data
+✔ [277/325] Built Mathlib.Tactic.Coe
+✔ [278/325] Built Mathlib.Tactic.Choose
+✔ [279/325] Built Aesop.Forward.State.ApplyGoalDiff
+✔ [280/325] Built Mathlib.Order.Notation
+✔ [281/326] Built Aesop.Forward.State.Initial
+✔ [282/326] Built Aesop.Frontend.Extension.Init
+✔ [283/326] Built Aesop.Search.Queue.Class
+✔ [284/326] Built Aesop.Tree.Traversal
+✔ [285/327] Built Aesop.Frontend.RuleExpr
+✔ [286/328] Built Mathlib.Tactic.Constructor
+✔ [287/328] Built Mathlib.Tactic.WithoutCDot
+✔ [288/328] Built Aesop.Tree.RunMetaM
+✔ [289/328] Built Aesop.Tree.TreeM
+✔ [290/329] Built Mathlib.Tactic.TermCongr
+✔ [291/329] Built Aesop.Frontend.Extension
+✔ [292/329] Built Aesop.Saturate
+✔ [293/330] Built Mathlib.Tactic.DefEqTransformations
+✔ [294/331] Built Aesop.Tree.State
+✔ [295/331] Built Mathlib.Order.Basic
+✔ [296/331] Built Mathlib.Tactic.DeprecateTo
+✔ [297/331] Built Mathlib.Tactic.ErwQuestion
+✔ [298/331] Built Aesop.Search.SearchM
+✔ [299/331] Built Aesop.Tree.Tracing
+✔ [300/331] Built Aesop.Tree.ExtractScript
+✔ [301/331] Built Aesop.Tree.Free
+✔ [302/331] Built Aesop.Tree.AddRapp
+✔ [303/331] Built Mathlib.Tactic.ExistsI
+✔ [304/331] Built Aesop.Tree.ExtractProof
+✔ [305/331] Built Mathlib.Tactic.CongrM
+✔ [306/332] Built Aesop.Frontend.Attribute
+✔ [307/332] Built Aesop.Frontend.Tactic
+✔ [308/332] Built Aesop.Frontend.Command
+✔ [309/334] Built Aesop.Frontend.Saturate
+✔ [310/334] Built Mathlib.Tactic.ExtractGoal
+✔ [311/334] Built Aesop.Search.RuleSelection
+✔ [312/334] Built Aesop.BuiltinRules.Subst
+✔ [313/334] Built Mathlib.Tactic.FailIfNoProgress
+✔ [314/334] Built Aesop.Tree.Check
+✔ [315/334] Built Aesop.BuiltinRules.Rfl
+✔ [316/334] Built Aesop.BuiltinRules.Split
+✔ [317/334] Built Aesop.BuiltinRules.Intros
+✔ [318/335] Built Aesop.BuiltinRules.Ext
+✔ [319/336] Built Aesop.BuiltinRules.ApplyHyps
+✔ [320/337] Built Aesop.BuiltinRules.DestructProducts
+✔ [321/337] Built Batteries.Util.Cache
+✔ [322/337] Built Aesop.BuiltinRules.Assumption
+✔ [323/338] Built Aesop.Tree
+✔ [324/338] Built Mathlib.Tactic.GuardGoalNums
+✔ [325/338] Built Mathlib.Tactic.GuardHypNums
+✔ [326/341] Built Mathlib.Tactic.Find
+✔ [327/341] Built Mathlib.Tactic.HigherOrder
+✔ [328/342] Built Aesop.BuiltinRules
+✔ [329/342] Built Aesop.Search.Queue
+✔ [330/345] Built Mathlib.Tactic.InferParam
+✔ [331/345] Built Aesop.Search.Expansion.Norm
+✔ [332/347] Built Mathlib.Tactic.GeneralizeProofs
+✔ [333/347] Built Batteries.Data.MLList.Basic
+✔ [334/348] Built Mathlib.Util.TermReduce
+✔ [335/349] Built Mathlib.Tactic.Linter.HaveLetLinter
+✔ [336/351] Built Mathlib.Tactic.Linter.DeprecatedModule
+✔ [337/351] Built Mathlib.Tactic.Lift
+✔ [338/351] Built Mathlib.Tactic.Linter.MinImports
+✔ [339/351] Built Batteries.Control.Nondet.Basic
+✔ [340/351] Built Mathlib.Tactic.Linter.PPRoundtrip
+✔ [341/357] Built Mathlib.Tactic.Linter.UpstreamableDecl
+✔ [342/357] Built Mathlib.Tactic.Linter
+✔ [343/358] Built Mathlib.Tactic.IrreducibleDef
+✔ [344/359] Built Batteries.Lean.Position
+✔ [345/360] Built Mathlib.Tactic.Hint
+✔ [346/361] Built Mathlib.Lean.Name
+✔ [347/361] Built Mathlib.Tactic.NthRewrite
+✔ [348/363] Built Mathlib.Tactic.Observe
+✔ [349/364] Built Mathlib.Tactic.OfNat
+✔ [350/365] Built Mathlib.Tactic.RSuffices
+✔ [351/366] Built Mathlib.Tactic.Recover
+✔ [352/367] Built Aesop.Search.Expansion
+✔ [353/367] Built Mathlib.Tactic.Relation.Rfl
+✔ [354/369] Built Mathlib.Tactic.Rename
+✔ [355/370] Built Mathlib.Tactic.RenameBVar
+✔ [356/371] Built Batteries.CodeAction.Misc
+✔ [357/372] Built Mathlib.Util.WithWeakNamespace
+✔ [358/373] Built Mathlib.Tactic.Says
+✔ [359/373] Built Batteries.CodeAction
+✔ [360/374] Built Mathlib.Tactic.Set
+✔ [361/375] Built Aesop.Search.ExpandSafePrefix
+✔ [362/375] Built Mathlib.Tactic.SimpIntro
+✔ [363/376] Built Mathlib.Tactic.Substs
+✔ [364/376] Built Mathlib.Tactic.SuccessIfFailWithMsg
+✔ [365/376] Built Mathlib.Lean.Meta
+✔ [366/378] Built Mathlib.Tactic.Subsingleton
+✔ [367/378] Built Mathlib.Tactic.SudoSetOption
+✔ [368/378] Built Mathlib.Tactic.ScopedNS
+✔ [369/379] Built Mathlib.Tactic.SwapVar
+✔ [370/380] Built Mathlib.Lean.Elab.Tactic.Basic
+✔ [371/381] Built Mathlib.Tactic.Propose
+✔ [372/381] Built Mathlib.Tactic.ToLevel
+✔ [373/382] Built Mathlib.Tactic.MkIffOfInductiveProp
+✔ [374/383] Built Mathlib.Tactic.Trace
+✔ [375/384] Built Mathlib.Tactic.TypeCheck
+✔ [376/384] Built Mathlib.Tactic.UnsetOption
+✔ [377/388] Built Mathlib.Tactic.Tauto
+✔ [378/391] Built Mathlib.Tactic.Use
+✔ [382/399] Built Mathlib.Tactic.Variable
+✔ [383/399] Built Mathlib.Data.String.Defs
+✔ [384/402] Built ProofWidgets.Compat
+✔ [385/402] Built ProofWidgets.Util
+✔ [386/402] Built Mathlib.Tactic.Widget.SelectInsertParamsClass
+✔ [387/406] Built ProofWidgets.Cancellable
+✔ [388/406] Built ProofWidgets.Component.Basic
+✔ [389/407] Built Mathlib.Util.TransImports
+✔ [390/407] Built Mathlib.Tactic.WLOG
+✔ [391/407] Built ProofWidgets.Component.MakeEditLink
+✔ [392/411] Built Mathlib.Util.CountHeartbeats
+✔ [393/411] Built Mathlib.Lean.Elab.Term
+✔ [394/413] Built Batteries.Lean.Syntax
+✔ [395/413] Built Mathlib.Logic.Relation
+✔ [396/416] Built Mathlib.Data.Set.CoeSort
+✔ [397/416] Built ProofWidgets.Data.Html
+✔ [398/418] Built Mathlib.Data.Set.Operations
+✔ [399/420] Built Mathlib.Logic.Function.Conjugate
+✔ [400/420] Built Batteries.WF
+✔ [401/420] Built ProofWidgets.Component.OfRpcMethod
+✔ [402/420] Built Mathlib.Tactic.Monotonicity.Attr
+✔ [403/420] Built Mathlib.Logic.Function.Iterate
+✔ [404/421] Built Mathlib.Tactic.Widget.SelectPanelUtils
+✔ [405/422] Built Mathlib.Order.RelClasses
+✔ [406/422] Built Batteries.Tactic.Congr
+✔ [407/422] Built Mathlib.Order.Monotone.Defs
+✔ [408/422] Built Mathlib.Tactic.Widget.Conv
+✔ [409/423] Built Mathlib.Tactic.Widget.CongrM
+✔ [410/429] Built Mathlib.Tactic.Widget.Calc
+✔ [411/433] Built Mathlib.Data.Bool.Basic
+✔ [412/433] Built Mathlib.Util.Notation3
+✔ [413/440] Built Mathlib.Logic.Function.ULift
+✔ [414/443] Built Mathlib.Data.FunLike.Basic
+✔ [415/449] Built Mathlib.Data.Int.Order.Basic
+✔ [416/449] Built Mathlib.Order.ULift
+✔ [417/450] Built Mathlib.Util.PPOptions
+✔ [418/450] Built Mathlib.Data.FunLike.Embedding
+✔ [419/453] Built Mathlib.Data.Quot
+✔ [420/455] Built Mathlib.Data.FunLike.Equiv
+✔ [421/455] Built Mathlib.Data.Sum.Basic
+✔ [422/457] Built Aesop.Search.Main
+✔ [423/457] Built Mathlib.Data.Sigma.Basic
+✔ [424/462] Built Mathlib.Util.Delaborators
+✔ [425/464] Built Aesop.Main
+✔ [426/467] Built Mathlib.Tactic.CC.Lemmas
+✔ [427/471] Built Mathlib.Tactic.Relation.Symm
+✔ [428/471] Built Aesop
+✔ [429/471] Built Mathlib.Logic.Equiv.Defs
+✔ [430/471] Built Mathlib.Tactic.CC.Datatypes
+✔ [431/476] Built Mathlib.Logic.Pairwise
+✔ [432/476] Built Mathlib.Control.EquivFunctor
+✔ [433/476] Built Mathlib.Tactic.Finiteness.Attr
+✔ [434/476] Built Mathlib.Order.Synonym
+✔ [435/476] Built Mathlib.Tactic.Common
+✔ [436/476] Built Mathlib.Logic.Equiv.Prod
+✔ [437/479] Built Mathlib.Data.Prod.PProd
+✔ [438/479] Built Mathlib.Data.Option.Basic
+✔ [439/479] Built Mathlib.Data.Prod.Basic
+✔ [440/479] Built Mathlib.Order.Compare
+✔ [441/479] Built Mathlib.Order.Max
+✔ [442/485] Built Mathlib.Logic.Equiv.Sum
+✔ [443/485] Built Mathlib.Logic.Equiv.Option
+✔ [444/488] Built Mathlib.Tactic.CC.MkProof
+✔ [445/488] Built Mathlib.Order.Monotone.Basic
+✔ [446/488] Built Mathlib.Order.BoundedOrder.Basic
+✔ [447/489] Built Mathlib.Data.List.Count
+✔ [448/489] Built Mathlib.Data.List.Basic
+✔ [449/489] Built Mathlib.Order.GaloisConnection.Defs
+✔ [450/489] Built Mathlib.Data.Finset.Attr
+✔ [451/489] Built Mathlib.Data.List.InsertIdx
+✔ [452/491] Built Mathlib.Data.List.Perm.Subperm
+✔ [453/491] Built Mathlib.Order.Lattice
+✔ [454/491] Built Mathlib.Data.List.Forall2
+✔ [455/491] Built Mathlib.Order.BoundedOrder.Lattice
+✔ [456/493] Built Mathlib.Data.Multiset.Defs
+✔ [457/494] Built Mathlib.Data.List.Lattice
+✔ [458/494] Built Mathlib.Data.List.Nodup
+✔ [459/497] Built Mathlib.Data.List.Perm.Basic
+✔ [460/497] Built Mathlib.Data.List.TakeDrop
+✔ [461/499] Built Mathlib.Order.Disjoint
+✔ [462/500] Built Mathlib.Data.Multiset.ZeroCons
+✔ [463/500] Built Mathlib.Data.List.Dedup
+✔ [464/500] Built Mathlib.Order.MinMax
+✔ [465/500] Built Mathlib.Order.PropInstances
+✔ [466/500] Built Mathlib.Data.List.Perm.Lattice
+✔ [467/506] Built Mathlib.Data.Multiset.Basic
+✔ [468/508] Built Mathlib.Data.Multiset.Count
+✔ [469/510] Built Mathlib.Data.List.Induction
+✔ [470/510] Built Mathlib.Order.Interval.Set.Defs
+✔ [471/513] Built Mathlib.Data.Multiset.AddSub
+✔ [472/514] Built Mathlib.Tactic.CC.Addition
+✔ [473/519] Built Mathlib.Data.List.Infix
+✔ [474/522] Built Mathlib.Algebra.NeZero
+✔ [475/525] Built Mathlib.Data.Multiset.Replicate
+✔ [476/529] Built Mathlib.Data.Array.Defs
+✔ [477/531] Built Mathlib.Tactic.CC
+✔ [478/534] Built Mathlib.Util.MemoFix
+✔ [479/534] Built Mathlib.Lean.EnvExtension
+✔ [480/534] Built Mathlib.Lean.Meta.Simp
+✔ [481/536] Built Mathlib.Data.Nat.BinaryRec
+✔ [482/539] Built Mathlib.Order.Heyting.Basic
+✔ [483/547] Built Mathlib.Lean.Expr.ReplaceRec
+✔ [484/547] Built Mathlib.Data.Int.Init
+✔ [485/547] Built Mathlib.Data.List.Flatten
+✔ [486/551] Built Mathlib.Data.List.Pairwise
+✔ [487/552] Built Mathlib.Data.List.Lex
+✔ [488/552] Built Mathlib.Logic.Equiv.Basic
+✔ [489/552] Built Mathlib.Data.List.ProdSigma
+✔ [490/552] Built Mathlib.Order.BooleanAlgebra
+✔ [491/552] Built Mathlib.Data.List.Rotate
+✔ [492/552] Built Mathlib.Tactic.ToAdditive.Frontend
+✔ [493/556] Built Mathlib.Data.List.Chain
+✔ [494/560] Built Mathlib.Logic.Embedding.Basic
+✔ [495/561] Built Mathlib.Tactic.ToAdditive
+✔ [496/561] Built Mathlib.Data.List.Range
+✔ [497/562] Built Mathlib.Logic.Nontrivial.Basic
+✔ [498/571] Built Mathlib.Order.SymmDiff
+✔ [499/571] Built Mathlib.Algebra.Notation.Defs
+✔ [500/571] Built Mathlib.Algebra.Notation.Prod
+✔ [501/571] Built Mathlib.Tactic.Nontriviality.Core
+✔ [502/574] Built Mathlib.Order.RelIso.Basic
+✔ [503/576] Built Mathlib.Algebra.Notation.Pi
+✔ [504/581] Built Mathlib.Data.Set.Basic
+✔ [505/581] Built Mathlib.Tactic.Nontriviality
+✔ [506/582] Built Mathlib.Data.Set.SymmDiff
+✔ [507/582] Built Mathlib.Data.Set.Inclusion
+✔ [508/585] Built Mathlib.Data.Set.Disjoint
+✔ [509/585] Built Mathlib.Algebra.Group.Defs
+✔ [510/588] Built Mathlib.Data.Finite.Defs
+✔ [511/588] Built Mathlib.Order.Hom.Basic
+✔ [512/588] Built Mathlib.Order.SetNotation
+✔ [513/588] Built Mathlib.Data.Set.Insert
+✔ [514/588] Built Mathlib.Algebra.Group.Pi.Basic
+✔ [515/588] Built Mathlib.Algebra.Opposites
+✔ [516/588] Built Mathlib.Algebra.Group.Int.Defs
+✔ [517/588] Built Mathlib.Algebra.Group.Nat.Defs
+✔ [518/588] Built Mathlib.Data.Nat.Cast.Defs
+✔ [519/590] Built Mathlib.Algebra.Group.Semiconj.Defs
+✔ [520/590] Built Mathlib.Algebra.BigOperators.Group.List.Defs
+✔ [521/590] Built Mathlib.Data.Int.Cast.Defs
+✔ [522/590] Built Mathlib.Algebra.Group.Commute.Defs
+✔ [523/593] Built Mathlib.Data.Set.Subsingleton
+✔ [524/594] Built Mathlib.Algebra.Group.Units.Defs
+✔ [525/599] Built Mathlib.Algebra.Group.Hom.Defs
+✔ [526/599] Built Mathlib.Data.Int.DivMod
+✔ [527/599] Built Mathlib.Algebra.Group.Nat.Units
+✔ [528/600] Built Mathlib.Data.Nat.Find
+✔ [529/607] Built Mathlib.Data.List.Duplicate
+✔ [530/609] Built Mathlib.Algebra.Group.Basic
+✔ [531/609] Built Mathlib.Data.Set.Image
+✔ [532/609] Built Mathlib.Data.List.TakeWhile
+✔ [533/609] Built Mathlib.Data.Int.Cast.Basic
+✔ [534/609] Built Mathlib.Algebra.Group.Int.Units
+✔ [535/609] Built Mathlib.Algebra.Group.Equiv.Defs
+✔ [536/609] Built Mathlib.Algebra.Group.Torsion
+✔ [537/612] Built Mathlib.Algebra.Order.Monoid.Unbundled.Defs
+✔ [538/612] Built Mathlib.Algebra.Divisibility.Basic
+✔ [539/612] Built Mathlib.Algebra.Group.Hom.Basic
+✔ [540/612] Built Mathlib.Order.Directed
+✔ [541/612] Built Mathlib.Algebra.Group.Units.Basic
+✔ [542/612] Built Mathlib.Data.Set.List
+✔ [543/612] Built Mathlib.Data.Set.Restrict
+✔ [544/613] Built Mathlib.Algebra.Group.TypeTags.Basic
+✔ [545/613] Built Mathlib.Algebra.Group.InjSurj
+✔ [546/613] Built Mathlib.Data.Set.Prod
+✔ [547/613] Built Mathlib.Algebra.Group.Equiv.Basic
+✔ [548/613] Built Mathlib.Algebra.Order.Monoid.Unbundled.Basic
+✔ [549/617] Built Mathlib.Algebra.BigOperators.Group.List.Basic
+✔ [550/617] Built Mathlib.Algebra.Group.Units.Hom
+✔ [551/617] Built Mathlib.Logic.Function.DependsOn
+✔ [552/617] Built Mathlib.Data.Multiset.MapFold
+✔ [553/620] Built Mathlib.Algebra.Group.Opposite
+✔ [554/621] Built Mathlib.Algebra.Order.Sub.Defs
+✔ [555/621] Built Mathlib.Algebra.Order.Monoid.Unbundled.ExistsOfLE
+✔ [556/621] Built Mathlib.Data.Set.Function
+✔ [557/621] Built Mathlib.Algebra.BigOperators.Group.List.Lemmas
+✔ [558/621] Built Mathlib.Algebra.Group.Equiv.Opposite
+✔ [559/621] Built Mathlib.Algebra.Group.Support
+✔ [560/621] Built Mathlib.Order.Interval.Set.Basic
+✔ [561/621] Built Mathlib.Algebra.Order.Sub.Unbundled.Basic
+✔ [562/621] Built Mathlib.Data.Set.Piecewise
+✔ [563/624] Built Mathlib.Data.Multiset.Filter
+✔ [564/624] Built Mathlib.Algebra.Group.Prod
+✔ [565/626] Built Mathlib.Algebra.BigOperators.Group.Multiset.Defs
+✔ [566/626] Built Mathlib.Logic.Equiv.Set
+✔ [567/626] Built Mathlib.Data.Int.Basic
+✔ [568/628] Built Mathlib.Data.Multiset.UnionInter
+✔ [569/628] Built Mathlib.Algebra.GroupWithZero.Defs
+✔ [570/629] Built Mathlib.Data.Bool.Set
+✔ [571/629] Built Mathlib.Data.Nat.Set
+✔ [572/629] Built Mathlib.Algebra.GroupWithZero.NeZero
+✔ [573/629] Built Mathlib.Data.Multiset.Range
+✔ [574/631] Built Mathlib.Data.Set.Pairwise.Basic
+✔ [575/631] Built Mathlib.Data.Multiset.Dedup
+✔ [576/631] Built Mathlib.Control.ULift
+✔ [577/631] Built Mathlib.Data.Finset.Defs
+✔ [578/635] Built Mathlib.Data.Set.NAry
+✔ [579/635] Built Mathlib.Algebra.GroupWithZero.Basic
+✔ [580/635] Built Mathlib.Data.Fin.Basic
+✔ [581/635] Built Mathlib.Data.Multiset.Fold
+✔ [582/635] Built Mathlib.Data.ULift
+✔ [583/635] Built Mathlib.Order.Bounds.Defs
+✔ [584/635] Built Mathlib.Data.Multiset.FinsetOps
+✔ [585/635] Built Mathlib.Data.Finset.Erase
+✔ [586/639] Built Mathlib.Data.Finset.Empty
+✔ [587/639] Built Mathlib.Data.Finset.Attach
+✔ [588/639] Built Mathlib.Order.BoundedOrder.Monotone
+✔ [589/639] Built Mathlib.Data.Finset.Dedup
+✔ [590/639] Built Mathlib.Data.Fin.Rev
+✔ [591/639] Built Mathlib.Data.Finset.Lattice.Basic
+✔ [592/640] Built Mathlib.Algebra.Order.Group.Multiset
+✔ [593/640] Built Mathlib.Algebra.GroupWithZero.Units.Basic
+✔ [594/640] Built Mathlib.Data.Finset.Filter
+✔ [595/641] Built Mathlib.Order.WellFounded
+✔ [596/641] Built Mathlib.Order.Bounds.Basic
+✔ [597/648] Built Mathlib.Order.Fin.Basic
+✔ [598/648] Built Mathlib.Data.Finset.Insert
+✔ [599/648] Built Mathlib.Algebra.BigOperators.Group.Multiset.Basic
+✔ [600/648] Built Mathlib.Data.Multiset.Sum
+✔ [601/648] Built Mathlib.Order.TypeTags
+✔ [602/648] Built Mathlib.Order.Hom.Set
+✔ [603/648] Built Mathlib.Data.Fintype.Defs
+✔ [604/648] Built Mathlib.Data.Option.NAry
+✔ [605/648] Built Mathlib.Order.Bounds.Image
+✔ [606/648] Built Mathlib.Data.Finset.Lattice.Lemmas
+✔ [607/648] Built Mathlib.Order.CompleteLattice.Defs
+✔ [608/648] Built Mathlib.Data.Finset.Range
+✔ [609/648] Built Mathlib.Data.Finset.Disjoint
+✔ [610/650] Built Mathlib.Data.Finset.SDiff
+✔ [611/652] Built Mathlib.Data.Multiset.Bind
+✔ [612/652] Built Mathlib.Data.Fin.Tuple.Basic
+✔ [613/652] Built Mathlib.Algebra.Group.Semiconj.Units
+✔ [614/652] Built Mathlib.Data.Finset.Image
+✔ [615/654] Built Mathlib.Data.Finset.Basic
+✔ [616/654] Built Mathlib.Data.Multiset.Pi
+✔ [617/654] Built Mathlib.Order.CompleteLattice.Basic
+✔ [618/654] Built Mathlib.Data.List.OfFn
+✔ [619/654] Built Mathlib.Data.Fintype.OfMap
+✔ [620/654] Built Mathlib.Algebra.GroupWithZero.Semiconj
+✔ [621/655] Built Mathlib.Algebra.Group.Commute.Units
+✔ [622/655] Built Mathlib.Data.Finset.SymmDiff
+✔ [623/655] Built Mathlib.Algebra.Divisibility.Units
+✔ [624/655] Built Mathlib.Order.WithBot
+✔ [625/655] Built Mathlib.Data.Finset.BooleanAlgebra
+✔ [626/655] Built Mathlib.Data.Finset.Fold
+✔ [627/655] Built Mathlib.Order.CompleteLattice.Lemmas
+✔ [628/655] Built Mathlib.Data.List.FinRange
+✔ [629/658] Built Mathlib.Data.Finset.Card
+✔ [630/658] Built Mathlib.Data.List.Sort
+✔ [631/658] Built Mathlib.Algebra.GroupWithZero.Commute
+✔ [632/658] Built Mathlib.Tactic.StacksAttribute
+✔ [633/658] Built Mathlib.Algebra.GroupWithZero.Divisibility
+✔ [634/658] Built Mathlib.Algebra.Group.Hom.Instances
+✔ [635/660] Built Mathlib.Data.Finset.Piecewise
+✔ [636/660] Built Mathlib.Order.GaloisConnection.Basic
+✔ [637/660] Built Mathlib.Data.Fintype.Sets
+✔ [638/660] Built Mathlib.Data.List.NodupEquivFin
+✔ [639/660] Built Mathlib.Data.Finset.Union
+✔ [640/661] Built Mathlib.Algebra.Ring.Defs
+✔ [641/661] Built Mathlib.Data.Finset.Sum
+✔ [642/661] Built Mathlib.Algebra.Divisibility.Hom
+✔ [643/661] Built Mathlib.Data.Fintype.Basic
+✔ [644/661] Built Mathlib.Data.Finset.Pi
+✔ [645/661] Built Mathlib.Algebra.Ring.Semiconj
+✔ [646/663] Built Mathlib.Data.Finset.Prod
+✔ [647/663] Built Mathlib.Algebra.Ring.Basic
+✔ [648/663] Built Mathlib.Algebra.BigOperators.Group.Finset.Defs
+✔ [649/666] Built Mathlib.Order.CompleteBooleanAlgebra
+✔ [650/669] Built Mathlib.Algebra.Ring.Divisibility.Basic
+✔ [651/669] Built Mathlib.Data.Fintype.Card
+✔ [652/669] Built Mathlib.Data.Set.BooleanAlgebra
+✔ [653/669] Built Mathlib.Algebra.GroupWithZero.InjSurj
+✔ [654/669] Built Mathlib.Data.Bracket
+✔ [655/669] Built Mathlib.Algebra.GroupWithZero.Hom
+✔ [656/669] Built Mathlib.Data.Fintype.EquivFin
+✔ [657/672] Built Mathlib.Data.Set.Lattice
+✔ [658/675] Built Mathlib.Algebra.Ring.InjSurj
+✔ [659/677] Built Mathlib.Algebra.Ring.Hom.Defs
+✔ [660/677] Built Mathlib.Data.Nat.Factorial.Basic
+✔ [661/677] Built Mathlib.Data.List.Zip
+✔ [662/677] Built Mathlib.Data.Multiset.Sections
+✔ [663/678] Built Mathlib.Data.Set.Finite.Basic
+✔ [664/679] Built Mathlib.Algebra.BigOperators.Group.Finset.Basic
+✔ [665/681] Built Mathlib.Algebra.Ring.Units
+✔ [666/681] Built Mathlib.Data.Multiset.Lattice
+✔ [667/681] Built Mathlib.Data.Nat.Choose.Basic
+✔ [668/684] Built Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+✔ [669/684] Built Mathlib.Data.Fintype.Pi
+✔ [670/684] Built Mathlib.Order.Nat
+✔ [671/684] Built Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+✔ [672/684] Built Mathlib.Algebra.Ring.Commute
+✔ [673/685] Built Mathlib.Order.Hom.Lattice
+✔ [674/688] Built Mathlib.Order.Hom.Bounded
+✔ [675/689] Built Mathlib.Algebra.BigOperators.Ring.List
+✔ [676/690] Built Mathlib.Algebra.BigOperators.Group.Finset.Pi
+✔ [677/690] Built Mathlib.Data.Set.Pairwise.Lattice
+✔ [678/692] Built Mathlib.Data.List.Sublists
+✔ [679/692] Built Mathlib.Algebra.Group.TypeTags.Hom
+✔ [680/693] Built Mathlib.Algebra.Ring.Hom.Basic
+✔ [681/693] Built Mathlib.Algebra.CharZero.Defs
+✔ [682/696] Built Mathlib.Algebra.Group.Even
+✔ [683/697] Built Mathlib.Algebra.Ring.Int.Defs
+✔ [684/704] Built Mathlib.Data.Multiset.Powerset
+✔ [685/704] Built Batteries.Data.Nat.Basic
+✔ [686/704] Built Mathlib.Algebra.GroupWithZero.Nat
+✔ [687/705] Built Mathlib.Order.Hom.BoundedLattice
+✔ [688/705] Built Mathlib.Algebra.Group.Nat.Hom
+✔ [689/705] Built Mathlib.Data.Nat.Cast.Commute
+✔ [690/705] Built Mathlib.Algebra.Ring.Nat
+✔ [691/705] Built Mathlib.Data.Nat.Sqrt
+✔ [692/705] Built Mathlib.Data.Multiset.Antidiagonal
+✔ [693/705] Built Mathlib.Algebra.GroupWithZero.Units.Lemmas
+✔ [694/710] Built Mathlib.Algebra.Group.Nat.Even
+✔ [695/712] Built Mathlib.Data.Nat.Cast.Basic
+✔ [696/712] Built Mathlib.Algebra.BigOperators.Ring.Multiset
+✔ [697/712] Built Mathlib.Algebra.Group.Units.Equiv
+✔ [698/715] Built Mathlib.Algebra.Notation
+✔ [699/715] Built Mathlib.Algebra.Ring.Parity
+✔ [700/716] Built Mathlib.Algebra.Order.Group.Synonym
+✔ [701/716] Built Mathlib.Algebra.Order.Monoid.Unbundled.OrderDual
+✔ [702/717] Built Mathlib.Data.Finset.Lattice.Fold
+✔ [703/720] Built Mathlib.Data.Int.Cast.Lemmas
+✔ [704/721] Built Mathlib.Algebra.Order.Group.Unbundled.Basic
+✔ [705/721] Built Mathlib.Algebra.Order.ZeroLEOne
+✔ [706/721] Built Mathlib.Algebra.Order.GroupWithZero.Unbundled.Defs
+✔ [707/723] Built Mathlib.Data.Finset.Lattice.Union
+✔ [708/723] Built Mathlib.Tactic.Bound.Init
+✔ [709/723] Built Mathlib.Algebra.Order.Monoid.Unbundled.Pow
+✔ [710/723] Built Mathlib.Algebra.Order.Group.OrderIso
+✔ [711/727] Built Mathlib.Algebra.Order.Monoid.NatCast
+✔ [712/727] Built Mathlib.Algebra.Order.Monoid.Unbundled.MinMax
+✔ [713/727] Built Mathlib.Data.Finset.Max
+✔ [714/727] Built Mathlib.Data.Finset.Powerset
+✔ [715/727] Built Mathlib.Tactic.Bound.Attribute
+✔ [716/727] Built Mathlib.Data.Fintype.Powerset
+✔ [717/733] Built Mathlib.Algebra.Order.Group.Lattice
+✔ [718/735] Built Mathlib.Algebra.Order.Monoid.Defs
+✔ [719/735] Built Batteries.Data.Nat.Gcd
+✔ [720/735] Built Mathlib.Algebra.Order.Group.Defs
+✔ [721/736] Built Mathlib.Algebra.BigOperators.Ring.Finset
+✔ [722/739] Built Mathlib.Data.Int.Cast.Pi
+✔ [723/744] Built Mathlib.Algebra.Order.Group.Unbundled.Abs
+✔ [724/744] Built Mathlib.Data.Nat.Cast.NeZero
+✔ [725/746] Built Batteries.Data.Rat.Basic
+✔ [726/746] Built Mathlib.Algebra.Order.Group.Unbundled.Int
+✔ [727/746] Built Mathlib.Algebra.Order.GroupWithZero.Unbundled.Basic
+✔ [728/746] Built Mathlib.Data.Nat.Cast.Order.Basic
+✔ [729/746] Built Batteries.Classes.RatCast
+✔ [730/746] Built Batteries.Data.Rat.Lemmas
+✔ [731/746] Built Mathlib.Data.PNat.Notation
+✔ [732/747] Built Mathlib.Algebra.Order.Group.PosPart
+✔ [733/747] Built Mathlib.Data.Rat.Init
+✔ [734/747] Built Mathlib.Lean.Expr.Rat
+✔ [735/747] Built Mathlib.Data.PNat.Defs
+✔ [736/753] Built Mathlib.Algebra.Order.Nonneg.Basic
+✔ [737/754] Built Mathlib.Algebra.Field.Defs
+✔ [738/754] Built Mathlib.Data.Rat.Defs
+✔ [739/754] Built Mathlib.Algebra.Group.Invertible.Defs
+✔ [740/755] Built Mathlib.Util.Qq
+✔ [741/755] Built Mathlib.Tactic.HaveI
+✔ [742/757] Built Mathlib.Data.Int.Cast.Field
+✔ [743/757] Built Mathlib.Algebra.Order.Ring.Unbundled.Basic
+✔ [744/758] Built Mathlib.Algebra.Ring.Rat
+✔ [745/758] Built Mathlib.Algebra.Group.Invertible.Basic
+✔ [746/759] Built Mathlib.Data.Int.CharZero
+✔ [747/761] Built Mathlib.Algebra.GroupWithZero.Units.Equiv
+✔ [748/761] Built Mathlib.Algebra.Order.Ring.Unbundled.Rat
+✔ [749/761] Built Mathlib.Algebra.Order.Monoid.Canonical.Defs
+✔ [750/761] Built Mathlib.Algebra.Group.WithOne.Defs
+✔ [751/761] Built Mathlib.Algebra.GroupWithZero.Equiv
+✔ [752/765] Built Mathlib.Algebra.Order.Ring.Defs
+✔ [753/765] Built Mathlib.Algebra.GroupWithZero.Invertible
+✔ [754/766] Built Mathlib.Algebra.Order.Group.Nat
+✔ [755/767] Built Mathlib.Algebra.Order.GroupWithZero.Unbundled.OrderIso
+✔ [756/767] Built Mathlib.Algebra.GroupWithZero.WithZero
+✔ [757/767] Built Mathlib.Data.NNRat.Defs
+✔ [758/767] Built Mathlib.Algebra.Ring.Invertible
+✔ [759/767] Built Mathlib.Algebra.Order.Ring.Basic
+✔ [760/774] Built Mathlib.Algebra.Order.Monoid.Basic
+✔ [761/774] Built Mathlib.Algebra.Order.Monoid.Unbundled.WithTop
+✔ [762/775] Built Mathlib.Tactic.NormNum.Result
+✔ [763/775] Built Mathlib.Algebra.Order.Monoid.OrderDual
+✔ [764/775] Built Mathlib.Algebra.Order.Monoid.Unbundled.TypeTags
+✔ [765/776] Built Mathlib.Algebra.Order.Monoid.WithTop
+✔ [766/776] Built Mathlib.Algebra.Order.Sub.Basic
+✔ [767/776] Built Mathlib.Algebra.Order.Group.Int
+✔ [768/784] Built Mathlib.Algebra.Order.Monoid.TypeTags
+✔ [769/788] Built Mathlib.Tactic.NormNum.Core
+✔ [770/788] Built Mathlib.Data.Int.Sqrt
+✔ [771/791] Built Mathlib.Algebra.Order.Group.Abs
+✔ [772/791] Built Mathlib.Algebra.Ring.Int.Units
+✔ [773/791] Built Mathlib.Algebra.Order.AddGroupWithTop
+✔ [774/792] Built Mathlib.Algebra.Group.Int.Even
+✔ [775/792] Built Mathlib.Algebra.Regular.Basic
+✔ [776/792] Built Mathlib.Algebra.Order.BigOperators.Group.List
+✔ [777/793] Built Mathlib.Data.Multiset.OrderedMonoid
+✔ [778/794] Built Mathlib.Algebra.Ring.Int.Parity
+✔ [779/799] Built Mathlib.Data.List.MinMax
+✔ [780/799] Built Mathlib.Data.Set.Sigma
+✔ [781/799] Built Mathlib.Algebra.Order.Ring.Int
+✔ [782/802] Built Mathlib.Data.Finset.Option
+✔ [783/802] Built Mathlib.Algebra.Order.GroupWithZero.Canonical
+✔ [784/803] Built Mathlib.Algebra.Order.BigOperators.Group.Multiset
+✔ [785/803] Built Mathlib.Algebra.Order.Ring.Nat
+✔ [786/804] Built Mathlib.Algebra.Order.Ring.Canonical
+✔ [787/805] Built Mathlib.Algebra.Order.BigOperators.Ring.List
+✔ [788/805] Built Mathlib.Data.Nat.Cast.Order.Ring
+✔ [789/805] Built Mathlib.Algebra.Order.BigOperators.Ring.Multiset
+✔ [790/807] Built Mathlib.Algebra.Field.Rat
+✔ [791/807] Built Mathlib.Algebra.Field.Basic
+✔ [792/807] Built Mathlib.Algebra.Order.Ring.Cast
+✔ [793/811] Built Mathlib.Algebra.Order.Ring.Abs
+✔ [794/812] Built Mathlib.Data.Set.Lattice.Image
+✔ [795/814] Built Mathlib.Algebra.Order.Invertible
+✔ [796/814] Built Mathlib.Tactic.NormNum.Basic
+✔ [797/814] Built Mathlib.Algebra.Group.Semiconj.Basic
+✔ [798/816] Built Mathlib.Util.AtomM
+✔ [799/816] Built Mathlib.Order.CompleteLattice.Finset
+✔ [800/816] Built Mathlib.Data.Rat.Lemmas
+✔ [801/818] Built Mathlib.Tactic.TryThis
+✔ [802/823] Built Mathlib.Algebra.Group.Commute.Basic
+✔ [803/823] Built Mathlib.Data.Finset.Sigma
+✔ [804/823] Built Mathlib.Data.PNat.Equiv
+✔ [805/823] Built Mathlib.Tactic.FastInstance
+✔ [806/823] Built Mathlib.Tactic.Positivity.Core
+✔ [807/827] Built Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+✔ [808/827] Built Mathlib.Tactic.NormNum.Pow
+✔ [809/827] Built Mathlib.Algebra.Order.Positive.Ring
+✔ [810/828] Built Mathlib.Data.Rat.Cast.Defs
+✔ [811/828] Built Mathlib.Algebra.Group.Action.Defs
+✔ [812/832] Built Mathlib.Data.PNat.Basic
+✔ [813/832] Built Mathlib.Algebra.Order.BigOperators.Group.Finset
+✔ [814/833] Built Mathlib.Algebra.Group.Action.Faithful
+✔ [815/833] Built Mathlib.Data.Rat.Cast.CharZero
+✔ [816/833] Built Mathlib.Algebra.GroupWithZero.Opposite
+✔ [817/833] Built Mathlib.Algebra.Group.Action.Opposite
+✔ [818/835] Built Mathlib.Algebra.Group.Action.Pi
+✔ [819/835] Built Mathlib.Algebra.Group.Action.Units
+✔ [820/835] Built Mathlib.Logic.Function.CompTypeclasses
+✔ [821/835] Built Mathlib.Algebra.Group.Action.Basic
+✔ [822/843] Built Mathlib.Algebra.GroupWithZero.Action.Defs
+✔ [823/843] Built Mathlib.Algebra.Group.Hom.CompTypeclasses
+✔ [824/843] Built Mathlib.Algebra.GroupWithZero.Action.Pi
+✔ [825/843] Built Mathlib.Tactic.NormNum.Inv
+✔ [826/845] Built Mathlib.Algebra.Group.Action.TypeTags
+✔ [827/845] Built Mathlib.Algebra.GroupWithZero.Action.Units
+✔ [828/845] Built Mathlib.Tactic.Positivity.Basic
+✔ [829/845] Built Mathlib.Algebra.Module.Defs
+✔ [830/849] Built Mathlib.Algebra.Group.Action.Pretransitive
+✔ [831/849] Built Mathlib.Algebra.GroupWithZero.Pi
+✔ [832/849] Built Mathlib.Algebra.Group.Pi.Lemmas
+✔ [833/849] Built Mathlib.Algebra.Order.Hom.Basic
+✔ [834/849] Built Mathlib.Algebra.Group.Action.Hom
+✔ [835/852] Built Mathlib.Algebra.GroupWithZero.Action.End
+✔ [836/852] Built Mathlib.Algebra.Ring.Equiv
+✔ [837/852] Built Mathlib.Algebra.Group.Action.Prod
+✔ [838/853] Built Mathlib.Algebra.Ring.Action.Basic
+✔ [839/855] Built Mathlib.Algebra.Order.AbsoluteValue.Basic
+✔ [840/855] Built Mathlib.Algebra.Ring.CompTypeclasses
+✔ [841/857] Built Mathlib.Algebra.Group.Hom.End
+✔ [842/857] Built Mathlib.Algebra.GroupWithZero.Action.Prod
+✔ [843/859] Built Mathlib.Algebra.NoZeroSMulDivisors.Defs
+✔ [844/862] Built Mathlib.Algebra.Module.NatInt
+✔ [845/862] Built Mathlib.Algebra.Module.Prod
+✔ [846/862] Built Mathlib.Algebra.Order.GroupWithZero.Synonym
+✔ [847/862] Built Mathlib.Algebra.Ring.Pi
+✔ [848/864] Built Mathlib.Tactic.GCongr
+✔ [849/864] Built Mathlib.Algebra.Module.End
+✔ [850/864] Built Mathlib.Algebra.Order.GroupWithZero.Action.Synonym
+✔ [851/864] Built Mathlib.Algebra.Order.Ring.Synonym
+✔ [852/867] Built Mathlib.Algebra.NoZeroSMulDivisors.Basic
+✔ [853/867] Built Mathlib.Algebra.Order.Module.Synonym
+✔ [854/868] Built Mathlib.GroupTheory.GroupAction.Hom
+✔ [855/873] Built Mathlib.Tactic.Ring.Basic
+✔ [856/873] Built Mathlib.Algebra.Regular.SMul
+✔ [857/873] Built Mathlib.Algebra.Module.Pi
+✔ [858/873] Built Mathlib.Algebra.Group.Equiv.TypeTags
+✔ [859/875] Built Mathlib.Tactic.Ring.PNat
+✔ [860/876] Built Mathlib.Algebra.GroupWithZero.Prod
+✔ [861/876] Built Mathlib.Algebra.Group.Pointwise.Set.Basic
+✔ [862/879] Built Mathlib.Algebra.Order.Module.Defs
+✔ [863/879] Built Mathlib.Tactic.Ring.RingNF
+✔ [864/879] Built Mathlib.Algebra.GroupWithZero.Pointwise.Set.Basic
+✔ [865/879] Built Mathlib.Algebra.Group.End
+✔ [866/879] Built Mathlib.Algebra.Module.RingHom
+✔ [867/881] Built Mathlib.Algebra.Group.Pointwise.Set.Scalar
+✔ [868/881] Built Mathlib.Tactic.Abel
+✔ [869/881] Built Mathlib.Tactic.Ring
+✔ [870/881] Built Mathlib.Algebra.Order.Module.OrderedSMul
+✔ [871/881] Built Mathlib.Algebra.Group.Action.End
+✔ [872/881] Built Mathlib.Algebra.Ring.Action.Pointwise.Set
+✔ [873/881] Built Mathlib.Algebra.Group.Indicator
+✔ [874/882] Built Mathlib.Algebra.Group.Action.Pointwise.Set.Basic
+✔ [875/884] Built Mathlib.Algebra.GroupWithZero.Action.Basic
+✔ [876/885] Built Mathlib.Algebra.Module.Basic
+✔ [877/886] Built Mathlib.Data.Set.Monotone
+✔ [878/886] Built Mathlib.Order.Bounds.OrderIso
+✔ [879/887] Built Mathlib.Algebra.Order.BigOperators.Ring.Finset
+✔ [880/887] Built Mathlib.Algebra.Order.Group.MinMax
+✔ [881/888] Built Mathlib.Algebra.Order.Interval.Set.Monoid
+✔ [882/889] Built Mathlib.Order.Interval.Set.OrderIso
+✔ [883/892] Built Mathlib.Algebra.Module.LinearMap.Defs
+✔ [884/892] Built Mathlib.Algebra.GroupWithZero.Action.Pointwise.Set
+✔ [885/892] Built Mathlib.Data.Set.Order
+✔ [886/898] Built Mathlib.Algebra.Module.LinearMap.Prod
+✔ [887/898] Built Mathlib.Tactic.SetLike
+✔ [888/905] Built Mathlib.Order.Interval.Set.Image
+✔ [889/905] Built Mathlib.Data.SetLike.Basic
+✔ [890/908] Built Mathlib.Tactic.ApplyFun
+✔ [891/909] Built Mathlib.Algebra.Group.Subsemigroup.Defs
+✔ [892/909] Built Mathlib.Algebra.Group.Commute.Hom
+✔ [893/913] Built Mathlib.Order.Interval.Set.LinearOrder
+✔ [894/913] Built Mathlib.Algebra.Group.Subsemigroup.Basic
+✔ [895/913] Built Mathlib.Algebra.Order.Field.Basic
+✔ [896/915] Built Mathlib.Data.Setoid.Basic
+✔ [897/917] Built Mathlib.Algebra.Group.Submonoid.Defs
+✔ [898/918] Built Mathlib.Algebra.Group.Idempotent
+✔ [899/918] Built Mathlib.Data.Finset.NoncommProd
+✔ [900/918] Built Mathlib.Algebra.FreeMonoid.Basic
+✔ [901/918] Built Mathlib.Order.Interval.Set.UnorderedInterval
+✔ [902/918] Built Mathlib.Algebra.Group.Submonoid.MulAction
+✔ [903/921] Built Mathlib.Algebra.Group.Subgroup.Defs
+✔ [904/921] Built Mathlib.Algebra.Group.Submonoid.Basic
+✔ [905/924] Built Mathlib.Algebra.Group.PUnit
+✔ [906/924] Built Mathlib.Algebra.Group.Submonoid.MulOpposite
+✔ [907/924] Built Mathlib.GroupTheory.GroupAction.Defs
+✔ [908/924] Built Mathlib.Algebra.Group.Submonoid.BigOperators
+✔ [909/924] Built Mathlib.Order.ConditionallyCompleteLattice.Defs
+✔ [910/924] Built Mathlib.Algebra.Module.Equiv.Defs
+✔ [911/924] Built Mathlib.Algebra.Ring.PUnit
+✔ [912/924] Built Mathlib.Order.ConditionallyCompleteLattice.Basic
+✔ [913/924] Built Mathlib.Algebra.Group.Submonoid.Operations
+✔ [914/924] Built Mathlib.Algebra.Order.Group.Pointwise.Interval
+✔ [915/932] Built Mathlib.GroupTheory.GroupAction.SubMulAction
+✔ [916/932] Built Mathlib.Algebra.Module.PUnit
+✔ [917/932] Built Mathlib.Algebra.GroupWithZero.Action.Opposite
+✔ [918/938] Built Mathlib.Algebra.Group.Submonoid.Membership
+✔ [919/938] Built Mathlib.Algebra.Ring.Opposite
+✔ [920/938] Built Mathlib.Algebra.Module.Submodule.Defs
+✔ [921/940] Built Mathlib.Algebra.Module.Opposite
+✔ [922/940] Built Mathlib.Data.Set.Finite.Range
+✔ [923/940] Built Mathlib.Algebra.Group.Subgroup.Lattice
+✔ [924/942] Built Mathlib.Algebra.Module.Submodule.Basic
+✔ [925/942] Built Mathlib.Algebra.Module.Equiv.Opposite
+✔ [926/943] Built Mathlib.Order.Hom.CompleteLattice
+✔ [927/943] Built Mathlib.Data.Fin.VecNotation
+✔ [928/943] Built Mathlib.Algebra.BigOperators.Group.Finset.Lemmas
+✔ [929/945] Built Mathlib.Algebra.Group.FiniteSupport
+✔ [930/949] Built Mathlib.Algebra.Module.Submodule.Lattice
+✔ [931/949] Built Mathlib.Algebra.Group.Fin.Tuple
+✔ [932/949] Built Mathlib.Algebra.Group.Subgroup.Map
+✔ [933/949] Built Mathlib.Algebra.BigOperators.Pi
+✔ [934/949] Built Mathlib.Algebra.Module.LinearMap.End
+✔ [935/951] Built Mathlib.Data.Set.Finite.Powerset
+✔ [936/951] Built Mathlib.Algebra.Module.Submodule.RestrictScalars
+✔ [937/954] Built Mathlib.GroupTheory.GroupAction.DomAct.Basic
+✔ [938/954] Built Mathlib.Data.Fintype.Sigma
+✔ [939/958] Built Mathlib.Algebra.Module.Submodule.LinearMap
+✔ [940/958] Built Mathlib.Algebra.NoZeroSMulDivisors.Pi
+✔ [941/958] Built Mathlib.Algebra.Group.Subgroup.Ker
+✔ [942/958] Built Mathlib.Data.Finite.Sigma
+✔ [943/958] Built Mathlib.Algebra.Module.Hom
+✔ [944/958] Built Mathlib.Lean.Expr.ExtraRecognizers
+✔ [945/958] Built Mathlib.Data.Set.Notation
+✔ [946/959] Built Mathlib.Algebra.Module.LinearMap.Basic
+✔ [947/959] Built Mathlib.Data.Set.Finite.Lattice
+✔ [948/961] Built Mathlib.Logic.Embedding.Set
+✔ [949/961] Built Mathlib.Algebra.Algebra.Defs
+✔ [950/963] Built Mathlib.Algebra.Module.Submodule.Map
+✔ [951/964] Built Mathlib.Logic.Equiv.Fin.Basic
+✔ [952/964] Built Mathlib.Algebra.Group.ULift
+✔ [953/966] Built Mathlib.Algebra.Module.Submodule.Ker
+✔ [954/966] Built Mathlib.Algebra.Module.Equiv.Basic
+✔ [955/966] Built Mathlib.Algebra.Ring.CharZero
+✔ [956/966] Built Mathlib.Algebra.GroupWithZero.ULift
+✔ [957/968] Built Mathlib.Algebra.Ring.ULift
+✔ [958/970] Built Mathlib.Algebra.Group.Conj
+✔ [959/970] Built Mathlib.Algebra.BigOperators.Finprod
+✔ [960/972] Built Mathlib.Algebra.Module.ULift
+✔ [961/972] Built Mathlib.RingTheory.NonUnitalSubsemiring.Defs
+✔ [962/972] Built Mathlib.Algebra.Module.Submodule.Range
+✔ [963/972] Built Mathlib.Algebra.Group.Submonoid.DistribMulAction
+✔ [964/972] Built Mathlib.Algebra.BigOperators.GroupWithZero.Action
+✔ [965/975] Built Mathlib.RingTheory.NonUnitalSubring.Defs
+✔ [966/975] Built Mathlib.Algebra.Ring.Subsemiring.Defs
+✔ [967/978] Built Mathlib.Data.Nat.Cast.Prod
+✔ [968/978] Built Mathlib.Algebra.Ring.Action.Subobjects
+✔ [969/980] Built Mathlib.Algebra.Group.Subgroup.Basic
+✔ [970/982] Built Mathlib.Data.Int.Cast.Prod
+✔ [971/983] Built Mathlib.Algebra.Ring.Subring.Defs
+✔ [972/983] Built Mathlib.Algebra.Group.Center
+✔ [973/984] Built Mathlib.Algebra.Module.Submodule.Equiv
+✔ [974/985] Built Mathlib.Algebra.Group.Subsemigroup.Membership
+✔ [975/985] Built Mathlib.Algebra.GroupWithZero.Center
+✔ [976/991] Built Mathlib.Algebra.Ring.Prod
+✔ [977/991] Built Mathlib.GroupTheory.Subsemigroup.Center
+✔ [978/994] Built Mathlib.Algebra.Ring.Centralizer
+✔ [979/994] Built Mathlib.Algebra.Ring.Center
+✔ [980/994] Built Mathlib.Algebra.Ring.Submonoid.Basic
+✔ [981/995] Built Mathlib.GroupTheory.Subsemigroup.Centralizer
+✔ [982/995] Built Mathlib.Algebra.Group.Subsemigroup.Operations
+✔ [983/997] Built Mathlib.Algebra.Ring.Action.Group
+✔ [984/997] Built Mathlib.GroupTheory.Submonoid.Center
+✔ [985/997] Built Mathlib.Algebra.Module.Submodule.EqLocus
+✔ [986/997] Built Mathlib.Algebra.Group.Graph
+✔ [987/997] Built Mathlib.GroupTheory.Submonoid.Centralizer
+✔ [988/999] Built Mathlib.LinearAlgebra.Span.Defs
+✔ [989/1000] Built Mathlib.RingTheory.NonUnitalSubsemiring.Basic
+✔ [990/1000] Built Mathlib.Order.Antisymmetrization
+✔ [991/1005] Built Mathlib.Order.Interval.Set.OrderEmbedding
+✔ [992/1007] Built Mathlib.Order.Hom.WithTopBot
+✔ [993/1007] Built Mathlib.LinearAlgebra.BilinearMap
+✔ [994/1011] Built Mathlib.Order.Preorder.Chain
+✔ [995/1011] Built Mathlib.Order.Interval.Set.WithBotTop
+✔ [996/1012] Built Mathlib.Order.LatticeIntervals
+✔ [997/1012] Built Mathlib.Order.Iterate
+✔ [998/1018] Built Mathlib.Order.Antichain
+✔ [999/1018] Built Mathlib.Data.Set.Accumulate
+✔ [1000/1024] Built Mathlib.Algebra.Ring.Subsemiring.Basic
+✔ [1001/1024] Built Mathlib.Algebra.Group.Embedding
+✔ [1002/1024] Built Mathlib.Data.Finset.Preimage
+✔ [1003/1025] Built Mathlib.Order.ConditionallyCompleteLattice.Indexed
+✔ [1004/1025] Built Mathlib.Order.Interval.Set.OrdConnected
+✔ [1005/1025] Built Mathlib.Order.ConditionallyCompleteLattice.Finset
+✔ [1006/1026] Built Mathlib.Order.Minimal
+✔ [1007/1026] Built Mathlib.Data.Nat.Order.Lemmas
+✔ [1008/1027] Built Mathlib.Data.Countable.Defs
+✔ [1009/1032] Built Mathlib.Order.Interval.Finset.Defs
+✔ [1010/1033] Built Mathlib.Order.Cover
+✔ [1011/1033] Built Mathlib.Order.Preorder.Finite
+✔ [1012/1034] Built Mathlib.Algebra.Ring.Subring.Basic
+✔ [1013/1034] Built Mathlib.Data.Nat.Bits
+✔ [1014/1036] Built Mathlib.Data.Nat.Pairing
+✔ [1015/1036] Built Mathlib.Order.RelIso.Set
+✔ [1016/1036] Built Mathlib.Order.ModularLattice
+✔ [1017/1036] Built Mathlib.Data.Finset.Lattice.Prod
+✔ [1018/1036] Built Mathlib.Logic.Equiv.Nat
+✔ [1019/1040] Built Mathlib.Order.SuccPred.Basic
+✔ [1020/1040] Built Mathlib.Order.Closure
+✔ [1021/1040] Built Mathlib.Logic.Encodable.Basic
+✔ [1022/1040] Built Mathlib.Algebra.Algebra.Basic
+✔ [1023/1040] Built Mathlib.Data.Set.Pairwise.List
+✔ [1024/1042] Built Mathlib.Order.Interval.Set.SuccPred
+✔ [1025/1042] Built Mathlib.Order.Interval.Finset.Basic
+✔ [1026/1042] Built Mathlib.Order.CompleteLatticeIntervals
+✔ [1027/1042] Built Mathlib.Order.Atoms
+✔ [1028/1043] Built Mathlib.Logic.Denumerable
+✔ [1029/1044] Built Mathlib.Data.Finset.Pairwise
+✔ [1030/1044] Built Mathlib.Order.CompleteLattice.Chain
+✔ [1031/1044] Built Mathlib.Algebra.Algebra.Hom
+✔ [1032/1047] Built Mathlib.Order.SupClosed
+✔ [1033/1047] Built Mathlib.Data.Finset.Order
+✔ [1034/1047] Built Mathlib.Data.Finite.Set
+✔ [1035/1047] Built Mathlib.Order.Interval.Multiset
+✔ [1036/1047] Built Mathlib.Order.Interval.Finset.SuccPred
+✔ [1037/1048] Built Mathlib.Data.List.TFAE
+✔ [1038/1048] Built Mathlib.Order.Zorn
+✔ [1039/1049] Built Mathlib.Order.SupIndep
+✔ [1040/1049] Built Mathlib.Control.Monad.Basic
+✔ [1041/1055] Built Mathlib.Dynamics.FixedPoints.Basic
+✔ [1042/1057] Built Mathlib.Order.Interval.Finset.Nat
+✔ [1043/1057] Built Mathlib.Order.ScottContinuity
+✔ [1044/1057] Built Mathlib.Tactic.TFAE
+✔ [1045/1064] Built Mathlib.Algebra.Algebra.Equiv
+✔ [1046/1064] Built Mathlib.Data.Fintype.Option
+✔ [1047/1064] Built Mathlib.Data.Nat.Lattice
+✔ [1048/1064] Built Mathlib.LinearAlgebra.GeneralLinearGroup
+✔ [1049/1066] Built Mathlib.Data.Part
+✔ [1050/1067] Built Mathlib.Algebra.AddTorsor.Defs
+✔ [1051/1067] Built Mathlib.Algebra.Algebra.Prod
+✔ [1052/1067] Built Mathlib.Algebra.BigOperators.Option
+✔ [1053/1067] Built Mathlib.Order.Part
+✔ [1054/1067] Built Mathlib.Order.OrderIsoNat
+✔ [1055/1067] Built Mathlib.Data.Fintype.Prod
+✔ [1056/1067] Built Mathlib.LinearAlgebra.AffineSpace.Defs
+✔ [1057/1069] Built Mathlib.Data.Fintype.Sum
+✔ [1058/1070] Built Mathlib.Algebra.AddTorsor.Basic
+✔ [1059/1075] Built Mathlib.Data.Vector.Defs
+✔ [1060/1075] Built Mathlib.Data.List.Scan
+✔ [1061/1081] Built Mathlib.Control.Applicative
+✔ [1062/1081] Built Mathlib.Order.CompactlyGenerated.Basic
+✔ [1063/1081] Built Mathlib.Control.Traversable.Basic
+✔ [1064/1081] Built Mathlib.Order.OmegaCompletePartialOrder
+✔ [1065/1087] Built Mathlib.Data.Finset.Fin
+✔ [1066/1088] Built Mathlib.Data.Finsupp.Defs
+✔ [1067/1090] Built Mathlib.Data.Vector.Basic
+✔ [1068/1093] Built Mathlib.Algebra.BigOperators.Group.Finset.Preimage
+✔ [1069/1093] Built Mathlib.Algebra.Group.Finsupp
+✔ [1070/1093] Built Mathlib.Data.Rat.BigOperators
+✔ [1071/1093] Built Mathlib.LinearAlgebra.Span.Basic
+✔ [1072/1093] Built Mathlib.Data.Sym.Basic
+✔ [1073/1101] Built Mathlib.Data.Fintype.Vector
+✔ [1074/1102] Built Mathlib.Order.Interval.Set.Fin
+✔ [1075/1102] Built Mathlib.Data.Finsupp.Single
+✔ [1076/1102] Built Mathlib.Algebra.Group.Fin.Basic
+✔ [1077/1102] Built Mathlib.Tactic.FinCases
+✔ [1078/1102] Built Mathlib.Data.Fintype.BigOperators
+✔ [1079/1102] Built Mathlib.Data.Finsupp.SMulWithZero
+✔ [1080/1104] Built Mathlib.Data.Finsupp.Indicator
+✔ [1081/1104] Built Mathlib.Logic.Equiv.Fin.Rotate
+✔ [1082/1105] Built Mathlib.Data.Finsupp.Ext
+✔ [1083/1109] Built Mathlib.Data.Ineq
+✔ [1084/1109] Built Mathlib.Tactic.NormNum.Eq
+✔ [1085/1109] Built Mathlib.Algebra.Order.Field.Defs
+✔ [1086/1113] Built Mathlib.LinearAlgebra.Prod
+✔ [1087/1113] Built Mathlib.Algebra.BigOperators.Finsupp.Basic
+✔ [1088/1113] Built Mathlib.Tactic.LinearCombination.Lemmas
+✔ [1089/1114] Built Mathlib.Tactic.NoncommRing
+✔ [1090/1114] Built Mathlib.Order.Interval.Finset.Fin
+✔ [1091/1114] Built Mathlib.Algebra.Algebra.Tower
+✔ [1092/1119] Built Mathlib.Tactic.NormNum.Ineq
+✔ [1093/1119] Built Mathlib.Data.Fintype.Fin
+✔ [1094/1121] Built Mathlib.Algebra.Order.Module.Algebra
+✔ [1095/1121] Built Mathlib.Algebra.Order.GroupWithZero.Submonoid
+✔ [1096/1123] Built Mathlib.LinearAlgebra.Pi
+✔ [1097/1123] Built Mathlib.Tactic.Ring.Compare
+✔ [1098/1123] Built Mathlib.Util.DischargerAsTactic
+✔ [1099/1123] Built Mathlib.Data.Finsupp.Basic
+✔ [1100/1123] Built Mathlib.Algebra.Ring.Subring.Units
+✔ [1101/1123] Built Mathlib.Algebra.BigOperators.Fin
+✔ [1102/1123] Built Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs
+✔ [1103/1123] Built Mathlib.Tactic.LinearCombination
+✔ [1104/1123] Built Mathlib.Data.Finsupp.SMul
+✔ [1105/1123] Built Mathlib.Tactic.FieldSimp
+✔ [1106/1123] Built Mathlib.Data.Fin.Tuple.Reflection
+✔ [1107/1124] Built Mathlib.LinearAlgebra.Finsupp.SumProd
+✔ [1108/1128] Built Mathlib.LinearAlgebra.Finsupp.Defs
+✔ [1109/1128] Built Mathlib.Algebra.Order.Nonneg.Lattice
+✔ [1110/1130] Built Mathlib.Algebra.Order.Field.Canonical
+✔ [1111/1133] Built Mathlib.Algebra.Order.Ring.InjSurj
+✔ [1112/1133] Built Mathlib.LinearAlgebra.AffineSpace.AffineMap
+✔ [1113/1133] Built Mathlib.Algebra.Order.Ring.Rat
+✔ [1114/1138] Built Mathlib.Tactic.Module
+✔ [1115/1146] Built Mathlib.Algebra.Order.Nonneg.Ring
+✔ [1116/1146] Built Mathlib.Data.NNRat.Order
+✔ [1117/1147] Built Mathlib.LinearAlgebra.Finsupp.LSum
+✔ [1118/1147] Built Mathlib.GroupTheory.Congruence.Defs
+✔ [1119/1150] Built Mathlib.Algebra.Order.Nonneg.Field
+✔ [1120/1150] Built Mathlib.LinearAlgebra.Finsupp.Supported
+✔ [1121/1150] Built Mathlib.Algebra.Algebra.Rat
+✔ [1122/1150] Built Mathlib.GroupTheory.Congruence.Opposite
+✔ [1123/1150] Built Mathlib.Algebra.Order.Field.Rat
+✔ [1124/1154] Built Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
+✔ [1125/1154] Built Mathlib.RingTheory.Congruence.Defs
+✔ [1126/1154] Built Mathlib.Data.Finite.Prod
+✔ [1127/1154] Built Mathlib.GroupTheory.Congruence.Hom
+✔ [1128/1155] Built Mathlib.Algebra.Group.Pointwise.Set.ListOfFn
+✔ [1129/1156] Built Mathlib.Algebra.Module.Rat
+✔ [1130/1156] Built Mathlib.LinearAlgebra.AffineSpace.Midpoint
+✔ [1131/1156] Built Mathlib.Data.Finset.Density
+✔ [1132/1159] Built Mathlib.Algebra.Group.Pointwise.Set.Finite
+✔ [1133/1159] Built Mathlib.Data.Finset.NAry
+✔ [1134/1159] Built Mathlib.Data.NNRat.Lemmas
+✔ [1135/1160] Built Mathlib.LinearAlgebra.Finsupp.LinearCombination
+✔ [1136/1160] Built Mathlib.Algebra.BigOperators.Field
+✔ [1137/1160] Built Mathlib.GroupTheory.Congruence.Basic
+✔ [1138/1163] Built Mathlib.Algebra.Order.Group.Opposite
+✔ [1139/1167] Built Mathlib.RingTheory.Congruence.Basic
+✔ [1140/1167] Built Mathlib.Data.Rat.Cast.Order
+✔ [1141/1167] Built Mathlib.RingTheory.Congruence.Opposite
+✔ [1142/1167] Built Mathlib.Algebra.Ring.Aut
+✔ [1143/1167] Built Mathlib.Algebra.Field.Opposite
+✔ [1144/1167] Built Mathlib.Algebra.Order.Module.Rat
+✔ [1145/1168] Built Mathlib.LinearAlgebra.LinearIndependent.Defs
+✔ [1146/1168] Built Mathlib.Algebra.Group.Pointwise.Finset.Basic
+✔ [1147/1168] Built Mathlib.Tactic.FunProp.Decl
+✔ [1148/1168] Built Mathlib.Algebra.Star.Basic
+✔ [1149/1168] Built Mathlib.RingTheory.TwoSidedIdeal.Basic
+✔ [1150/1168] Built Mathlib.Algebra.Star.Rat
+✔ [1151/1168] Built Mathlib.Algebra.Star.StarRingHom
+✔ [1152/1168] Built Mathlib.Algebra.BigOperators.Expect
+✔ [1153/1172] Built Mathlib.Algebra.Star.Pi
+✔ [1154/1172] Built Mathlib.RingTheory.TwoSidedIdeal.Lattice
+✔ [1155/1172] Built Mathlib.LinearAlgebra.Ray
+✔ [1156/1172] Built Mathlib.LinearAlgebra.LinearIndependent.Basic
+✔ [1157/1174] Built Mathlib.Algebra.BigOperators.Balance
+✔ [1158/1174] Built Mathlib.Tactic.FunProp.ToBatteries
+✔ [1159/1174] Built Mathlib.Algebra.Order.BigOperators.Expect
+✔ [1160/1174] Built Mathlib.RingTheory.TwoSidedIdeal.Kernel
+✔ [1161/1174] Built Mathlib.RingTheory.SimpleRing.Defs
+✔ [1162/1177] Built Mathlib.Lean.Meta.RefinedDiscrTree.Basic
+✔ [1163/1180] Built Mathlib.Lean.Meta.RefinedDiscrTree.Pi
+✔ [1164/1180] Built Mathlib.Tactic.FunProp.Mor
+✔ [1165/1185] Built Mathlib.Algebra.Star.SelfAdjoint
+✔ [1166/1185] Built Mathlib.Tactic.FunProp.StateList
+✔ [1167/1185] Built Mathlib.RingTheory.SimpleRing.Basic
+✔ [1168/1185] Built Mathlib.Tactic.FunProp.FunctionData
+✔ [1169/1187] Built Mathlib.Algebra.Algebra.Field
+✔ [1170/1187] Built Mathlib.Tactic.FunProp.Types
+✔ [1171/1192] Built Mathlib.Data.Nat.Cast.Order.Field
+✔ [1172/1192] Built Mathlib.Algebra.Order.Floor.Defs
+✔ [1173/1193] Built Mathlib.Tactic.Linarith.Lemmas
+✔ [1174/1196] Built Mathlib.Util.SynthesizeUsing
+✔ [1175/1196] Built Mathlib.Tactic.Zify
+✔ [1176/1196] Built Mathlib.Data.Tree.Basic
+✔ [1177/1202] Built Mathlib.Tactic.Linarith.Datatypes
+✔ [1178/1202] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Datatypes
+✔ [1179/1204] Built Mathlib.Lean.Meta.RefinedDiscrTree.Encode
+✔ [1180/1204] Built Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+✔ [1181/1208] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Gauss
+✔ [1182/1209] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.SimplexAlgorithm
+✔ [1183/1210] Built Mathlib.Data.Rat.Cast.Lemmas
+✔ [1184/1210] Built Mathlib.Tactic.Linarith.Parsing
+✔ [1185/1210] Built Mathlib.Lean.Meta.RefinedDiscrTree
+✔ [1186/1210] Built Mathlib.Lean.Meta.RefinedDiscrTree.Lookup
+✔ [1187/1211] Built Mathlib.Tactic.NormNum.DivMod
+✔ [1188/1211] Built Mathlib.Algebra.Order.Monoid.Units
+✔ [1189/1211] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.PositiveVector
+✔ [1190/1211] Built Mathlib.Algebra.Order.Ring.Pow
+✔ [1191/1211] Built Mathlib.Tactic.CancelDenoms.Core
+✔ [1192/1211] Built Mathlib.Tactic.NormNum.OfScientific
+✔ [1193/1212] Built Mathlib.Data.Int.LeastGreatest
+✔ [1194/1212] Built Mathlib.Tactic.Linarith.Verification
+✔ [1195/1212] Built Mathlib.Tactic.FunProp.Theorems
+✔ [1196/1218] Built Mathlib.Tactic.NormNum
+✔ [1197/1218] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm
+✔ [1198/1218] Built Mathlib.Analysis.Convex.Segment
+✔ [1199/1218] Built Mathlib.Tactic.FunProp.Attr
+✔ [1200/1218] Built Mathlib.Algebra.Order.Group.Basic
+✔ [1201/1220] Built Mathlib.Tactic.Linarith.Preprocessing
+✔ [1202/1223] Built Mathlib.Algebra.Order.Group.Pointwise.Bounds
+✔ [1203/1226] Built Mathlib.GroupTheory.GroupAction.Ring
+✔ [1204/1226] Built Mathlib.Algebra.Order.Interval.Set.Group
+✔ [1205/1228] Built Mathlib.Analysis.Convex.Star
+✔ [1206/1228] Built Mathlib.Algebra.Ring.Action.Rat
+✔ [1207/1228] Built Mathlib.Tactic.FunProp.Core
+✔ [1208/1229] Built Mathlib.Tactic.Linarith.Frontend
+✔ [1209/1229] Built Mathlib.Order.ConditionallyCompleteLattice.Group
+✔ [1210/1232] Built Mathlib.Order.Interval.Set.Disjoint
+✔ [1211/1232] Built Mathlib.Algebra.Order.Nonneg.Floor
+✔ [1212/1232] Built Mathlib.Tactic.FunProp.Elab
+✔ [1213/1233] Built Mathlib.Tactic.Linarith
+✔ [1214/1233] Built Mathlib.Tactic.FunProp
+✔ [1215/1233] Built Mathlib.Algebra.Order.Module.Pointwise
+✔ [1216/1233] Built Mathlib.Algebra.GroupWithZero.Indicator
+✔ [1217/1233] Built Mathlib.Analysis.Convex.Basic
+✔ [1218/1233] Built Mathlib.Algebra.Order.CauSeq.Basic
+✔ [1219/1237] Built Mathlib.Tactic.ContinuousFunctionalCalculus
+✔ [1220/1237] Built Mathlib.Tactic.Continuity.Init
+✔ [1221/1237] Built Mathlib.Algebra.Order.CauSeq.Completion
+✔ [1222/1237] Built Mathlib.Algebra.Order.Floor.Semiring
+✔ [1223/1238] Built Mathlib.Algebra.Order.Floor.Ring
+✔ [1224/1238] Built Mathlib.Tactic.Continuity
+✔ [1225/1241] Built Mathlib.Algebra.Order.Star.Basic
+✔ [1226/1243] Built Mathlib.Topology.Defs.Basic
+✔ [1227/1260] Built Mathlib.Topology.ContinuousMap.Defs
+✔ [1228/1260] Built Mathlib.Order.Filter.Defs
+✔ [1229/1260] Built Mathlib.Data.Set.Constructions
+✔ [1230/1263] Built Mathlib.Data.Real.Basic
+✔ [1231/1264] Built Mathlib.Algebra.Order.Round
+✔ [1232/1266] Built Mathlib.Topology.Defs.Filter
+✔ [1233/1270] Built Mathlib.Data.Set.Finite.Lemmas
+✔ [1234/1270] Built Mathlib.Topology.Basic
+✔ [1235/1270] Built Mathlib.Data.ENat.Defs
+✔ [1236/1273] Built Mathlib.Topology.Defs.Induced
+✔ [1237/1287] Built Mathlib.Logic.Equiv.List
+✔ [1238/1287] Built Mathlib.Order.Filter.Basic
+✔ [1239/1287] Built Mathlib.Data.Rat.Floor
+✔ [1240/1287] Built Mathlib.Data.Countable.Basic
+✔ [1241/1292] Built Mathlib.Order.ZornAtoms
+✔ [1242/1292] Built Mathlib.Order.Filter.AtTopBot.Defs
+✔ [1243/1292] Built Mathlib.Order.Filter.Finite
+✔ [1244/1297] Built Mathlib.Data.Set.Countable
+✔ [1245/1304] Built Mathlib.Order.Filter.AtTopBot.Disjoint
+✔ [1246/1309] Built Mathlib.Order.Filter.Map
+✔ [1247/1309] Built Mathlib.Algebra.Order.Sub.WithTop
+✔ [1248/1309] Built Mathlib.Order.Filter.Tendsto
+✔ [1249/1309] Built Mathlib.Algebra.Order.Archimedean.Basic
+✔ [1250/1309] Built Mathlib.Algebra.Order.Ring.WithTop
+✔ [1251/1309] Built Mathlib.Order.Filter.Ker
+✔ [1252/1309] Built Mathlib.Order.Filter.Ultrafilter.Defs
+✔ [1253/1309] Built Mathlib.Tactic.Finiteness
+✔ [1254/1309] Built Mathlib.Order.Filter.AtTopBot.Tendsto
+✔ [1255/1309] Built Mathlib.Order.Filter.Bases.Basic
+✔ [1256/1311] Built Mathlib.Topology.Defs.Ultrafilter
+✔ [1257/1311] Built Mathlib.Order.Filter.Prod
+✔ [1258/1314] Built Mathlib.Order.Filter.Bases.Finite
+✔ [1259/1314] Built Mathlib.Data.Real.Archimedean
+✔ [1260/1315] Built Mathlib.Order.UpperLower.Basic
+✔ [1261/1315] Built Mathlib.Order.Filter.Curry
+✔ [1262/1315] Built Mathlib.Order.Filter.AtTopBot.Basic
+✔ [1263/1315] Built Mathlib.Order.SuccPred.WithBot
+✔ [1264/1315] Built Mathlib.Order.SuccPred.Archimedean
+✔ [1265/1315] Built Mathlib.Order.Filter.CountablyGenerated
+✔ [1266/1317] Built Mathlib.Order.Filter.Lift
+✔ [1267/1317] Built Mathlib.Order.Filter.Pi
+✔ [1268/1317] Built Mathlib.Data.Real.Pointwise
+✔ [1269/1317] Built Mathlib.Order.UpperLower.Fibration
+✔ [1270/1317] Built Mathlib.Order.Filter.AtTopBot.Prod
+✔ [1271/1317] Built Mathlib.Order.Filter.AtTopBot.Finite
+✔ [1272/1317] Built Mathlib.Order.UpperLower.CompleteLattice
+✔ [1273/1317] Built Mathlib.Order.Filter.SmallSets
+✔ [1274/1317] Built Mathlib.Data.NNReal.Defs
+✔ [1275/1322] Built Mathlib.Order.Filter.Cofinite
+✔ [1276/1322] Built Mathlib.Topology.Closure
+✔ [1277/1322] Built Mathlib.Order.Filter.AtTopBot.CountablyGenerated
+✔ [1278/1323] Built Mathlib.Order.SuccPred.Limit
+✔ [1279/1323] Built Mathlib.Order.UpperLower.Principal
+✔ [1280/1323] Built Mathlib.Tactic.Monotonicity.Basic
+✔ [1281/1323] Built Mathlib.Data.NNReal.Basic
+✔ [1282/1323] Built Mathlib.Order.Filter.Ultrafilter.Basic
+✔ [1283/1323] Built Mathlib.Topology.Bornology.Basic
+✔ [1284/1323] Built Mathlib.Topology.Neighborhoods
+✔ [1285/1327] Built Mathlib.Data.ENNReal.Basic
+✔ [1286/1327] Built Mathlib.Topology.NhdsSet
+✔ [1287/1327] Built Mathlib.Order.UpperLower.Closure
+✔ [1288/1329] Built Mathlib.Analysis.Normed.Group.Seminorm
+✔ [1289/1331] Built Mathlib.Algebra.Order.SuccPred
+✔ [1290/1331] Built Mathlib.Topology.ClusterPt
+✔ [1291/1333] Built Mathlib.Data.Nat.SuccPred
+✔ [1292/1333] Built Mathlib.Order.Filter.CountableInter
+✔ [1293/1333] Built Mathlib.Data.Set.Functor
+✔ [1294/1341] Built Mathlib.Data.ENNReal.Real
+✔ [1295/1341] Built Mathlib.Topology.Continuous
+✔ [1296/1343] Built Mathlib.Algebra.Order.Interval.Finset.SuccPred
+✔ [1297/1343] Built Mathlib.Data.Set.BoolIndicator
+✔ [1298/1343] Built Mathlib.Order.SuccPred.Relation
+✔ [1299/1343] Built Mathlib.Data.Set.Subset
+✔ [1300/1345] Built Mathlib.Topology.Ultrafilter
+✔ [1301/1347] Built Mathlib.Topology.Separation.SeparatedNhds
+✔ [1302/1347] Built Mathlib.Topology.Bornology.Constructions
+✔ [1303/1350] Built Mathlib.Algebra.Ring.Pointwise.Set
+✔ [1304/1350] Built Mathlib.Topology.Order
+✔ [1305/1351] Built Mathlib.Order.Filter.AtTopBot.Map
+✔ [1306/1352] Built Mathlib.Data.ENNReal.Operations
+✔ [1307/1352] Built Mathlib.Order.Filter.AtTopBot.CompleteLattice
+✔ [1308/1353] Built Mathlib.Order.Filter.AtTopBot.Monoid
+✔ [1309/1353] Built Mathlib.Topology.Maps.Basic
+✔ [1310/1354] Built Mathlib.Topology.UniformSpace.Defs
+✔ [1311/1360] Built Mathlib.Order.Filter.Interval
+✔ [1312/1360] Built Mathlib.Order.OrdContinuous
+✔ [1313/1360] Built Mathlib.Order.Interval.Set.Pi
+✔ [1314/1360] Built Mathlib.Order.Filter.AtTopBot.Group
+✔ [1315/1361] Built Mathlib.Topology.Maps.OpenQuotient
+✔ [1316/1367] Built Mathlib.Topology.UniformSpace.OfFun
+✔ [1317/1368] Built Mathlib.Data.ENNReal.Lemmas
+✔ [1318/1373] Built Mathlib.Topology.Homeomorph.Defs
+✔ [1319/1373] Built Mathlib.Data.ENNReal.Inv
+✔ [1320/1373] Built Mathlib.Order.Interval.Set.OrdConnectedComponent
+✔ [1321/1376] Built Mathlib.Data.Int.Interval
+✔ [1322/1383] Built Mathlib.Data.Int.ConditionallyCompleteOrder
+✔ [1323/1386] Built Mathlib.Data.Fintype.Pigeonhole
+✔ [1324/1390] Built Mathlib.Data.EReal.Basic
+✔ [1325/1391] Built Mathlib.Order.Filter.Extr
+✔ [1326/1393] Built Mathlib.Topology.Constructions.SumProd
+✔ [1327/1393] Built Mathlib.Order.SuccPred.LinearLocallyFinite
+✔ [1328/1394] Built Mathlib.Order.Filter.AtTopBot.Archimedean
+✔ [1329/1394] Built Mathlib.Order.Filter.AtTopBot.Ring
+✔ [1330/1396] Built Mathlib.Order.Filter.AtTopBot.Field
+✔ [1331/1396] Built Mathlib.Topology.Constructions
+✔ [1332/1402] Built Mathlib.Algebra.Field.Subfield.Defs
+✔ [1333/1402] Built Mathlib.Order.Filter.NAry
+✔ [1334/1402] Built Mathlib.Topology.Algebra.Monoid.Defs
+✔ [1335/1404] Built Mathlib.Algebra.Group.Pointwise.Set.Lattice
+✔ [1336/1406] Built Mathlib.Data.EReal.Operations
+✔ [1337/1409] Built Mathlib.Algebra.Group.Subgroup.MulOpposite
+✔ [1338/1409] Built Mathlib.Data.Sigma.Lex
+✔ [1339/1410] Built Mathlib.Topology.ContinuousOn
+✔ [1340/1410] Built Mathlib.Data.Prod.Lex
+✔ [1341/1410] Built Mathlib.Order.WellQuasiOrder
+✔ [1342/1410] Built Mathlib.Algebra.Group.Subgroup.MulOppositeLemmas
+✔ [1343/1410] Built Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
+✔ [1344/1410] Built Mathlib.Topology.Order.LeftRight
+✔ [1345/1410] Built Mathlib.Order.Filter.Pointwise
+✔ [1346/1410] Built Mathlib.Topology.Clopen
+✔ [1347/1410] Built Mathlib.Topology.Order.LocalExtr
+✔ [1348/1410] Built Mathlib.Topology.UniformSpace.Basic
+✔ [1349/1414] Built Mathlib.Topology.Bases
+✔ [1350/1414] Built Mathlib.Topology.Inseparable
+✔ [1351/1415] Built Mathlib.Topology.LocallyFinite
+✔ [1352/1415] Built Mathlib.Topology.Piecewise
+✔ [1353/1415] Built Mathlib.GroupTheory.Subgroup.Center
+✔ [1354/1415] Built Mathlib.Topology.Irreducible
+✔ [1355/1421] Built Mathlib.Topology.Compactness.Compact
+✔ [1356/1423] Built Mathlib.Topology.Algebra.Group.Defs
+✔ [1357/1423] Built Mathlib.Order.WellFoundedSet
+✔ [1358/1423] Built Mathlib.GroupTheory.Subgroup.Centralizer
+✔ [1359/1423] Built Mathlib.Topology.Connected.Basic
+✔ [1360/1424] Built Mathlib.Topology.Compactness.LocallyFinite
+✔ [1361/1424] Built Mathlib.Topology.UniformSpace.Compact
+✔ [1362/1426] Built Mathlib.Topology.Compactness.LocallyCompact
+✔ [1363/1426] Built Mathlib.Topology.EMetricSpace.Defs
+✔ [1364/1427] Built Mathlib.Topology.Connected.LocallyConnected
+✔ [1365/1427] Built Mathlib.Algebra.Group.Submonoid.Pointwise
+✔ [1366/1427] Built Mathlib.GroupTheory.GroupAction.ConjAct
+✔ [1367/1427] Built Mathlib.Topology.Connected.Clopen
+✔ [1368/1431] Built Mathlib.Topology.Order.Bornology
+✔ [1369/1431] Built Mathlib.Topology.Compactness.SigmaCompact
+✔ [1370/1433] Built Mathlib.Topology.Separation.Basic
+✔ [1371/1433] Built Mathlib.Topology.Connected.TotallyDisconnected
+✔ [1372/1433] Built Mathlib.Topology.MetricSpace.Pseudo.Defs
+✔ [1373/1436] Built Mathlib.Data.Set.UnionLift
+✔ [1374/1436] Built Mathlib.Algebra.Group.Subgroup.Pointwise
+✔ [1375/1439] Built Mathlib.Topology.Defs.Sequences
+✔ [1376/1445] Built Mathlib.Topology.Compactness.Lindelof
+✔ [1377/1445] Built Mathlib.Topology.MetricSpace.Defs
+✔ [1378/1452] Built Mathlib.Topology.Separation.Hausdorff
+✔ [1379/1452] Built Mathlib.Topology.Coherent
+✔ [1380/1453] Built Mathlib.Algebra.Group.Subgroup.Actions
+✔ [1381/1453] Built Mathlib.Algebra.Group.Commutator
+✔ [1382/1453] Built Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
+✔ [1383/1453] Built Mathlib.Data.List.Lemmas
+✔ [1384/1453] Built Mathlib.Topology.Separation.Regular
+✔ [1385/1455] Built Mathlib.Topology.ContinuousMap.Basic
+✔ [1386/1455] Built Mathlib.Topology.Algebra.Support
+✔ [1387/1457] Built Mathlib.Algebra.Quotient
+✔ [1388/1457] Built Mathlib.Topology.Algebra.Constructions
+✔ [1389/1457] Built Mathlib.Topology.Order.OrderClosed
+✔ [1390/1458] Built Mathlib.GroupTheory.Commutator.Basic
+✔ [1391/1460] Built Mathlib.Data.List.Permutation
+✔ [1392/1460] Built Mathlib.Topology.DenseEmbedding
+✔ [1393/1460] Built Mathlib.Topology.UniformSpace.Separation
+✔ [1394/1460] Built Mathlib.GroupTheory.Coset.Defs
+✔ [1395/1460] Built Mathlib.GroupTheory.GroupAction.Basic
+✔ [1396/1463] Built Mathlib.Data.Fintype.List
+✔ [1397/1463] Built Mathlib.Topology.UniformSpace.Cauchy
+✔ [1398/1463] Built Mathlib.Topology.Algebra.ConstMulAction
+✔ [1399/1463] Built Mathlib.Topology.Homeomorph.Lemmas
+✔ [1400/1463] Built Mathlib.Topology.Order.Basic
+✔ [1401/1463] Built Mathlib.Tactic.TautoSet
+✔ [1402/1463] Built Mathlib.GroupTheory.QuotientGroup.Defs
+✔ [1403/1463] Built Mathlib.Topology.Sequences
+✔ [1404/1463] Built Mathlib.Data.List.Cycle
+✔ [1405/1463] Built Mathlib.Topology.UniformSpace.UniformConvergence
+✔ [1406/1463] Built Mathlib.Topology.UniformSpace.UniformEmbedding
+✔ [1407/1463] Built Mathlib.GroupTheory.Coset.Basic
+✔ [1408/1465] Built Mathlib.Topology.Instances.Discrete
+✔ [1409/1466] Built Mathlib.Topology.Order.T5
+✔ [1410/1466] Built Mathlib.Topology.Algebra.MulAction
+✔ [1411/1466] Built Mathlib.Topology.DiscreteSubset
+✔ [1412/1466] Built Mathlib.Topology.UniformSpace.LocallyUniformConvergence
+✔ [1413/1466] Built Mathlib.Dynamics.PeriodicPts.Defs
+✔ [1414/1466] Built Mathlib.Topology.UniformSpace.CompleteSeparated
+✔ [1415/1466] Built Mathlib.LinearAlgebra.Quotient.Defs
+✔ [1416/1466] Built Mathlib.Topology.UniformSpace.Pi
+✔ [1417/1467] Built Mathlib.Topology.MetricSpace.Pseudo.Constructions
+✔ [1418/1467] Built Mathlib.Topology.Order.Real
+✔ [1419/1467] Built Mathlib.Topology.UniformSpace.UniformApproximation
+✔ [1420/1467] Built Mathlib.Topology.Order.LeftRightNhds
+✔ [1421/1467] Built Mathlib.Topology.Algebra.ContinuousMonoidHom
+✔ [1422/1467] Built Mathlib.Topology.EMetricSpace.Basic
+✔ [1423/1467] Built Mathlib.Topology.UniformSpace.Equiv
+✔ [1424/1468] Built Mathlib.Topology.Algebra.Monoid
+✔ [1425/1468] Built Mathlib.Topology.Order.MonotoneContinuity
+✔ [1426/1468] Built Mathlib.GroupTheory.GroupAction.Quotient
+✔ [1427/1468] Built Mathlib.Topology.EMetricSpace.Pi
+✔ [1428/1468] Built Mathlib.Topology.Algebra.Order.Group
+✔ [1429/1468] Built Mathlib.Topology.Order.IsLUB
+✔ [1430/1469] Built Mathlib.GroupTheory.QuotientGroup.Basic
+✔ [1431/1472] Built Mathlib.Topology.MetricSpace.Pseudo.Basic
+✔ [1432/1472] Built Mathlib.Algebra.Ring.GrindInstances
+✔ [1433/1472] Built Mathlib.Topology.Algebra.GroupWithZero
+✔ [1434/1472] Built Mathlib.Data.Int.GCD
+✔ [1435/1472] Built Mathlib.Topology.EMetricSpace.Diam
+✔ [1436/1472] Built Mathlib.Topology.UniformSpace.UniformConvergenceTopology
+✔ [1437/1472] Built Mathlib.Topology.MetricSpace.Pseudo.Pi
+✔ [1438/1472] Built Mathlib.Data.Nat.GCD.Basic
+✔ [1439/1472] Built Mathlib.Topology.Order.Monotone
+✔ [1440/1475] Built Mathlib.Data.Nat.ModEq
+✔ [1441/1475] Built Mathlib.Topology.Order.DenselyOrdered
+✔ [1442/1475] Built Mathlib.Topology.Algebra.Group.Basic
+✔ [1443/1475] Built Mathlib.Topology.UniformSpace.Equicontinuity
+✔ [1444/1475] Built Mathlib.Data.ZMod.Defs
+✔ [1445/1475] Built Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+✔ [1446/1475] Built Mathlib.Data.ENat.Basic
+✔ [1447/1475] Built Mathlib.Algebra.Order.Hom.Monoid
+✔ [1448/1478] Built Mathlib.Topology.Order.IntermediateValue
+✔ [1449/1479] Built Mathlib.Topology.UniformSpace.HeineCantor
+✔ [1450/1479] Built Mathlib.Topology.Algebra.Group.Pointwise
+✔ [1451/1479] Built Mathlib.Topology.Algebra.Group.GroupTopology
+✔ [1452/1479] Built Mathlib.Logic.Small.Defs
+✔ [1453/1479] Built Mathlib.Topology.MetricSpace.ProperSpace
+✔ [1454/1479] Built Mathlib.Topology.MetricSpace.Basic
+✔ [1455/1480] Built Mathlib.Topology.MetricSpace.Cauchy
+✔ [1456/1480] Built Mathlib.Algebra.Order.Hom.Ring
+✔ [1457/1480] Built Mathlib.Topology.Algebra.Group.Quotient
+✔ [1458/1480] Built Mathlib.Logic.UnivLE
+✔ [1459/1480] Built Mathlib.Topology.Algebra.IsUniformGroup.Defs
+✔ [1460/1480] Built Mathlib.Logic.Small.Basic
+✔ [1461/1480] Built Mathlib.Topology.Order.Compact
+✔ [1462/1482] Built Mathlib.Topology.UniformSpace.Real
+✔ [1463/1482] Built Mathlib.Topology.Metrizable.Basic
+✔ [1464/1482] Built Mathlib.Topology.Algebra.Ring.Basic
+✔ [1465/1483] Built Mathlib.Data.Countable.Small
+✔ [1466/1483] Built Mathlib.Logic.Small.Set
+✔ [1467/1484] Built Mathlib.Topology.MetricSpace.Bounded
+✔ [1468/1484] Built Mathlib.Data.Sum.Order
+✔ [1469/1484] Built Mathlib.Order.SuccPred.CompleteLinearOrder
+✔ [1470/1484] Built Mathlib.Topology.Algebra.IsUniformGroup.Basic
+✔ [1471/1484] Built Mathlib.Topology.Metrizable.Uniformity
+✔ [1472/1484] Built Mathlib.SetTheory.Cardinal.Defs
+✔ [1473/1484] Built Mathlib.Topology.Algebra.Module.Basic
+✔ [1474/1496] Built Mathlib.Topology.Instances.Int
+✔ [1475/1496] Built Mathlib.Topology.Algebra.Field
+✔ [1476/1496] Built Mathlib.Topology.Bornology.Real
+✔ [1477/1496] Built Mathlib.Analysis.Normed.Group.Basic
+✔ [1478/1496] Built Mathlib.Order.Hom.Order
+✔ [1479/1499] Built Mathlib.Order.InitialSeg
+✔ [1480/1501] Built Mathlib.Analysis.Normed.Group.Int
+✔ [1481/1501] Built Mathlib.Analysis.Normed.Group.Subgroup
+✔ [1482/1502] Built Mathlib.Topology.Algebra.Order.Field
+✔ [1483/1502] Built Mathlib.Order.Interval.Set.ProjIcc
+✔ [1484/1502] Built Mathlib.Topology.UniformSpace.AbstractCompletion
+✔ [1485/1507] Built Mathlib.Topology.Bornology.Hom
+✔ [1486/1507] Built Mathlib.Order.FixedPoints
+✔ [1487/1507] Built Mathlib.Order.Interval.Set.Monotone
+✔ [1488/1507] Built Mathlib.Topology.Algebra.Ring.Real
+✔ [1489/1513] Built Mathlib.Topology.UniformSpace.Completion
+✔ [1490/1513] Built Mathlib.SetTheory.Cardinal.SchroederBernstein
+✔ [1491/1513] Built Mathlib.Topology.Filter
+✔ [1492/1515] Built Mathlib.Topology.EMetricSpace.Lipschitz
+✔ [1493/1515] Built Mathlib.Data.Fintype.Lattice
+✔ [1494/1515] Built Mathlib.Topology.Algebra.UniformMulAction
+✔ [1495/1515] Built Mathlib.Topology.Maps.Proper.Basic
+✔ [1496/1516] Built Mathlib.SetTheory.Cardinal.Order
+✔ [1497/1516] Built Mathlib.Analysis.Normed.Group.Continuity
+✔ [1498/1516] Built Mathlib.Topology.MetricSpace.Antilipschitz
+✔ [1499/1516] Built Mathlib.Algebra.Algebra.Pi
+✔ [1500/1516] Built Mathlib.Algebra.Algebra.Opposite
+✔ [1501/1520] Built Mathlib.Algebra.Algebra.RestrictScalars
+✔ [1502/1521] Built Mathlib.Topology.MetricSpace.Lipschitz
+✔ [1503/1524] Built Mathlib.SetTheory.Cardinal.Basic
+✔ [1504/1524] Built Mathlib.Topology.MetricSpace.Isometry
+✔ [1505/1524] Built Mathlib.RingTheory.NonUnitalSubring.Basic
+✔ [1506/1524] Built Mathlib.Analysis.Normed.Group.Submodule
+✔ [1507/1530] Built Mathlib.Analysis.Normed.Group.Constructions
+✔ [1508/1530] Built Mathlib.Algebra.Algebra.NonUnitalHom
+✔ [1509/1531] Built Mathlib.SetTheory.Cardinal.ENat
+✔ [1510/1531] Built Mathlib.Algebra.Group.Subgroup.Order
+✔ [1511/1533] Built Mathlib.Topology.Instances.Nat
+✔ [1512/1534] Built Mathlib.SetTheory.Cardinal.ToNat
+✔ [1513/1535] Built Mathlib.Algebra.Ring.Regular
+✔ [1514/1535] Built Mathlib.GroupTheory.Archimedean
+✔ [1515/1536] Built Mathlib.Topology.MetricSpace.IsometricSMul
+✔ [1516/1536] Built Mathlib.Algebra.Group.TypeTags.Finite
+✔ [1517/1536] Built Mathlib.SetTheory.Cardinal.Finite
+✔ [1518/1536] Built Mathlib.Algebra.Order.GroupWithZero.Finset
+✔ [1519/1536] Built Mathlib.Algebra.Equiv.TransferInstance
+✔ [1520/1540] Built Mathlib.Topology.Algebra.Order.Archimedean
+✔ [1521/1540] Built Mathlib.Analysis.Normed.Group.Bounded
+✔ [1522/1540] Built Mathlib.Topology.Instances.Rat
+✔ [1523/1543] Built Mathlib.Algebra.Group.Irreducible.Defs
+✔ [1524/1544] Built Mathlib.Algebra.Algebra.NonUnitalSubalgebra
+✔ [1525/1544] Built Mathlib.Algebra.Group.AddChar
+✔ [1526/1544] Built Mathlib.Algebra.Order.Group.Action
+✔ [1527/1544] Built Mathlib.LinearAlgebra.Quotient.Basic
+✔ [1528/1544] Built Mathlib.Analysis.Normed.Group.Rat
+✔ [1529/1544] Built Mathlib.Data.Finite.Card
+✔ [1530/1544] Built Mathlib.Algebra.Prime.Defs
+✔ [1531/1549] Built Mathlib.Data.Int.ModEq
+✔ [1532/1549] Built Mathlib.Data.Nat.Prime.Defs
+✔ [1533/1549] Built Mathlib.Algebra.Group.Subgroup.Finite
+✔ [1534/1552] Built Mathlib.Algebra.Group.Irreducible.Lemmas
+✔ [1535/1554] Built Mathlib.Algebra.CharP.Defs
+✔ [1536/1554] Built Mathlib.Algebra.GroupWithZero.Submonoid.Pointwise
+✔ [1537/1554] Built Mathlib.Algebra.Prime.Lemmas
+✔ [1538/1555] Built Mathlib.Algebra.Algebra.Subalgebra.Basic
+✔ [1539/1555] Built Mathlib.LinearAlgebra.Projection
+✔ [1540/1555] Built Mathlib.GroupTheory.Coset.Card
+✔ [1541/1557] Built Mathlib.Algebra.GroupWithZero.Subgroup
+✔ [1542/1560] Built Mathlib.Algebra.GroupWithZero.Associated
+✔ [1543/1560] Built Mathlib.Data.Set.Card
+✔ [1544/1562] Built Mathlib.Data.List.Prime
+✔ [1545/1566] Built Mathlib.Data.Nat.Prime.Basic
+✔ [1546/1566] Built Mathlib.Data.Nat.Prime.Infinite
+✔ [1547/1566] Built Mathlib.Order.Interval.Set.Infinite
+✔ [1548/1566] Built Mathlib.Topology.MetricSpace.Dilation
+✔ [1549/1569] Built Mathlib.Data.Nat.Factors
+✔ [1550/1569] Built Mathlib.GroupTheory.Index
+✔ [1551/1569] Built Mathlib.Analysis.Normed.Ring.Basic
+✔ [1552/1569] Built Mathlib.Algebra.IsPrimePow
+✔ [1553/1570] Built Mathlib.Dynamics.PeriodicPts.Lemmas
+✔ [1554/1570] Built Mathlib.Data.ENNReal.Action
+✔ [1555/1570] Built Mathlib.Topology.MetricSpace.DilationEquiv
+✔ [1556/1570] Built Mathlib.Data.Nat.PrimeFin
+✔ [1557/1574] Built Mathlib.Topology.Algebra.Module.LinearMap
+✔ [1558/1574] Built Mathlib.Analysis.Normed.Field.Basic
+✔ [1559/1580] Built Mathlib.LinearAlgebra.Basis.Defs
+✔ [1560/1583] Built Mathlib.Data.List.Pi
+✔ [1561/1583] Built Mathlib.Topology.Algebra.SeparationQuotient.Basic
+✔ [1562/1583] Built Mathlib.Data.Fintype.Quotient
+✔ [1563/1583] Built Mathlib.Data.DFinsupp.Defs
+✔ [1564/1583] Built Mathlib.Topology.MetricSpace.Algebra
+✔ [1565/1583] Built Mathlib.NumberTheory.Divisors
+✔ [1566/1584] Built Mathlib.Data.DFinsupp.Ext
+✔ [1567/1584] Built Mathlib.Data.DFinsupp.Module
+✔ [1568/1587] Built Mathlib.Topology.Algebra.Module.LinearMapPiProd
+✔ [1569/1588] Built Mathlib.Algebra.Module.Submodule.Bilinear
+✔ [1570/1588] Built Mathlib.Analysis.Normed.MulAction
+✔ [1571/1588] Built Mathlib.Tactic.SuppressCompilation
+✔ [1572/1588] Built Mathlib.Analysis.Normed.Group.Uniform
+✔ [1573/1589] Built Mathlib.Data.DFinsupp.Sigma
+✔ [1574/1589] Built Mathlib.Data.Finsupp.ToDFinsupp
+✔ [1575/1589] Built Mathlib.Data.DFinsupp.BigOperators
+✔ [1576/1591] Built Mathlib.Algebra.Group.Pointwise.Set.BigOperators
+✔ [1577/1591] Built Mathlib.Algebra.Module.Submodule.Pointwise
+✔ [1578/1592] Built Mathlib.GroupTheory.OrderOfElement
+✔ [1579/1592] Built Mathlib.Data.DFinsupp.Submonoid
+✔ [1580/1592] Built Mathlib.Analysis.Normed.Group.Hom
+✔ [1581/1594] Built Mathlib.Topology.Algebra.Module.Equiv
+✔ [1582/1597] Built Mathlib.Algebra.Ring.Submonoid.Pointwise
+✔ [1583/1597] Built Mathlib.Algebra.GroupWithZero.NonZeroDivisors
+✔ [1584/1597] Built Mathlib.Analysis.Normed.Ring.Lemmas
+✔ [1585/1598] Built Mathlib.Algebra.Order.Kleene
+✔ [1586/1599] Built Mathlib.GroupTheory.GroupAction.SubMulAction.Pointwise
+✔ [1587/1599] Built Mathlib.Algebra.Ring.NonZeroDivisors
+✔ [1588/1601] Built Mathlib.LinearAlgebra.DFinsupp
+✔ [1589/1601] Built Mathlib.Data.Set.Semiring
+✔ [1590/1601] Built Mathlib.Analysis.Normed.Field.Lemmas
+✔ [1591/1605] Built Mathlib.Algebra.Module.LinearMap.Star
+✔ [1592/1605] Built Mathlib.Algebra.Star.Prod
+✔ [1593/1605] Built Mathlib.Algebra.Star.Pointwise
+✔ [1594/1605] Built Mathlib.LinearAlgebra.TensorProduct.Basic
+✔ [1595/1605] Built Mathlib.Algebra.Star.Module
+✔ [1596/1606] Built Mathlib.Analysis.Normed.Module.Basic
+✔ [1597/1606] Built Mathlib.Algebra.Star.Center
+✔ [1598/1608] Built Mathlib.Algebra.Module.BigOperators
+✔ [1599/1609] Built Mathlib.Algebra.Star.StarAlgHom
+✔ [1600/1609] Built Mathlib.Algebra.Algebra.Bilinear
+✔ [1601/1611] Built Mathlib.RingTheory.Coprime.Basic
+✔ [1602/1611] Built Mathlib.Algebra.Field.IsField
+✔ [1603/1611] Built Mathlib.RingTheory.Coprime.Lemmas
+✔ [1604/1611] Built Mathlib.Algebra.Order.Interval.Finset.Basic
+✔ [1605/1612] Built Mathlib.Algebra.BigOperators.Intervals
+✔ [1606/1617] Built Mathlib.Algebra.Order.Antidiag.Prod
+✔ [1607/1620] Built Mathlib.Data.List.NatAntidiagonal
+✔ [1608/1620] Built Mathlib.Data.Multiset.NatAntidiagonal
+✔ [1609/1620] Built Mathlib.Algebra.Algebra.Operations
+✔ [1610/1628] Built Mathlib.RingTheory.Ideal.Defs
+✔ [1611/1628] Built Mathlib.Data.Finset.NatAntidiagonal
+✔ [1612/1631] Built Mathlib.Algebra.GroupWithZero.Idempotent
+✔ [1613/1631] Built Mathlib.Analysis.Normed.Operator.LinearIsometry
+✔ [1614/1632] Built Mathlib.RingTheory.Ideal.Lattice
+✔ [1615/1632] Built Mathlib.RingTheory.Nilpotent.Defs
+✔ [1616/1632] Built Mathlib.Algebra.BigOperators.NatAntidiagonal
+✔ [1617/1635] Built Mathlib.Algebra.Ring.Idempotent
+✔ [1618/1636] Built Mathlib.Data.Real.Star
+✔ [1619/1636] Built Mathlib.Algebra.Algebra.Subalgebra.Lattice
+✔ [1620/1636] Built Mathlib.Topology.Algebra.Star
+✔ [1621/1636] Built Mathlib.RingTheory.Ideal.Prime
+✔ [1622/1636] Built Mathlib.Data.Nat.Choose.Sum
+✔ [1623/1636] Built Mathlib.RingTheory.Ideal.Span
+✔ [1624/1638] Built Mathlib.Topology.Algebra.Module.Star
+✔ [1625/1638] Built Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
+✔ [1626/1639] Built Mathlib.RingTheory.Ideal.Maximal
+✔ [1627/1639] Built Mathlib.Logic.Encodable.Lattice
+✔ [1628/1639] Built Mathlib.Order.Filter.AtTopBot.Finset
+✔ [1629/1646] Built Mathlib.Algebra.Star.NonUnitalSubalgebra
+✔ [1630/1646] Built Mathlib.RingTheory.Ideal.Nonunits
+✔ [1631/1646] Built Mathlib.Algebra.BigOperators.Group.Finset.Indicator
+✔ [1632/1650] Built Mathlib.RingTheory.Ideal.Basic
+✔ [1633/1651] Built Mathlib.Order.Filter.AtTopBot.BigOperators
+✔ [1634/1653] Built Mathlib.Topology.Order.MonotoneConvergence
+✔ [1635/1656] Built Mathlib.Topology.Algebra.InfiniteSum.Defs
+✔ [1636/1656] Built Mathlib.Data.Finsupp.Fintype
+✔ [1637/1656] Built Mathlib.LinearAlgebra.Basis.Basic
+✔ [1638/1658] Built Mathlib.Algebra.Star.Subalgebra
+✔ [1639/1659] Built Mathlib.Topology.Algebra.InfiniteSum.Basic
+✔ [1640/1659] Built Mathlib.RingTheory.Ideal.Operations
+✔ [1641/1660] Built Mathlib.LinearAlgebra.FreeModule.Basic
+✔ [1642/1661] Built Mathlib.Algebra.CharP.Invertible
+✔ [1643/1661] Built Mathlib.Data.Complex.Basic
+✔ [1644/1661] Built Mathlib.LinearAlgebra.LinearPMap
+✔ [1645/1661] Built Mathlib.Topology.Algebra.InfiniteSum.Group
+✔ [1646/1662] Built Mathlib.Data.Finite.Sum
+✔ [1647/1662] Built Mathlib.Data.Complex.BigOperators
+✔ [1648/1662] Built Mathlib.Algebra.Algebra.Subalgebra.Tower
+✔ [1649/1662] Built Mathlib.LinearAlgebra.Basis.VectorSpace
+✔ [1650/1666] Built Mathlib.RingTheory.Ideal.Maps
+✔ [1651/1666] Built Mathlib.Algebra.BigOperators.RingEquiv
+✔ [1652/1671] Built Mathlib.Topology.Algebra.InfiniteSum.NatInt
+✔ [1653/1671] Built Mathlib.Data.Matrix.Defs
+✔ [1654/1674] Built Mathlib.Algebra.Star.BigOperators
+✔ [1655/1676] Built Mathlib.Algebra.Algebra.Spectrum.Basic
+✔ [1656/1676] Built Mathlib.Topology.Algebra.InfiniteSum.Order
+✔ [1657/1676] Built Mathlib.Data.Matrix.Diagonal
+✔ [1658/1676] Built Mathlib.Topology.Algebra.InfiniteSum.Constructions
+✔ [1659/1676] Built Mathlib.LinearAlgebra.Basis.Prod
+✔ [1660/1679] Built Mathlib.LinearAlgebra.Basis.Fin
+✔ [1661/1682] Built Mathlib.LinearAlgebra.Basis.SMul
+✔ [1662/1682] Built Mathlib.Topology.Algebra.InfiniteSum.Ring
+✔ [1663/1684] Built Mathlib.LinearAlgebra.Finsupp.VectorSpace
+✔ [1664/1685] Built Mathlib.Algebra.Star.Unitary
+✔ [1665/1685] Built Mathlib.RingTheory.AlgebraTower
+✔ [1666/1686] Built Mathlib.Data.Matrix.Mul
+✔ [1667/1687] Built Mathlib.Topology.Instances.NNReal.Lemmas
+✔ [1668/1687] Built Mathlib.Topology.Algebra.InfiniteSum.Field
+✔ [1669/1687] Built Mathlib.LinearAlgebra.StdBasis
+✔ [1670/1687] Built Mathlib.Topology.Algebra.InfiniteSum.Module
+✔ [1671/1690] Built Mathlib.Topology.Instances.RealVectorSpace
+✔ [1672/1693] Built Mathlib.Analysis.CStarAlgebra.Basic
+✔ [1673/1693] Built Mathlib.Data.Rat.Encodable
+✔ [1674/1693] Built Mathlib.Data.Real.Sqrt
+✔ [1675/1693] Built Mathlib.Topology.MetricSpace.ProperSpace.Real
+✔ [1676/1694] Built Mathlib.Data.Matrix.Basic
+✔ [1677/1694] Built Mathlib.Algebra.QuadraticDiscriminant
+✔ [1678/1695] Built Mathlib.GroupTheory.GroupAction.Pointwise
+✔ [1679/1698] Built Mathlib.Data.Complex.Norm
+✔ [1680/1698] Built Mathlib.Data.Matrix.Basis
+✔ [1681/1698] Built Mathlib.Analysis.Convex.Hull
+✔ [1682/1698] Built Mathlib.Topology.Bornology.Absorbs
+✔ [1683/1700] Built Mathlib.Data.Matrix.Composition
+✔ [1684/1700] Built Mathlib.Data.Complex.Order
+✔ [1685/1703] Built Mathlib.LinearAlgebra.Matrix.StdBasis
+✔ [1686/1703] Built Mathlib.Algebra.Notation.Lemmas
+✔ [1687/1705] Built Mathlib.Data.Matrix.ConjTranspose
+✔ [1688/1706] Built Mathlib.Analysis.LocallyConvex.Basic
+✔ [1689/1707] Built Mathlib.Algebra.Order.Pi
+✔ [1690/1707] Built Mathlib.Topology.MetricSpace.Equicontinuity
+✔ [1691/1707] Built Mathlib.Topology.Algebra.UniformConvergence
+✔ [1692/1707] Built Mathlib.Analysis.RCLike.Basic
+✔ [1693/1707] Built Mathlib.Analysis.Convex.Function
+✔ [1694/1707] Built Mathlib.Data.Matrix.RowCol
+✔ [1695/1707] Built Mathlib.Data.Matrix.Block
+✔ [1696/1707] Built Mathlib.Analysis.LocallyConvex.BalancedCoreHull
+✔ [1697/1707] Built Mathlib.Topology.Algebra.Equicontinuity
+✔ [1698/1709] Built Mathlib.Topology.Algebra.FilterBasis
+✔ [1699/1709] Built Mathlib.Data.Multiset.Sort
+✔ [1700/1709] Built Mathlib.Data.Finset.Sort
+✔ [1701/1718] Built Mathlib.Analysis.InnerProductSpace.Defs
+✔ [1702/1720] Built Mathlib.Data.Matrix.Notation
+✔ [1703/1720] Built Mathlib.Tactic.ProxyType
+✔ [1704/1723] Built Mathlib.Topology.Algebra.Affine
+✔ [1705/1723] Built Mathlib.Analysis.Convex.Strict
+✔ [1706/1723] Built Mathlib.Tactic.DeriveFintype
+✔ [1707/1723] Built Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
+✔ [1708/1723] Built Mathlib.Algebra.Order.Interval.Set.Instances
+✔ [1709/1723] Built Mathlib.LinearAlgebra.AffineSpace.Pointwise
+✔ [1710/1724] Built Mathlib.Data.Sign
+✔ [1711/1724] Built Mathlib.Analysis.Seminorm
+✔ [1712/1724] Built Mathlib.Topology.Order.ProjIcc
+✔ [1713/1733] Built Mathlib.Topology.UnitInterval
+✔ [1714/1734] Built Mathlib.Topology.Hom.ContinuousEvalConst
+✔ [1715/1734] Built Mathlib.LinearAlgebra.Matrix.ToLin
+✔ [1716/1734] Built Mathlib.Topology.Hom.ContinuousEval
+✔ [1717/1737] Built Mathlib.LinearAlgebra.AffineSpace.Combination
+✔ [1718/1737] Built Mathlib.Analysis.LocallyConvex.Bounded
+✔ [1719/1747] Built Mathlib.Topology.CompactOpen
+✔ [1720/1748] Built Mathlib.Algebra.DirectSum.Basic
+✔ [1721/1748] Built Mathlib.Topology.Algebra.Module.UniformConvergence
+✔ [1722/1750] Built Mathlib.Data.Complex.Module
+✔ [1723/1750] Built Mathlib.LinearAlgebra.AffineSpace.Independent
+✔ [1724/1752] Built Mathlib.Analysis.Normed.Module.Span
+✔ [1725/1752] Built Mathlib.Topology.Path
+✔ [1726/1752] Built Mathlib.LinearAlgebra.TensorProduct.Associator
+✔ [1727/1752] Built Mathlib.Logic.Equiv.Embedding
+✔ [1728/1752] Built Mathlib.Algebra.DirectSum.Module
+✔ [1729/1752] Built Mathlib.Topology.Connected.PathConnected
+✔ [1730/1753] Built Mathlib.Data.Fintype.CardEmbedding
+✔ [1731/1753] Built Mathlib.LinearAlgebra.AffineSpace.Basis
+✔ [1732/1753] Built Mathlib.Algebra.DirectSum.Finsupp
+✔ [1733/1753] Built Mathlib.Topology.Connected.LocPathConnected
+✔ [1734/1760] Built Mathlib.Analysis.Convex.PathConnected
+✔ [1735/1760] Built Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+✔ [1736/1761] Built Mathlib.Analysis.Complex.Basic
+✔ [1737/1762] Built Mathlib.Data.Fintype.Inv
+✔ [1738/1762] Built Mathlib.Algebra.BigOperators.Module
+✔ [1739/1762] Built Mathlib.Logic.Equiv.Fintype
+✔ [1740/1762] Built Mathlib.Algebra.Order.Field.Power
+✔ [1741/1764] Built Mathlib.Analysis.InnerProductSpace.Basic
+✔ [1742/1766] Built Mathlib.Analysis.Convex.Combination
+✔ [1743/1766] Built Mathlib.Analysis.Convex.Topology
+✔ [1744/1772] Built Mathlib.LinearAlgebra.TensorProduct.Tower
+✔ [1745/1772] Built Mathlib.Topology.Algebra.Module.LocallyConvex
+✔ [1746/1776] Built Mathlib.LinearAlgebra.Multilinear.Basic
+✔ [1747/1776] Built Mathlib.Algebra.MonoidAlgebra.Defs
+✔ [1748/1776] Built Mathlib.Data.Nat.Cast.WithTop
+✔ [1749/1780] Built Mathlib.Data.Nat.WithBot
+✔ [1750/1780] Built Mathlib.LinearAlgebra.DirectSum.TensorProduct
+✔ [1751/1785] Built Mathlib.Algebra.MonoidAlgebra.Support
+✔ [1752/1785] Built Mathlib.Topology.Algebra.Module.Multilinear.Basic
+✔ [1753/1787] Built Mathlib.Algebra.Polynomial.Basic
+✔ [1754/1787] Built Mathlib.LinearAlgebra.DirectSum.Finsupp
+✔ [1755/1787] Built Mathlib.Analysis.LocallyConvex.WithSeminorms
+✔ [1756/1787] Built Mathlib.Algebra.MonoidAlgebra.Degree
+✔ [1757/1787] Built Mathlib.Topology.Algebra.Module.Multilinear.Bounded
+✔ [1758/1787] Built Mathlib.Algebra.Polynomial.Coeff
+✔ [1759/1788] Built Mathlib.Algebra.Polynomial.Monomial
+✔ [1760/1788] Built Mathlib.Analysis.Normed.Group.InfiniteSum
+✔ [1761/1788] Built Mathlib.Algebra.Polynomial.Eval.Defs
+✔ [1762/1788] Built Mathlib.Analysis.Asymptotics.Defs
+✔ [1763/1791] Built Mathlib.Algebra.Polynomial.Degree.Definitions
+✔ [1764/1792] Built Mathlib.Algebra.Order.Group.DenselyOrdered
+✔ [1765/1792] Built Mathlib.LinearAlgebra.TensorProduct.Basis
+✔ [1766/1792] Built Mathlib.Algebra.Polynomial.Eval.Coeff
+✔ [1767/1793] Built Mathlib.Algebra.Polynomial.Degree.Monomial
+✔ [1768/1797] Built Mathlib.Order.Filter.IsBounded
+✔ [1769/1797] Built Mathlib.Topology.Compactness.Bases
+✔ [1770/1797] Built Mathlib.Algebra.Polynomial.Degree.Operations
+✔ [1771/1797] Built Mathlib.Logic.Equiv.PartialEquiv
+✔ [1772/1797] Built Mathlib.Algebra.Module.Projective
+✔ [1773/1797] Built Mathlib.Algebra.Polynomial.Degree.Support
+✔ [1774/1797] Built Mathlib.Order.Copy
+✔ [1775/1797] Built Mathlib.Algebra.Polynomial.Degree.SmallDegree
+✔ [1776/1797] Built Mathlib.Algebra.Polynomial.Degree.Domain
+✔ [1777/1799] Built Mathlib.Order.LiminfLimsup
+✔ [1778/1799] Built Mathlib.Topology.Algebra.SeparationQuotient.Section
+✔ [1779/1803] Built Mathlib.Algebra.Polynomial.Degree.TrailingDegree
+✔ [1780/1803] Built Mathlib.Topology.Sets.Opens
+✔ [1781/1805] Built Mathlib.Algebra.Polynomial.Degree.Units
+✔ [1782/1805] Built Mathlib.Algebra.BigOperators.WithTop
+✔ [1783/1805] Built Mathlib.Topology.MetricSpace.Pseudo.Real
+✔ [1784/1805] Built Mathlib.Topology.Algebra.Order.LiminfLimsup
+✔ [1785/1805] Built Mathlib.Topology.Order.Lattice
+✔ [1786/1805] Built Mathlib.Algebra.Polynomial.Eval.Degree
+✔ [1787/1808] Built Mathlib.Topology.PartialHomeomorph
+✔ [1788/1808] Built Mathlib.Data.ENNReal.BigOperators
+✔ [1789/1808] Built Mathlib.Topology.Algebra.Module.Multilinear.Topology
+✔ [1790/1808] Built Mathlib.Algebra.Group.NatPowAssoc
+✔ [1791/1808] Built Mathlib.Analysis.Normed.Order.Lattice
+✔ [1792/1812] Built Mathlib.Algebra.Polynomial.Degree.Lemmas
+✔ [1793/1812] Built Mathlib.Topology.Algebra.Module.StrongTopology
+✔ [1794/1812] Built Mathlib.Topology.Algebra.Algebra
+✔ [1795/1813] Built Mathlib.Analysis.Asymptotics.Lemmas
+✔ [1796/1814] Built Mathlib.Topology.Instances.ENNReal.Lemmas
+✔ [1797/1817] Built Mathlib.Algebra.Polynomial.EraseLead
+✔ [1798/1817] Built Mathlib.Algebra.GeomSum
+✔ [1799/1817] Built Mathlib.Data.Nat.Choose.Bounds
+✔ [1800/1817] Built Mathlib.Data.EReal.Inv
+✔ [1801/1817] Built Mathlib.Order.Filter.AtTopBot.ModEq
+✔ [1802/1820] Built Mathlib.Algebra.Polynomial.Eval.Algebra
+✔ [1803/1824] Built Mathlib.Topology.Algebra.InfiniteSum.Real
+✔ [1804/1824] Built Mathlib.Algebra.Polynomial.Reverse
+✔ [1805/1824] Built Mathlib.Topology.Semicontinuous
+✔ [1806/1824] Built Mathlib.RingTheory.Ideal.Quotient.Defs
+✔ [1807/1824] Built Mathlib.Analysis.Normed.Ring.InfiniteSum
+✔ [1808/1824] Built Mathlib.RingTheory.Polynomial.Pochhammer
+✔ [1809/1825] Built Mathlib.Algebra.Polynomial.Monic
+✔ [1810/1827] Built Mathlib.Topology.Algebra.Ring.Ideal
+✔ [1811/1829] Built Mathlib.Topology.Instances.EReal.Lemmas
+✔ [1812/1829] Built Mathlib.Analysis.NormedSpace.OperatorNorm.Basic
+✔ [1813/1830] Built Mathlib.LinearAlgebra.Dimension.Basic
+✔ [1814/1830] Built Mathlib.LinearAlgebra.Basis.Submodule
+✔ [1815/1831] Built Mathlib.GroupTheory.QuotientGroup.Finite
+✔ [1816/1831] Built Mathlib.Algebra.Module.Submodule.IterateMapComap
+✔ [1817/1832] Built Mathlib.Analysis.SpecificLimits.Basic
+✔ [1818/1832] Built Mathlib.Order.PartialSups
+✔ [1819/1832] Built Mathlib.LinearAlgebra.Dimension.Finrank
+✔ [1820/1832] Built Mathlib.Analysis.NormedSpace.OperatorNorm.NNNorm
+✔ [1821/1837] Built Mathlib.Algebra.Order.PartialSups
+✔ [1822/1837] Built Mathlib.GroupTheory.Finiteness
+✔ [1823/1837] Built Mathlib.RingTheory.Ideal.Quotient.Basic
+✔ [1824/1845] Built Mathlib.Tactic.Algebraize
+✔ [1825/1852] Built Mathlib.Analysis.SpecificLimits.Normed
+✔ [1826/1852] Built Mathlib.RingTheory.Finiteness.Defs
+✔ [1827/1852] Built Mathlib.Logic.Small.List
+✔ [1828/1852] Built Mathlib.Order.SuccPred.InitialSeg
+✔ [1829/1855] Built Mathlib.SetTheory.Ordinal.Basic
+✔ [1830/1855] Built Mathlib.RingTheory.Finiteness.Basic
+✔ [1831/1855] Built Mathlib.Analysis.Normed.Ring.Units
+✔ [1832/1859] Built Mathlib.SetTheory.Cardinal.UnivLE
+✔ [1833/1859] Built Mathlib.SetTheory.Ordinal.Arithmetic
+✔ [1834/1859] Built Mathlib.RingTheory.Ideal.Prod
+✔ [1835/1861] Built Mathlib.LinearAlgebra.Isomorphisms
+✔ [1836/1862] Built Mathlib.RingTheory.Finiteness.Finsupp
+✔ [1837/1864] Built Mathlib.RingTheory.Noetherian.Defs
+✔ [1838/1869] Built Mathlib.Algebra.EuclideanDomain.Defs
+✔ [1839/1869] Built Mathlib.Algebra.Ring.Associated
+✔ [1840/1872] Built Mathlib.Algebra.EuclideanDomain.Field
+✔ [1841/1873] Built Mathlib.SetTheory.Ordinal.Family
+✔ [1842/1873] Built Mathlib.Algebra.GroupWithZero.Submonoid.Primal
+✔ [1843/1873] Built Mathlib.Algebra.EuclideanDomain.Basic
+✔ [1844/1873] Built Mathlib.Analysis.NormedSpace.OperatorNorm.Bilinear
+✔ [1845/1874] Built Mathlib.LinearAlgebra.Finsupp.Pi
+✔ [1846/1879] Built Mathlib.SetTheory.Ordinal.Exponential
+✔ [1847/1879] Built Mathlib.SetTheory.Ordinal.Enum
+✔ [1848/1881] Built Mathlib.RingTheory.UniqueFactorizationDomain.Defs
+✔ [1849/1883] Built Mathlib.Algebra.Order.Group.Finset
+✔ [1850/1883] Built Mathlib.Data.Finsupp.Order
+✔ [1851/1883] Built Mathlib.SetTheory.Ordinal.FixedPoint
+✔ [1852/1883] Built Mathlib.LinearAlgebra.Dimension.Subsingleton
+✔ [1853/1884] Built Mathlib.Algebra.GCDMonoid.Basic
+✔ [1854/1886] Built Mathlib.RingTheory.UniqueFactorizationDomain.Ideal
+✔ [1855/1888] Built Mathlib.SetTheory.Cardinal.Aleph
+✔ [1856/1888] Built Mathlib.Analysis.NormedSpace.OperatorNorm.NormedSpace
+✔ [1857/1892] Built Mathlib.Data.Finsupp.Multiset
+✔ [1858/1892] Built Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
+✔ [1859/1894] Built Mathlib.SetTheory.Cardinal.Arithmetic
+✔ [1860/1894] Built Mathlib.RingTheory.LocalRing.Defs
+✔ [1861/1894] Built Mathlib.Tactic.IntervalCases
+✔ [1862/1894] Built Mathlib.RingTheory.PrincipalIdealDomain
+✔ [1863/1894] Built Mathlib.SetTheory.Cardinal.Finsupp
+✔ [1864/1894] Built Mathlib.Analysis.NormedSpace.OperatorNorm.Mul
+✔ [1865/1894] Built Mathlib.SetTheory.Cardinal.Cofinality
+✔ [1866/1897] Built Mathlib.RingTheory.LocalRing.Basic
+✔ [1867/1897] Built Mathlib.SetTheory.Cardinal.Regular
+✔ [1868/1898] Built Mathlib.Topology.GDelta.Basic
+✔ [1869/1902] Built Mathlib.SetTheory.Cardinal.Pigeonhole
+✔ [1870/1902] Built Mathlib.Topology.Baire.CompleteMetrizable
+✔ [1871/1902] Built Mathlib.LinearAlgebra.SesquilinearForm
+✔ [1872/1902] Built Mathlib.Topology.Baire.Lemmas
+✔ [1873/1902] Built Mathlib.Analysis.Normed.Group.AddTorsor
+✔ [1874/1908] Built Mathlib.LinearAlgebra.AffineSpace.Restrict
+✔ [1875/1908] Built Mathlib.LinearAlgebra.Basis.Cardinality
+✔ [1876/1908] Built Mathlib.Analysis.NormedSpace.Real
+✔ [1877/1910] Built Mathlib.Topology.MetricSpace.HausdorffDistance
+✔ [1878/1911] Built Mathlib.RingTheory.Finiteness.Cardinality
+✔ [1879/1912] Built Mathlib.Analysis.Asymptotics.Theta
+✔ [1880/1913] Built Mathlib.Topology.MetricSpace.Thickening
+✔ [1881/1913] Built Mathlib.Analysis.Normed.Group.Lemmas
+✔ [1882/1913] Built Mathlib.LinearAlgebra.FreeModule.Finite.Basic
+✔ [1883/1913] Built Mathlib.RingTheory.OrzechProperty
+✔ [1884/1913] Built Mathlib.RingTheory.Noetherian.Basic
+✔ [1885/1913] Built Mathlib.Analysis.Normed.Affine.Isometry
+✔ [1886/1913] Built Mathlib.Analysis.Normed.Affine.AddTorsor
+✔ [1887/1916] Built Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
+✔ [1888/1916] Built Mathlib.Analysis.NormedSpace.RieszLemma
+✔ [1889/1916] Built Mathlib.RingTheory.Noetherian.Orzech
+✔ [1890/1917] Built Mathlib.Logic.Equiv.Multiset
+✔ [1891/1917] Built Mathlib.Analysis.Normed.Group.Pointwise
+✔ [1892/1917] Built Mathlib.Logic.Equiv.Finset
+✔ [1893/1917] Built Mathlib.Analysis.NormedSpace.Multilinear.Basic
+✔ [1894/1919] Built Mathlib.LinearAlgebra.InvariantBasisNumber
+✔ [1895/1919] Built Mathlib.Logic.Encodable.Pi
+✔ [1896/1919] Built Mathlib.Analysis.NormedSpace.Pointwise
+✔ [1897/1921] Built Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+✔ [1898/1923] Built Mathlib.Algebra.MonoidAlgebra.MapDomain
+✔ [1899/1923] Built Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+✔ [1900/1925] Built Mathlib.Analysis.NormedSpace.RCLike
+✔ [1901/1925] Built Mathlib.Algebra.Group.UniqueProds.Basic
+✔ [1902/1926] Built Mathlib.LinearAlgebra.Dimension.Free
+✔ [1903/1926] Built Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
+✔ [1904/1926] Built Mathlib.Analysis.Normed.Operator.Banach
+✔ [1905/1926] Built Mathlib.Analysis.InnerProductSpace.Continuous
+✔ [1906/1926] Built Mathlib.Algebra.FreeMonoid.UniqueProds
+✔ [1907/1930] Built Mathlib.Algebra.EuclideanDomain.Int
+✔ [1908/1930] Built Mathlib.LinearAlgebra.FiniteDimensional.Defs
+✔ [1909/1930] Built Mathlib.Algebra.Regular.Pow
+✔ [1910/1932] Built Mathlib.Algebra.MonoidAlgebra.Basic
+✔ [1911/1932] Built Mathlib.Data.Finsupp.Antidiagonal
+✔ [1912/1932] Built Mathlib.LinearAlgebra.Dimension.Constructions
+✔ [1913/1932] Built Mathlib.Algebra.Algebra.Subalgebra.Prod
+✔ [1914/1932] Built Mathlib.Algebra.FreeAlgebra
+✔ [1915/1932] Built Mathlib.Analysis.InnerProductSpace.LinearMap
+✔ [1916/1932] Built Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
+✔ [1917/1934] Built Mathlib.Algebra.Polynomial.AlgebraMap
+✔ [1918/1934] Built Mathlib.RingTheory.Adjoin.Polynomial
+✔ [1919/1938] Built Mathlib.RingTheory.Adjoin.Basic
+✔ [1920/1938] Built Mathlib.Order.PiLex
+✔ [1921/1942] Built Mathlib.Algebra.MvPolynomial.Basic
+✔ [1922/1942] Built Mathlib.Algebra.Order.Group.PiLex
+✔ [1923/1949] Built Mathlib.Data.DFinsupp.NeLocus
+✔ [1924/1949] Built Mathlib.LinearAlgebra.Dimension.Finite
+✔ [1925/1951] Built Mathlib.Data.DFinsupp.Order
+✔ [1926/1951] Built Mathlib.Data.Finsupp.Fin
+✔ [1927/1956] Built Mathlib.Algebra.Polynomial.BigOperators
+✔ [1928/1956] Built Mathlib.Algebra.Ring.Action.Submonoid
+✔ [1929/1956] Built Mathlib.LinearAlgebra.Dimension.RankNullity
+✔ [1930/1956] Built Mathlib.Algebra.Ring.Fin
+✔ [1931/1956] Built Mathlib.Data.DFinsupp.Lex
+✔ [1932/1956] Built Mathlib.Algebra.BigOperators.Finsupp.Fin
+✔ [1933/1957] Built Mathlib.LinearAlgebra.FiniteDimensional.Basic
+✔ [1934/1957] Built Mathlib.Algebra.MvPolynomial.Eval
+✔ [1935/1958] Built Mathlib.Algebra.Algebra.Subalgebra.Operations
+✔ [1936/1958] Built Mathlib.Data.Finsupp.Lex
+✔ [1937/1958] Built Mathlib.LinearAlgebra.Dimension.DivisionRing
+✔ [1938/1960] Built Mathlib.Algebra.MvPolynomial.Rename
+✔ [1939/1960] Built Mathlib.Algebra.GCDMonoid.Nat
+✔ [1940/1960] Built Mathlib.Algebra.GCDMonoid.Multiset
+✔ [1941/1961] Built Mathlib.LinearAlgebra.Dimension.LinearMap
+✔ [1942/1961] Built Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+✔ [1943/1964] Built Mathlib.GroupTheory.Perm.Basic
+✔ [1944/1964] Built Mathlib.Combinatorics.Enumerative.Composition
+✔ [1945/1969] Built Mathlib.Algebra.MvPolynomial.Degrees
+✔ [1946/1969] Built Mathlib.GroupTheory.Perm.Support
+✔ [1947/1969] Built Mathlib.Combinatorics.Enumerative.Partition
+✔ [1948/1969] Built Mathlib.Algebra.MvPolynomial.Variables
+✔ [1949/1969] Built Mathlib.Analysis.InnerProductSpace.Orthonormal
+✔ [1950/1970] Built Mathlib.Data.Int.Order.Units
+✔ [1951/1970] Built Mathlib.Data.Fintype.Perm
+✔ [1952/1970] Built Mathlib.GroupTheory.Perm.List
+✔ [1953/1970] Built Mathlib.GroupTheory.Perm.Finite
+✔ [1954/1970] Built Mathlib.Algebra.MvPolynomial.Equiv
+✔ [1955/1972] Built Mathlib.Algebra.MvPolynomial.CommRing
+✔ [1956/1974] Built Mathlib.Data.List.Iterate
+✔ [1957/1974] Built Mathlib.Analysis.InnerProductSpace.Subspace
+✔ [1958/1976] Built Mathlib.GroupTheory.Perm.Sign
+✔ [1959/1978] Built Mathlib.RingTheory.Ideal.Quotient.Operations
+✔ [1960/1978] Built Mathlib.Data.Nat.GCD.BigOperators
+✔ [1961/1978] Built Mathlib.Tactic.Group
+✔ [1962/1978] Built Mathlib.RingTheory.Polynomial.Basic
+✔ [1963/1978] Built Mathlib.Analysis.InnerProductSpace.Symmetric
+✔ [1964/1983] Built Mathlib.Tactic.NormNum.GCD
+✔ [1965/1983] Built Mathlib.Analysis.InnerProductSpace.Orthogonal
+✔ [1966/1983] Built Mathlib.GroupTheory.Perm.Option
+✔ [1967/1983] Built Mathlib.LinearAlgebra.Multilinear.Basis
+✔ [1968/1984] Built Mathlib.RingTheory.Adjoin.FG
+✔ [1969/1984] Built Mathlib.GroupTheory.Perm.Cycle.Basic
+✔ [1970/1984] Built Mathlib.GroupTheory.NoncommPiCoprod
+✔ [1971/1985] Built Mathlib.RingTheory.Adjoin.Tower
+✔ [1972/1987] Built Mathlib.LinearAlgebra.Matrix.SemiringInverse
+✔ [1973/1987] Built Mathlib.GroupTheory.Perm.Closure
+✔ [1974/1987] Built Mathlib.Data.Matrix.Invertible
+✔ [1975/1988] Built Mathlib.GroupTheory.Perm.Cycle.Factors
+✔ [1976/1988] Built Mathlib.LinearAlgebra.Matrix.Trace
+✔ [1977/1995] Built Mathlib.LinearAlgebra.Alternating.Basic
+✔ [1978/1997] Built Mathlib.GroupTheory.Perm.Cycle.Type
+✔ [1979/1998] Built Mathlib.RingTheory.FiniteType
+✔ [1980/1998] Built Mathlib.Order.Atoms.Finite
+✔ [1981/1998] Built Mathlib.LinearAlgebra.Finsupp.Span
+✔ [1982/1998] Built Mathlib.Tactic.ComputeDegree
+✔ [1983/2000] Built Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+✔ [1984/2000] Built Mathlib.Order.CompactlyGenerated.Intervals
+✔ [1985/2007] Built Mathlib.GroupTheory.Perm.Fin
+✔ [1986/2010] Built Mathlib.Control.Bifunctor
+✔ [1987/2010] Built Mathlib.Data.Rel
+✔ [1988/2012] Built Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+✔ [1989/2012] Built Mathlib.Logic.Equiv.Functor
+✔ [1990/2012] Built Mathlib.RingTheory.Ideal.Colon
+✔ [1991/2012] Built Mathlib.Algebra.DirectSum.Decomposition
+✔ [1992/2014] Built Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+✔ [1993/2014] Built Mathlib.Order.RelSeries
+✔ [1994/2014] Built Mathlib.LinearAlgebra.Matrix.Polynomial
+✔ [1995/2014] Built Mathlib.Analysis.Convex.Jensen
+✔ [1996/2014] Built Mathlib.LinearAlgebra.Matrix.MvPolynomial
+✔ [1997/2014] Built Mathlib.LinearAlgebra.Matrix.Reindex
+✔ [1998/2014] Built Mathlib.Order.JordanHolder
+✔ [1999/2014] Built Mathlib.Analysis.Convex.Slope
+✔ [2000/2020] Built Mathlib.LinearAlgebra.Matrix.Basis
+✔ [2001/2020] Built Mathlib.LinearAlgebra.Matrix.Adjugate
+✔ [2002/2023] Built Mathlib.Algebra.CharP.Basic
+✔ [2003/2028] Built Mathlib.Data.Fintype.Units
+✔ [2004/2028] Built Mathlib.Analysis.Complex.Asymptotics
+✔ [2005/2029] Built Mathlib.RingTheory.SimpleModule.Basic
+✔ [2006/2029] Built Mathlib.Algebra.Order.CauSeq.BigOperators
+✔ [2007/2031] Built Mathlib.Data.ZMod.Basic
+✔ [2008/2031] Built Mathlib.Topology.Algebra.Module.Simple
+✔ [2009/2031] Built Mathlib.Data.ZMod.IntUnitsPower
+✔ [2010/2031] Built Mathlib.Analysis.Normed.Group.Quotient
+✔ [2011/2031] Built Mathlib.Data.Int.SuccPred
+✔ [2012/2033] Built Mathlib.Algebra.ModEq
+✔ [2013/2038] Built Mathlib.Algebra.Ring.NegOnePow
+✔ [2014/2038] Built Mathlib.Data.Complex.Exponential
+✔ [2015/2040] Built Mathlib.Tactic.Order.CollectFacts
+✔ [2016/2040] Built Mathlib.Algebra.Field.NegOnePow
+✔ [2017/2040] Built Mathlib.Algebra.Group.Units.Opposite
+✔ [2018/2040] Built Mathlib.Tactic.Order.Graph.Basic
+✔ [2019/2040] Built Mathlib.Tactic.Order.Preprocessing
+✔ [2020/2040] Built Mathlib.Algebra.Ring.Periodic
+✔ [2021/2041] Built Mathlib.Algebra.Ring.AddAut
+✔ [2022/2041] Built Mathlib.Tactic.Order.Graph.Tarjan
+✔ [2023/2043] Built Mathlib.Data.Nat.Log
+✔ [2024/2047] Built Mathlib.Algebra.Field.Periodic
+✔ [2025/2048] Built Mathlib.Data.List.Palindrome
+✔ [2026/2048] Built Mathlib.Tactic.Order
+✔ [2027/2048] Built Mathlib.Data.Complex.Trigonometric
+✔ [2028/2051] Built Mathlib.Data.Nat.Cast.Field
+✔ [2029/2052] Built Mathlib.RingTheory.TensorProduct.Basic
+✔ [2030/2052] Built Mathlib.Data.Nat.Digits
+✔ [2031/2057] Built Mathlib.Order.Circular
+✔ [2032/2057] Built Mathlib.Algebra.Group.Nat.Range
+✔ [2033/2057] Built Mathlib.Analysis.SpecialFunctions.Exp
+✔ [2034/2062] Built Mathlib.RingTheory.Multiplicity
+✔ [2035/2062] Built Mathlib.Data.Nat.Count
+✔ [2036/2062] Built Mathlib.GroupTheory.Divisible
+✔ [2037/2063] Built Mathlib.Data.Matrix.Kronecker
+✔ [2038/2063] Built Mathlib.Topology.SeparatedMap
+✔ [2039/2063] Built Mathlib.NumberTheory.Padics.PadicVal.Defs
+✔ [2040/2065] Built Mathlib.Data.Nat.Multiplicity
+✔ [2041/2065] Built Mathlib.Data.Nat.Periodic
+✔ [2042/2067] Built Mathlib.Topology.Instances.ZMultiples
+✔ [2043/2067] Built Mathlib.Algebra.CharZero.Quotient
+✔ [2044/2067] Built Mathlib.Topology.Instances.Sign
+✔ [2045/2067] Built Mathlib.Algebra.Order.ToIntervalMod
+✔ [2046/2072] Built Mathlib.Topology.IsLocalHomeomorph
+✔ [2047/2076] Built Mathlib.Data.Nat.Factorization.Defs
+✔ [2048/2076] Built Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+✔ [2049/2076] Built Mathlib.Algebra.CharP.Lemmas
+✔ [2050/2077] Built Mathlib.Data.Nat.Factorization.Induction
+✔ [2051/2077] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+✔ [2052/2077] Built Mathlib.Data.ENNReal.Holder
+✔ [2053/2077] Built Mathlib.Analysis.SpecialFunctions.Log.Basic
+✔ [2054/2077] Built Mathlib.Data.Nat.Factorization.Basic
+✔ [2055/2080] Built Mathlib.Algebra.CharP.Two
+✔ [2056/2081] Built Mathlib.Topology.Instances.Matrix
+✔ [2057/2081] Built Mathlib.Data.Fintype.Order
+✔ [2058/2081] Built Mathlib.Analysis.Normed.Lp.WithLp
+✔ [2059/2083] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+✔ [2060/2083] Built Mathlib.Data.Nat.Totient
+✔ [2061/2083] Built Mathlib.Data.Real.ConjExponents
+✔ [2062/2089] Built Mathlib.Util.Superscript
+✔ [2063/2099] Built Mathlib.LinearAlgebra.UnitaryGroup
+✔ [2064/2099] Built Mathlib.Data.Fintype.Sort
+✔ [2065/2100] Built Mathlib.LinearAlgebra.Determinant
+✔ [2066/2104] Built Mathlib.Topology.Algebra.Module.Determinant
+✔ [2067/2104] Built Mathlib.Tactic.Positivity.Finset
+✔ [2068/2109] Built Mathlib.Tactic.Peel
+✔ [2069/2109] Built Mathlib.Tactic.Positivity
+✔ [2070/2109] Built Mathlib.Topology.Instances.AddCircle
+✔ [2071/2109] Built Mathlib.LinearAlgebra.Multilinear.Curry
+✔ [2072/2109] Built Mathlib.Analysis.Convex.EGauge
+✔ [2073/2112] Built Mathlib.Analysis.NormedSpace.OperatorNorm.Asymptotics
+✔ [2074/2112] Built Mathlib.Analysis.Normed.Group.AddCircle
+✔ [2075/2112] Built Mathlib.Analysis.Calculus.TangentCone
+✔ [2076/2116] Built Mathlib.Topology.Algebra.Module.FiniteDimension
+✔ [2077/2116] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle
+✔ [2078/2117] Built Mathlib.Data.ENat.Lattice
+✔ [2079/2119] Built Mathlib.Analysis.Asymptotics.TVS
+✔ [2080/2120] Built Mathlib.Analysis.SpecialFunctions.Complex.Arg
+✔ [2081/2124] Built Mathlib.Topology.Algebra.GroupCompletion
+✔ [2082/2125] Built Mathlib.Analysis.Calculus.FDeriv.Defs
+✔ [2083/2125] Built Mathlib.Analysis.Normed.Module.FiniteDimension
+✔ [2084/2128] Built Mathlib.Analysis.SpecialFunctions.Complex.Log
+✔ [2085/2128] Built Mathlib.Topology.MetricSpace.Completion
+✔ [2086/2128] Built Mathlib.Topology.Algebra.UniformRing
+✔ [2087/2132] Built Mathlib.Analysis.RCLike.Lemmas
+✔ [2088/2135] Built Mathlib.Analysis.Normed.Group.Completion
+✔ [2089/2135] Built Mathlib.Analysis.SpecialFunctions.Pow.Complex
+✔ [2090/2137] Built Mathlib.Topology.Algebra.UniformField
+✔ [2091/2137] Built Mathlib.Analysis.NormedSpace.Multilinear.Curry
+✔ [2092/2139] Built Mathlib.Analysis.Calculus.FDeriv.Basic
+✔ [2093/2139] Built Mathlib.Analysis.NormedSpace.HomeomorphBall
+✔ [2094/2139] Built Mathlib.Analysis.Normed.Module.Completion
+✔ [2095/2139] Built Mathlib.Analysis.SpecialFunctions.Pow.Real
+✔ [2096/2139] Built Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
+✔ [2097/2139] Built Mathlib.Analysis.Calculus.FDeriv.Linear
+✔ [2098/2141] Built Mathlib.Analysis.Calculus.FDeriv.Comp
+✔ [2099/2141] Built Mathlib.Analysis.Calculus.FormalMultilinearSeries
+✔ [2100/2141] Built Mathlib.Analysis.Calculus.FDeriv.Congr
+✔ [2101/2141] Built Mathlib.Analysis.Convex.SpecificFunctions.Basic
+✔ [2102/2145] Built Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+✔ [2103/2145] Built Mathlib.Topology.Algebra.Module.WeakBilin
+✔ [2104/2145] Built Mathlib.Analysis.InnerProductSpace.Projection
+✔ [2105/2145] Built Mathlib.Analysis.Calculus.FDeriv.Const
+✔ [2106/2145] Built Mathlib.Analysis.MeanInequalities
+✔ [2107/2147] Built Mathlib.Analysis.Calculus.FDeriv.Add
+✔ [2108/2147] Built Mathlib.Geometry.Convex.Cone.Basic
+✔ [2109/2147] Built Mathlib.Analysis.NormedSpace.Extend
+✔ [2110/2147] Built Mathlib.Analysis.LocallyConvex.Polar
+✔ [2111/2147] Built Mathlib.Analysis.Calculus.FDeriv.Equiv
+✔ [2112/2149] Built Mathlib.Analysis.Calculus.Deriv.Basic
+✔ [2113/2151] Built Mathlib.Analysis.Convex.TotallyBounded
+✔ [2114/2151] Built Mathlib.Analysis.Normed.Module.Convex
+✔ [2115/2151] Built Mathlib.Analysis.Normed.Lp.ProdLp
+✔ [2116/2151] Built Mathlib.Analysis.Calculus.FDeriv.Prod
+✔ [2117/2152] Built Mathlib.Analysis.Analytic.Basic
+✔ [2118/2152] Built Mathlib.Analysis.Convex.Cone.Extension
+✔ [2119/2152] Built Mathlib.Analysis.Normed.Group.NullSubmodule
+✔ [2120/2152] Built Mathlib.Analysis.LocallyConvex.AbsConvex
+✔ [2121/2152] Built Mathlib.Analysis.Calculus.FDeriv.Bilinear
+✔ [2122/2152] Built Mathlib.Analysis.Calculus.Deriv.Comp
+✔ [2123/2152] Built Mathlib.Analysis.Analytic.OfScalars
+✔ [2124/2154] Built Mathlib.Analysis.Normed.Lp.PiLp
+✔ [2125/2154] Built Mathlib.Analysis.Analytic.ChangeOrigin
+✔ [2126/2156] Built Mathlib.Analysis.NormedSpace.HahnBanach.Extension
+✔ [2127/2156] Built Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+✔ [2128/2156] Built Mathlib.Analysis.Calculus.Deriv.Inverse
+✔ [2129/2156] Built Mathlib.Analysis.Calculus.FDeriv.WithLp
+✔ [2130/2156] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
+✔ [2131/2157] Built Mathlib.Analysis.Analytic.Composition
+✔ [2132/2160] Built Mathlib.LinearAlgebra.Dual.Defs
+✔ [2133/2160] Built Mathlib.RingTheory.Nilpotent.Basic
+✔ [2134/2160] Built Mathlib.Analysis.Analytic.CPolynomialDef
+✔ [2135/2161] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+✔ [2136/2161] Built Mathlib.RingTheory.Nilpotent.Lemmas
+✔ [2137/2162] Built Mathlib.Analysis.Normed.Module.Dual
+✔ [2138/2162] Built Mathlib.Analysis.Calculus.LagrangeMultipliers
+✔ [2139/2162] Built Mathlib.Algebra.Polynomial.Eval.SMul
+✔ [2140/2162] Built Mathlib.Analysis.Analytic.Linear
+✔ [2141/2166] Built Mathlib.Algebra.Polynomial.Derivative
+✔ [2142/2166] Built Mathlib.Analysis.InnerProductSpace.PiL2
+✔ [2143/2166] Built Mathlib.Analysis.InnerProductSpace.Dual
+✔ [2144/2167] Built Mathlib.LinearAlgebra.Eigenspace.Basic
+✔ [2145/2168] Built Mathlib.Algebra.MonoidAlgebra.Division
+✔ [2146/2168] Built Mathlib.Algebra.Field.Equiv
+✔ [2147/2168] Built Mathlib.Algebra.Field.Subfield.Basic
+✔ [2148/2168] Built Mathlib.Algebra.Polynomial.Inductions
+✔ [2149/2173] Built Mathlib.Analysis.Analytic.Inverse
+✔ [2150/2173] Built Mathlib.GroupTheory.OreLocalization.OreSet
+✔ [2151/2179] Built Mathlib.Algebra.Polynomial.Div
+✔ [2152/2179] Built Mathlib.Algebra.Polynomial.RingDivision
+✔ [2153/2183] Built Mathlib.RingTheory.EuclideanDomain
+✔ [2154/2185] Built Mathlib.Analysis.Analytic.Constructions
+✔ [2155/2185] Built Mathlib.Algebra.BigOperators.Associated
+✔ [2156/2185] Built Mathlib.Algebra.Polynomial.Eval.Subring
+✔ [2157/2186] Built Mathlib.GroupTheory.OreLocalization.Basic
+✔ [2158/2186] Built Mathlib.Analysis.Analytic.Within
+✔ [2159/2188] Built Mathlib.RingTheory.UniqueFactorizationDomain.Basic
+✔ [2160/2188] Built Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
+✔ [2161/2188] Built Mathlib.Algebra.Polynomial.Lifts
+✔ [2162/2188] Built Mathlib.RingTheory.OreLocalization.Basic
+✔ [2163/2190] Built Mathlib.Analysis.Analytic.CPolynomial
+✔ [2164/2193] Built Mathlib.Algebra.CharP.Frobenius
+✔ [2165/2193] Built Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors
+✔ [2166/2193] Built Mathlib.RingTheory.Finiteness.Bilinear
+✔ [2167/2193] Built Mathlib.RingTheory.OreLocalization.Ring
+✔ [2168/2193] Built Mathlib.Analysis.InnerProductSpace.Adjoint
+✔ [2169/2195] Built Mathlib.RingTheory.Polynomial.Tower
+✔ [2170/2195] Built Mathlib.RingTheory.Finiteness.Subalgebra
+✔ [2171/2195] Built Mathlib.Algebra.Polynomial.Expand
+✔ [2172/2199] Built Mathlib.RingTheory.Algebraic.Defs
+✔ [2173/2202] Built Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
+✔ [2174/2202] Built Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
+✔ [2175/2203] Built Mathlib.GroupTheory.MonoidLocalization.Basic
+✔ [2176/2203] Built Mathlib.Data.Matrix.DMatrix
+✔ [2177/2203] Built Mathlib.GroupTheory.MonoidLocalization.Away
+✔ [2178/2207] Built Mathlib.FieldTheory.Minpoly.Basic
+✔ [2179/2207] Built Mathlib.GroupTheory.MonoidLocalization.MonoidWithZero
+✔ [2180/2211] Built Mathlib.LinearAlgebra.Matrix.Transvection
+✔ [2181/2213] Built Mathlib.RingTheory.MatrixAlgebra
+✔ [2182/2213] Built Mathlib.Algebra.Polynomial.Identities
+✔ [2183/2214] Built Mathlib.Analysis.Calculus.FDeriv.Analytic
+✔ [2184/2214] Built Mathlib.RingTheory.Localization.Defs
+✔ [2185/2214] Built Mathlib.RingTheory.IntegralClosure.Algebra.Defs
+✔ [2186/2214] Built Mathlib.RingTheory.IsTensorProduct
+✔ [2187/2214] Built Mathlib.LinearAlgebra.Matrix.Block
+✔ [2188/2214] Built Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Defs
+✔ [2189/2222] Built Mathlib.RingTheory.Polynomial.Nilpotent
+✔ [2190/2222] Built Mathlib.RingTheory.Localization.Basic
+✔ [2191/2222] Built Mathlib.RingTheory.Polynomial.ScaleRoots
+✔ [2192/2222] Built Mathlib.RingTheory.PolynomialAlgebra
+✔ [2193/2222] Built Mathlib.Data.Fin.Tuple.Sort
+✔ [2194/2222] Built Mathlib.RingTheory.Localization.Away.Basic
+✔ [2195/2222] Built Mathlib.Analysis.Calculus.ContDiff.Defs
+✔ [2196/2222] Built Mathlib.RingTheory.Localization.FractionRing
+✔ [2197/2224] Built Mathlib.RingTheory.Polynomial.IntegralNormalization
+✔ [2198/2224] Built Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno
+✔ [2199/2225] Built Mathlib.RingTheory.MatrixPolynomialAlgebra
+✔ [2200/2226] Built Mathlib.Tactic.ArithMult.Init
+✔ [2201/2226] Built Mathlib.Tactic.Bound
+✔ [2202/2226] Built Mathlib.Algebra.Polynomial.Laurent
+✔ [2203/2226] Built Mathlib.Tactic.CancelDenoms
+✔ [2204/2227] Built Mathlib.Tactic.ArithMult
+✔ [2205/2231] Built Mathlib.Algebra.Polynomial.Roots
+✔ [2206/2231] Built Mathlib.CategoryTheory.Category.Init
+✔ [2207/2231] Built Mathlib.Data.Opposite
+✔ [2208/2236] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+✔ [2209/2236] Built Mathlib.Combinatorics.Quiver.Basic
+✔ [2210/2241] Built Mathlib.Algebra.Polynomial.FieldDivision
+✔ [2211/2241] Built Mathlib.RingTheory.Algebraic.Basic
+✔ [2212/2241] Built Mathlib.Util.AddRelatedDecl
+✔ [2213/2245] Built Mathlib.Combinatorics.Quiver.Prefunctor
+✔ [2214/2245] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+✔ [2215/2249] Built Mathlib.CategoryTheory.Category.Basic
+✔ [2216/2249] Built Mathlib.Tactic.CategoryTheory.Coherence.Datatypes
+✔ [2217/2249] Built Mathlib.Tactic.CategoryTheory.CheckCompositions
+✔ [2218/2250] Built Mathlib.LinearAlgebra.Matrix.Charpoly.LinearMap
+✔ [2219/2250] Built Mathlib.CategoryTheory.Functor.Basic
+✔ [2220/2251] Built Mathlib.Tactic.CategoryTheory.Coherence.PureCoherence
+✔ [2221/2254] Built Mathlib.Tactic.CategoryTheory.Reassoc
+✔ [2222/2254] Built Mathlib.RingTheory.IntegralClosure.Algebra.Basic
+✔ [2223/2260] Built Mathlib.CategoryTheory.NatTrans
+✔ [2224/2261] Built Mathlib.CategoryTheory.Iso
+✔ [2225/2264] Built Mathlib.Tactic.CategoryTheory.Slice
+✔ [2226/2264] Built Mathlib.CategoryTheory.Functor.Category
+✔ [2227/2264] Built Mathlib.Analysis.Calculus.FDeriv.Mul
+✔ [2228/2264] Built Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
+✔ [2229/2264] Built Mathlib.CategoryTheory.ObjectProperty.Basic
+✔ [2230/2264] Built Mathlib.Logic.Lemmas
+✔ [2231/2265] Built Mathlib.CategoryTheory.NatIso
+✔ [2232/2265] Built Mathlib.Tactic.CategoryTheory.Coherence.Normalize
+✔ [2233/2265] Built Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
+✔ [2234/2265] Built Mathlib.Combinatorics.Quiver.Path
+✔ [2235/2265] Built Mathlib.CategoryTheory.Functor.FullyFaithful
+✔ [2236/2265] Built Mathlib.RingTheory.Algebraic.Integral
+✔ [2237/2266] Built Mathlib.Tactic.CategoryTheory.Coherence.Basic
+✔ [2238/2266] Built Mathlib.Analysis.Calculus.Deriv.Mul
+✔ [2239/2266] Built Mathlib.CategoryTheory.InducedCategory
+✔ [2240/2266] Built Mathlib.CategoryTheory.Bicategory.Basic
+✔ [2241/2266] Built Mathlib.CategoryTheory.ConcreteCategory.Bundled
+✔ [2242/2266] Built Mathlib.FieldTheory.Minpoly.Field
+✔ [2243/2266] Built Mathlib.Analysis.Calculus.Deriv.Pow
+✔ [2244/2266] Built Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
+✔ [2245/2270] Built Mathlib.Tactic.CategoryTheory.BicategoricalComp
+✔ [2246/2270] Built Mathlib.CategoryTheory.Bicategory.Functor.Prelax
+✔ [2247/2270] Built Mathlib.LinearAlgebra.Eigenspace.Minpoly
+✔ [2248/2276] Built Mathlib.CategoryTheory.EssentialImage
+✔ [2249/2283] Built Mathlib.Combinatorics.Quiver.Push
+✔ [2250/2288] Built Mathlib.Combinatorics.Quiver.Symmetric
+✔ [2251/2291] Built Mathlib.Tactic.CategoryTheory.Bicategory.Datatypes
+✔ [2252/2291] Built Mathlib.Tactic.CategoryTheory.Bicategory.Normalize
+✔ [2253/2291] Built Mathlib.Analysis.Calculus.ContDiff.Basic
+✔ [2254/2299] Built Mathlib.Tactic.CategoryTheory.Bicategory.PureCoherence
+✔ [2255/2301] Built Mathlib.CategoryTheory.Whiskering
+✔ [2256/2301] Built Mathlib.CategoryTheory.Functor.Trifunctor
+✔ [2257/2304] Built Mathlib.Tactic.CategoryTheory.Bicategory.Basic
+✔ [2258/2310] Built Mathlib.CategoryTheory.Functor.ReflectsIso.Basic
+✔ [2259/2311] Built Mathlib.Tactic.Change
+✔ [2260/2312] Built Mathlib.Tactic.CategoryTheory.IsoReassoc
+✔ [2261/2312] Built Mathlib.Tactic.Clean
+✔ [2262/2315] Built Mathlib.Tactic.DeriveCountable
+✔ [2263/2316] Built Mathlib.Control.Traversable.Lemmas
+✔ [2264/2316] Built Mathlib.Tactic.DeriveEncodable
+✔ [2265/2317] Built Mathlib.Tactic.ENatToNat
+✔ [2266/2319] Built Mathlib.Tactic.Eval
+✔ [2267/2320] Built Mathlib.Tactic.Explode.Datatypes
+✔ [2268/2321] Built Mathlib.Tactic.Explode.Pretty
+✔ [2269/2321] Built Mathlib.Tactic.ExtractLets
+✔ [2270/2321] Built Mathlib.Tactic.FindSyntax
+✔ [2271/2324] Built Mathlib.Tactic.DeriveTraversable
+✔ [2272/2326] Built Mathlib.Tactic.Explode
+✔ [2273/2326] Built Mathlib.CategoryTheory.Equivalence
+✔ [2274/2326] Built Mathlib.Analysis.Calculus.Deriv.CompMul
+✔ [2275/2326] Built Mathlib.Analysis.Calculus.Deriv.Add
+✔ [2276/2328] Built Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+✔ [2277/2330] Built Mathlib.Analysis.Calculus.Deriv.Shift
+✔ [2278/2335] Built Mathlib.Analysis.Calculus.Deriv.Linear
+✔ [2279/2335] Built Mathlib.LinearAlgebra.AffineSpace.Slope
+✔ [2280/2335] Built Mathlib.Analysis.Calculus.Deriv.AffineMap
+✔ [2281/2336] Built Mathlib.CategoryTheory.Opposites
+✔ [2282/2336] Built Mathlib.Topology.Sets.Closeds
+✔ [2283/2336] Built Mathlib.Algebra.Ring.Action.ConjAct
+✔ [2284/2340] Built Mathlib.Analysis.Calculus.Deriv.Slope
+✔ [2285/2343] Built Mathlib.Analysis.Calculus.ContDiff.Operations
+✔ [2286/2343] Built Mathlib.CategoryTheory.EqToHom
+✔ [2287/2343] Built Mathlib.CategoryTheory.Functor.Const
+✔ [2288/2343] Built Mathlib.Data.Nat.Factorial.Cast
+✔ [2289/2343] Built Mathlib.Topology.MetricSpace.CauSeqFilter
+✔ [2290/2343] Built Mathlib.Topology.LocallyConstant.Basic
+✔ [2291/2343] Built Mathlib.Analysis.SpecificLimits.RCLike
+✔ [2292/2343] Built Mathlib.Analysis.Complex.RealDeriv
+✔ [2293/2343] Built Mathlib.Analysis.Calculus.ContDiff.WithLp
+✔ [2294/2343] Built Mathlib.CategoryTheory.Bicategory.Strict
+✔ [2295/2347] Built Mathlib.Analysis.SpecialFunctions.Sqrt
+✔ [2296/2347] Built Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
+✔ [2297/2347] Built Mathlib.Data.Nat.Choose.Cast
+✔ [2298/2350] Built Mathlib.CategoryTheory.Quotient
+✔ [2299/2351] Built Mathlib.Analysis.Calculus.Deriv.Inv
+✔ [2300/2351] Built Mathlib.Analysis.Calculus.FDeriv.Pi
+✔ [2301/2351] Built Mathlib.Analysis.Calculus.MeanValue
+✔ [2302/2351] Built Mathlib.CategoryTheory.PathCategory.Basic
+✔ [2303/2353] Built Mathlib.Analysis.InnerProductSpace.Calculus
+✔ [2304/2353] Built Mathlib.Tactic.Generalize
+✔ [2305/2354] Built Mathlib.Tactic.Have
+✔ [2306/2354] Built Mathlib.CategoryTheory.Products.Basic
+✔ [2307/2354] Built Mathlib.Analysis.Calculus.Deriv.ZPow
+✔ [2308/2354] Built Mathlib.Analysis.Calculus.ContDiff.RCLike
+✔ [2309/2357] Built Mathlib.Analysis.Normed.Algebra.Exponential
+✔ [2310/2357] Built Mathlib.Tactic.LiftLets
+✔ [2311/2357] Built Mathlib.Tactic.ITauto
+✔ [2312/2357] Built Mathlib.Analysis.InnerProductSpace.Rayleigh
+✔ [2313/2358] Built Mathlib.Std.Data.HashMap
+✔ [2314/2358] Built Mathlib.Analysis.Calculus.LogDeriv
+✔ [2315/2358] Built Batteries.Lean.HashMap
+✔ [2316/2358] Built Mathlib.Tactic.LinearCombination'
+✔ [2317/2361] Built Mathlib.Analysis.SpecialFunctions.Exponential
+✔ [2318/2361] Built Mathlib.Tactic.Linarith.Oracle.FourierMotzkin
+✔ [2319/2363] Built Mathlib.CategoryTheory.Pi.Basic
+✔ [2320/2364] Built Batteries.Data.Array.Match
+✔ [2321/2364] Built Mathlib.Analysis.InnerProductSpace.Spectrum
+✔ [2322/2364] Built Mathlib.Tactic.Measurability.Init
+✔ [2323/2364] Built Mathlib.CategoryTheory.Groupoid
+✔ [2324/2364] Built Batteries.Data.String.Matcher
+✔ [2325/2367] Built Mathlib.CategoryTheory.Monoidal.Category
+✔ [2326/2367] Built Mathlib.Tactic.ModCases
+✔ [2327/2368] Built Mathlib.Tactic.Measurability
+✔ [2328/2368] Built Mathlib.Analysis.SpecialFunctions.ExpDeriv
+✔ [2329/2368] Built Mathlib.Tactic.Monotonicity.Lemmas
+✔ [2330/2368] Built Mathlib.CategoryTheory.Discrete.Basic
+✔ [2331/2368] Built Mathlib.Tactic.Linter.TextBased
+✔ [2332/2369] Built Mathlib.CategoryTheory.EpiMono
+✔ [2333/2369] Built Mathlib.Tactic.CategoryTheory.MonoidalComp
+✔ [2334/2369] Built Mathlib.Tactic.Monotonicity
+✔ [2335/2369] Built Mathlib.Tactic.MoveAdd
+✔ [2336/2371] Built Mathlib.CategoryTheory.Products.Unitor
+✔ [2337/2371] Built Mathlib.CategoryTheory.Bicategory.LocallyDiscrete
+✔ [2338/2371] Built Mathlib.CategoryTheory.Types
+✔ [2339/2374] Built Mathlib.Data.Nat.Prime.Int
+✔ [2340/2374] Built Mathlib.Data.Rat.Sqrt
+✔ [2341/2375] Built Mathlib.Analysis.SpecialFunctions.Log.Deriv
+✔ [2342/2375] Built Mathlib.CategoryTheory.Category.Cat
+✔ [2343/2375] Built Mathlib.CategoryTheory.Functor.Hom
+✔ [2344/2375] Built Mathlib.Tactic.NormNum.BigOperators
+✔ [2345/2375] Built Mathlib.Tactic.CategoryTheory.Monoidal.Datatypes
+✔ [2346/2375] Built Mathlib.CategoryTheory.ConcreteCategory.Basic
+✔ [2347/2375] Built Mathlib.Tactic.Qify
+✔ [2348/2375] Built Mathlib.Tactic.NormNum.IsCoprime
+✔ [2349/2375] Built Mathlib.Tactic.FunProp.Differentiable
+✔ [2350/2375] Built Mathlib.Tactic.CategoryTheory.ToApp
+✔ [2351/2375] Built Mathlib.Data.Real.Irrational
+✔ [2352/2375] Built Mathlib.Tactic.CategoryTheory.Monoidal.PureCoherence
+✔ [2353/2375] Built Mathlib.Tactic.CategoryTheory.Elementwise
+✔ [2354/2375] Built Mathlib.Tactic.Rify
+✔ [2355/2376] Built Mathlib.Tactic.FunProp.ContDiff
+✔ [2356/2376] Built Mathlib.Tactic.CategoryTheory.Monoidal.Normalize
+✔ [2357/2376] Built Mathlib.CategoryTheory.Comma.Basic
+✔ [2358/2376] Built Mathlib.CategoryTheory.Yoneda
+✔ [2359/2377] Built Mathlib.Data.Fintype.Parity
+✔ [2360/2377] Built Mathlib.CategoryTheory.Bicategory.Functor.Lax
+✔ [2361/2379] Built Mathlib.CategoryTheory.Bicategory.Functor.Oplax
+✔ [2362/2379] Built Mathlib.Tactic.NormNum.Irrational
+✔ [2363/2379] Built Mathlib.Data.Int.Range
+✔ [2364/2380] Built Mathlib.CategoryTheory.Comma.Arrow
+✔ [2365/2381] Built Mathlib.Tactic.CategoryTheory.Monoidal.Basic
+✔ [2366/2382] Built Mathlib.NumberTheory.MulChar.Basic
+✔ [2367/2382] Built Mathlib.Algebra.CharP.Algebra
+✔ [2368/2383] Built Mathlib.Algebra.CharP.Reduced
+✔ [2369/2384] Built Mathlib.CategoryTheory.MorphismProperty.Basic
+✔ [2370/2384] Built Mathlib.Algebra.Field.ZMod
+✔ [2371/2384] Built Mathlib.NumberTheory.LegendreSymbol.ZModChar
+✔ [2372/2384] Built Mathlib.CategoryTheory.Adjunction.Basic
+✔ [2373/2387] Built Mathlib.Data.ZMod.ValMinAbs
+✔ [2374/2388] Built Mathlib.FieldTheory.Finiteness
+✔ [2375/2388] Built Mathlib.RingTheory.Finiteness.Ideal
+✔ [2376/2391] Built Mathlib.RingTheory.MvPolynomial.Tower
+✔ [2377/2391] Built Mathlib.CategoryTheory.Adjunction.FullyFaithful
+✔ [2378/2391] Built Mathlib.RingTheory.Ideal.Quotient.Noetherian
+✔ [2379/2394] Built Mathlib.RingTheory.Ideal.BigOperators
+✔ [2380/2396] Built Mathlib.LinearAlgebra.SModEq
+✔ [2381/2396] Built Mathlib.RingTheory.FinitePresentation
+✔ [2382/2397] Built Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+✔ [2383/2397] Built Mathlib.RingTheory.Polynomial.Ideal
+✔ [2384/2397] Built Mathlib.RingTheory.Norm.Defs
+✔ [2385/2397] Built Mathlib.Algebra.Polynomial.Splits
+✔ [2386/2401] Built Mathlib.RingTheory.PowerBasis
+✔ [2387/2401] Built Mathlib.RingTheory.Polynomial.Quotient
+✔ [2388/2406] Built Mathlib.RingTheory.UniqueFactorizationDomain.FactorSet
+✔ [2389/2406] Built Mathlib.Algebra.GCDMonoid.Finset
+✔ [2390/2406] Built Mathlib.CategoryTheory.Bicategory.Free
+✔ [2391/2406] Built Mathlib.RingTheory.UniqueFactorizationDomain.GCDMonoid
+✔ [2392/2406] Built Mathlib.Algebra.Polynomial.CancelLeads
+✔ [2393/2406] Built Mathlib.FieldTheory.IntermediateField.Basic
+✔ [2394/2406] Built Mathlib.CategoryTheory.Monoidal.Functor
+✔ [2395/2407] Built Mathlib.Algebra.Squarefree.Basic
+✔ [2396/2408] Built Mathlib.RingTheory.Polynomial.Content
+✔ [2397/2409] Built Mathlib.RingTheory.AdjoinRoot
+✔ [2398/2415] Built Mathlib.CategoryTheory.Monoidal.Free.Basic
+✔ [2399/2415] Built Mathlib.Data.ZMod.Aut
+✔ [2400/2415] Built Mathlib.CategoryTheory.Bicategory.Coherence
+✔ [2401/2415] Built Mathlib.Data.ZMod.QuotientGroup
+✔ [2402/2415] Built Mathlib.GroupTheory.Subgroup.Simple
+✔ [2403/2415] Built Mathlib.FieldTheory.KummerPolynomial
+✔ [2404/2416] Built Mathlib.GroupTheory.Exponent
+✔ [2405/2416] Built Mathlib.FieldTheory.Separable
+✔ [2406/2416] Built Mathlib.Tactic.CategoryTheory.BicategoryCoherence
+✔ [2407/2418] Built Mathlib.Data.PNat.Prime
+✔ [2408/2420] Built Mathlib.CategoryTheory.Monoidal.Free.Coherence
+✔ [2409/2420] Built Mathlib.FieldTheory.RatFunc.Defs
+✔ [2410/2420] Built Mathlib.FieldTheory.Perfect
+✔ [2411/2420] Built Mathlib.Algebra.Order.Ring.IsNonarchimedean
+✔ [2412/2423] Built Mathlib.Data.Int.WithZero
+✔ [2413/2424] Built Mathlib.Tactic.CategoryTheory.Coherence
+✔ [2414/2424] Built Mathlib.Algebra.Ring.Subsemiring.Pointwise
+✔ [2415/2427] Built Mathlib.GroupTheory.SpecificGroups.Cyclic
+✔ [2416/2429] Built Mathlib.RingTheory.Localization.Ideal
+✔ [2417/2429] Built Mathlib.Algebra.Ring.Subring.Pointwise
+✔ [2418/2430] Built Mathlib.RingTheory.IsPrimary
+✔ [2419/2432] Built Mathlib.RingTheory.IntegralDomain
+✔ [2420/2432] Built Mathlib.RingTheory.TwoSidedIdeal.Operations
+✔ [2421/2432] Built Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
+✔ [2422/2433] Built Mathlib.RingTheory.Jacobson.Radical
+✔ [2423/2433] Built Mathlib.Algebra.Algebra.Subalgebra.Pointwise
+✔ [2424/2436] Built Mathlib.RingTheory.Ideal.IsPrimary
+✔ [2425/2436] Built Mathlib.RingTheory.Spectrum.Maximal.Defs
+✔ [2426/2440] Built Mathlib.RingTheory.Ideal.MinimalPrime.Basic
+✔ [2427/2441] Built Mathlib.Algebra.Ring.Action.End
+✔ [2428/2445] Built Mathlib.RingTheory.Spectrum.Prime.Defs
+✔ [2429/2445] Built Mathlib.RingTheory.Jacobson.Ideal
+✔ [2430/2445] Built Mathlib.RingTheory.Spectrum.Maximal.Basic
+✔ [2431/2445] Built Mathlib.FieldTheory.Finite.Basic
+✔ [2432/2445] Built Mathlib.RingTheory.Ideal.Pointwise
+✔ [2433/2445] Built Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
+✔ [2434/2448] Built Mathlib.RingTheory.Spectrum.Prime.Basic
+✔ [2435/2448] Built Mathlib.RingTheory.ChainOfDivisors
+✔ [2436/2452] Built Mathlib.RingTheory.Localization.Integer
+✔ [2437/2452] Built Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+✔ [2438/2452] Built Mathlib.RingTheory.Ideal.Over
+✔ [2439/2452] Built Mathlib.RingTheory.Spectrum.Prime.RingHom
+✔ [2440/2456] Built Mathlib.RingTheory.Localization.NumDen
+✔ [2441/2456] Built Mathlib.NumberTheory.LegendreSymbol.Basic
+✔ [2442/2458] Built Mathlib.FieldTheory.RatFunc.Basic
+✔ [2443/2459] Built Mathlib.RingTheory.Localization.Integral
+✔ [2444/2463] Built Mathlib.RingTheory.Localization.AtPrime
+✔ [2445/2463] Built Mathlib.Algebra.Order.Group.Units
+✔ [2446/2463] Built Mathlib.RingTheory.Localization.Submodule
+✔ [2447/2464] Built Mathlib.RingTheory.Localization.LocalizationLocalization
+✔ [2448/2464] Built Mathlib.RingTheory.Ideal.GoingUp
+✔ [2449/2464] Built Mathlib.Topology.Algebra.UniformFilterBasis
+✔ [2450/2464] Built Mathlib.Topology.Algebra.OpenSubgroup
+✔ [2451/2466] Built Mathlib.RingTheory.Valuation.Basic
+✔ [2452/2467] Built Mathlib.RingTheory.Bezout
+✔ [2453/2467] Built Mathlib.RingTheory.Localization.AsSubring
+✔ [2454/2467] Built Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+✔ [2455/2468] Built Mathlib.RingTheory.FractionalIdeal.Basic
+✔ [2456/2468] Built Mathlib.Topology.Algebra.Nonarchimedean.Basic
+✔ [2457/2468] Built Mathlib.Algebra.Ring.Action.Field
+✔ [2458/2472] Built Mathlib.RingTheory.Valuation.Integers
+✔ [2459/2472] Built Mathlib.RingTheory.Valuation.ExtendToLocalization
+✔ [2460/2474] Built Mathlib.RingTheory.LocalRing.ResidueField.Defs
+✔ [2461/2474] Built Mathlib.RingTheory.Polynomial.RationalRoot
+✔ [2462/2474] Built Mathlib.RingTheory.Spectrum.Maximal.Localization
+✔ [2463/2474] Built Mathlib.Topology.Algebra.Nonarchimedean.Bases
+✔ [2464/2474] Built Mathlib.RingTheory.LocalRing.RingHom.Basic
+✔ [2465/2475] Built Mathlib.RingTheory.DedekindDomain.Basic
+✔ [2466/2475] Built Mathlib.Topology.Algebra.WithZeroTopology
+✔ [2467/2477] Built Mathlib.RingTheory.Valuation.ValuationRing
+✔ [2468/2477] Built Mathlib.RingTheory.LocalRing.ResidueField.Basic
+✔ [2469/2481] Built Mathlib.RingTheory.FractionalIdeal.Operations
+✔ [2470/2482] Built Mathlib.LinearAlgebra.BilinearForm.Basic
+✔ [2471/2483] Built Mathlib.Data.W.Basic
+✔ [2472/2487] Built Mathlib.LinearAlgebra.FreeModule.PID
+✔ [2473/2487] Built Mathlib.LinearAlgebra.Dual.Basis
+✔ [2474/2487] Built Mathlib.LinearAlgebra.Matrix.InvariantBasisNumber
+✔ [2475/2487] Built Mathlib.LinearAlgebra.BilinearForm.Hom
+✔ [2476/2490] Built Mathlib.Data.W.Cardinal
+✔ [2477/2490] Built Mathlib.RingTheory.Finiteness.Projective
+✔ [2478/2490] Built Mathlib.SetTheory.Cardinal.Subfield
+✔ [2479/2491] Built Mathlib.RingTheory.Valuation.ValuationSubring
+✔ [2480/2492] Built Mathlib.LinearAlgebra.Dimension.ErdosKaplansky
+✔ [2481/2494] Built Mathlib.Topology.Algebra.Valued.ValuationTopology
+✔ [2482/2494] Built Mathlib.Algebra.Polynomial.GroupRingAction
+✔ [2483/2494] Built Mathlib.RingTheory.DedekindDomain.Ideal
+✔ [2484/2494] Built Mathlib.Algebra.Ring.Action.Invariant
+✔ [2485/2496] Built Mathlib.Topology.Algebra.Valued.ValuedField
+✔ [2486/2496] Built Mathlib.FieldTheory.Normal.Defs
+✔ [2487/2498] Built Mathlib.Algebra.Algebra.Subalgebra.Directed
+✔ [2488/2501] Built Mathlib.FieldTheory.Tower
+✔ [2489/2501] Built Mathlib.FieldTheory.IntermediateField.Algebraic
+✔ [2490/2503] Built Mathlib.Algebra.Module.LocalizedModule.Basic
+✔ [2491/2503] Built Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+✔ [2492/2506] Built Mathlib.RingTheory.Adjoin.Field
+✔ [2493/2506] Built Mathlib.Algebra.Module.LocalizedModule.IsLocalization
+✔ [2494/2506] Built Mathlib.Algebra.Group.Pointwise.Set.Card
+✔ [2495/2508] Built Mathlib.RingTheory.TensorProduct.Finite
+✔ [2496/2510] Built Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+✔ [2497/2513] Built Mathlib.RingTheory.Adjoin.Dimension
+✔ [2498/2513] Built Mathlib.GroupTheory.Rank
+✔ [2499/2513] Built Mathlib.GroupTheory.Perm.ViaEmbedding
+✔ [2500/2517] Built Mathlib.RingTheory.Localization.Module
+✔ [2501/2520] Built Mathlib.LinearAlgebra.Dual.Lemmas
+✔ [2502/2520] Built Mathlib.RingTheory.UniqueFactorizationDomain.Finite
+✔ [2503/2520] Built Mathlib.FieldTheory.SplittingField.IsSplittingField
+✔ [2504/2523] Built Mathlib.GroupTheory.Abelianization
+✔ [2505/2525] Built Mathlib.GroupTheory.GroupAction.FixedPoints
+✔ [2506/2525] Built Mathlib.RingTheory.Polynomial.UniqueFactorization
+✔ [2507/2525] Built Mathlib.FieldTheory.Fixed
+✔ [2508/2526] Built Mathlib.LinearAlgebra.BilinearForm.Properties
+✔ [2509/2526] Built Mathlib.FieldTheory.SplittingField.Construction
+✔ [2510/2526] Built Mathlib.GroupTheory.Solvable
+✔ [2511/2528] Built Mathlib.GroupTheory.GroupAction.FixingSubgroup
+✔ [2512/2528] Built Mathlib.Data.Multiset.Fintype
+✔ [2513/2528] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly
+✔ [2514/2528] Built Mathlib.LinearAlgebra.Matrix.Nondegenerate
+✔ [2515/2528] Built Mathlib.RingTheory.Polynomial.GaussLemma
+✔ [2516/2535] Built Mathlib.LinearAlgebra.BilinearForm.DualLattice
+✔ [2517/2535] Built Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
+✔ [2518/2537] Built Mathlib.RingTheory.RootsOfUnity.Basic
+✔ [2519/2546] Built Mathlib.LinearAlgebra.Vandermonde
+✔ [2520/2546] Built Mathlib.LinearAlgebra.Basis.Bilinear
+✔ [2521/2546] Built Mathlib.RingTheory.Finiteness.Prod
+✔ [2522/2546] Built Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+✔ [2523/2551] Built Mathlib.RingTheory.TensorProduct.Free
+✔ [2524/2551] Built Mathlib.Data.Nat.Prime.Pow
+✔ [2525/2554] Built Mathlib.RingTheory.UniqueFactorizationDomain.Nat
+✔ [2526/2554] Built Mathlib.Data.Nat.Factorization.PrimePow
+✔ [2527/2554] Built Mathlib.LinearAlgebra.Contraction
+✔ [2528/2554] Built Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
+✔ [2529/2561] Built Mathlib.Data.Nat.Squarefree
+✔ [2530/2561] Built Mathlib.FieldTheory.Extension
+✔ [2531/2561] Built Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+✔ [2532/2562] Built Mathlib.RingTheory.Polynomial.Eisenstein.Criterion
+✔ [2533/2562] Built Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+✔ [2534/2562] Built Mathlib.LinearAlgebra.Trace
+✔ [2535/2562] Built Mathlib.RingTheory.RootsOfUnity.Complex
+✔ [2536/2562] Built Mathlib.RingTheory.Adjoin.PowerBasis
+✔ [2537/2562] Built Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+✔ [2538/2565] Built Mathlib.NumberTheory.ArithmeticFunction
+✔ [2539/2565] Built Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+✔ [2540/2567] Built Mathlib.FieldTheory.Normal.Basic
+✔ [2541/2567] Built Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+✔ [2542/2567] Built Mathlib.FieldTheory.IsAlgClosed.Basic
+✔ [2543/2567] Built Mathlib.Data.Nat.MaxPowDiv
+✔ [2544/2567] Built Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+✔ [2545/2567] Built Mathlib.RingTheory.RootsOfUnity.Minpoly
+✔ [2546/2567] Built Mathlib.NumberTheory.Padics.PadicVal.Basic
+✔ [2547/2573] Built Mathlib.FieldTheory.Normal.Closure
+✔ [2548/2573] Built Mathlib.RingTheory.Polynomial.Vieta
+✔ [2549/2576] Built Mathlib.FieldTheory.PrimitiveElement
+✔ [2550/2578] Built Mathlib.Analysis.Normed.Module.Ray
+✔ [2551/2578] Built Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+✔ [2552/2578] Built Mathlib.LinearAlgebra.Matrix.SesquilinearForm
+✔ [2553/2579] Built Mathlib.Algebra.Algebra.ZMod
+✔ [2554/2579] Built Mathlib.Topology.Algebra.Polynomial
+✔ [2555/2579] Built Mathlib.FieldTheory.Minpoly.MinpolyDiv
+✔ [2556/2580] Built Mathlib.Analysis.Convex.StrictConvexSpace
+✔ [2557/2581] Built Mathlib.Data.ZMod.Units
+✔ [2558/2582] Built Mathlib.Analysis.Convex.Uniform
+✔ [2559/2582] Built Mathlib.Analysis.Analytic.Uniqueness
+✔ [2560/2584] Built Mathlib.Analysis.Calculus.DiffContOnCl
+✔ [2561/2584] Built Mathlib.FieldTheory.Galois.Basic
+✔ [2562/2586] Built Mathlib.LinearAlgebra.Matrix.BilinearForm
+✔ [2563/2586] Built Mathlib.Analysis.Calculus.DSlope
+✔ [2564/2588] Built Mathlib.Topology.FiberBundle.IsHomeomorphicTrivialBundle
+✔ [2565/2588] Built Mathlib.Analysis.InnerProductSpace.Convex
+✔ [2566/2588] Built Mathlib.Algebra.CharZero.Infinite
+✔ [2567/2588] Built Mathlib.SetTheory.Cardinal.Continuum
+✔ [2568/2590] Built Mathlib.RingTheory.Trace.Defs
+✔ [2569/2592] Built Mathlib.Analysis.Complex.ReImTopology
+✔ [2570/2592] Built Mathlib.Analysis.Complex.Arg
+✔ [2571/2593] Built Mathlib.RingTheory.Norm.Basic
+✔ [2572/2593] Built Mathlib.Data.Rat.Cardinal
+✔ [2573/2593] Built Mathlib.Order.Filter.Subsingleton
+✔ [2574/2593] Built Mathlib.Topology.Perfect
+✔ [2575/2593] Built Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+✔ [2576/2595] Built Mathlib.Data.Real.Cardinality
+✔ [2577/2595] Built Mathlib.Order.Filter.EventuallyConst
+✔ [2578/2597] Built Mathlib.Data.Finset.Update
+✔ [2579/2597] Built Mathlib.FieldTheory.Finite.GaloisField
+✔ [2580/2602] Built Mathlib.Data.Prod.TProd
+✔ [2581/2602] Built Mathlib.RingTheory.Trace.Basic
+✔ [2582/2603] Built Mathlib.GroupTheory.GroupAction.IterateAct
+✔ [2583/2603] Built Mathlib.MeasureTheory.MeasurableSpace.Defs
+✔ [2584/2604] Built Mathlib.Order.Disjointed
+✔ [2585/2604] Built Mathlib.FieldTheory.Finite.Trace
+✔ [2586/2604] Built Mathlib.MeasureTheory.MeasurableSpace.EventuallyMeasurable
+✔ [2587/2605] Built Mathlib.MeasureTheory.MeasurableSpace.Instances
+✔ [2588/2605] Built Mathlib.MeasureTheory.MeasurableSpace.Basic
+✔ [2589/2612] Built Mathlib.Algebra.Order.Group.Indicator
+✔ [2590/2619] Built Mathlib.RingTheory.DedekindDomain.IntegralClosure
+✔ [2591/2626] Built Mathlib.MeasureTheory.OuterMeasure.Defs
+✔ [2592/2627] Built Mathlib.Analysis.Analytic.IsolatedZeros
+✔ [2593/2631] Built Mathlib.MeasureTheory.MeasurableSpace.Constructions
+✔ [2594/2631] Built Mathlib.MeasureTheory.PiSystem
+✔ [2595/2631] Built Mathlib.MeasureTheory.OuterMeasure.Basic
+✔ [2596/2631] Built Mathlib.Data.Set.MemPartition
+✔ [2597/2635] Built Mathlib.Order.Filter.CountableSeparatingOn
+✔ [2598/2635] Built Mathlib.MeasureTheory.MeasurableSpace.MeasurablyGenerated
+✔ [2599/2635] Built Mathlib.MeasureTheory.OuterMeasure.AE
+✔ [2600/2635] Built Mathlib.Topology.Separation.GDelta
+✔ [2601/2635] Built Mathlib.MeasureTheory.MeasurableSpace.Embedding
+✔ [2602/2635] Built Mathlib.NumberTheory.NumberField.Basic
+✔ [2603/2635] Built Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+✔ [2604/2642] Built Mathlib.Topology.GDelta.MetrizableSpace
+✔ [2605/2645] Built Mathlib.MeasureTheory.OuterMeasure.Operations
+✔ [2606/2645] Built Mathlib.MeasureTheory.MeasurableSpace.Prod
+✔ [2607/2651] Built Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated
+✔ [2608/2651] Built Mathlib.Topology.Algebra.Valued.WithVal
+✔ [2609/2651] Built Mathlib.Topology.Metrizable.Real
+✔ [2610/2651] Built Mathlib.MeasureTheory.OuterMeasure.OfFunction
+✔ [2611/2667] Built Mathlib.Topology.Instances.Real.Lemmas
+✔ [2612/2667] Built Mathlib.Topology.IndicatorConstPointwise
+✔ [2613/2675] Built Mathlib.Data.Real.ENatENNReal
+✔ [2614/2676] Built Mathlib.MeasureTheory.OuterMeasure.Caratheodory
+✔ [2615/2676] Built Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+✔ [2616/2677] Built Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+✔ [2617/2677] Built Mathlib.Analysis.NormedSpace.IndicatorFunction
+✔ [2618/2680] Built Mathlib.MeasureTheory.OuterMeasure.Induced
+✔ [2619/2680] Built Mathlib.MeasureTheory.Measure.MeasureSpaceDef
+✔ [2620/2681] Built Mathlib.Order.Filter.Germ.Basic
+✔ [2621/2681] Built Mathlib.RingTheory.DedekindDomain.AdicValuation
+✔ [2622/2681] Built Mathlib.MeasureTheory.Function.AEMeasurableSequence
+✔ [2623/2685] Built Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+✔ [2624/2689] Built Mathlib.Topology.UniformSpace.CompactConvergence
+✔ [2625/2695] Built Mathlib.MeasureTheory.Measure.AEDisjoint
+✔ [2626/2702] Built Mathlib.FieldTheory.RatFunc.AsPolynomial
+✔ [2627/2702] Built Mathlib.Order.Filter.ENNReal
+✔ [2628/2707] Built Mathlib.MeasureTheory.Measure.NullMeasurable
+✔ [2629/2707] Built Mathlib.Order.Monotone.Monovary
+✔ [2630/2708] Built Mathlib.Order.Filter.IndicatorFunction
+✔ [2631/2708] Built Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
+✔ [2632/2708] Built Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
+✔ [2633/2715] Built Mathlib.MeasureTheory.Measure.MeasureSpace
+✔ [2634/2715] Built Mathlib.Topology.ContinuousMap.Algebra
+✔ [2635/2715] Built Mathlib.Algebra.Order.Monovary
+✔ [2636/2715] Built Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+✔ [2637/2715] Built Mathlib.MeasureTheory.Measure.Map
+✔ [2638/2716] Built Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
+✔ [2639/2716] Built Mathlib.MeasureTheory.Measure.AbsolutelyContinuous
+✔ [2640/2717] Built Mathlib.Analysis.NormedSpace.OperatorNorm.Completeness
+✔ [2641/2720] Built Mathlib.Algebra.Module.MinimalAxioms
+✔ [2642/2722] Built Mathlib.NumberTheory.Cyclotomic.Basic
+✔ [2643/2722] Built Mathlib.Topology.Algebra.Indicator
+✔ [2644/2722] Built Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
+✔ [2645/2729] Built Mathlib.Analysis.Convex.Mul
+✔ [2646/2729] Built Mathlib.Topology.Bornology.BoundedOperation
+✔ [2647/2729] Built Mathlib.Topology.ContinuousMap.Star
+✔ [2648/2731] Built Mathlib.Topology.NoetherianSpace
+✔ [2649/2731] Built Mathlib.MeasureTheory.Measure.Comap
+✔ [2650/2731] Built Mathlib.Topology.QuasiSeparated
+✔ [2651/2731] Built Mathlib.Analysis.MeanInequalitiesPow
+✔ [2652/2731] Built Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+✔ [2653/2737] Built Mathlib.Topology.Sets.Compacts
+✔ [2654/2738] Built Mathlib.MeasureTheory.Measure.Restrict
+✔ [2655/2738] Built Mathlib.LinearAlgebra.Matrix.Diagonal
+✔ [2656/2738] Built Mathlib.Topology.ContinuousMap.Bounded.Basic
+✔ [2657/2740] Built Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
+✔ [2658/2743] Built Mathlib.MeasureTheory.Measure.MutuallySingular
+✔ [2659/2743] Built Mathlib.Dynamics.Minimal
+✔ [2660/2743] Built Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+✔ [2661/2743] Built Mathlib.Topology.MetricSpace.ThickenedIndicator
+✔ [2662/2746] Built Mathlib.MeasureTheory.Group.Defs
+✔ [2663/2746] Built Mathlib.Analysis.Convex.Gauge
+✔ [2664/2746] Built Mathlib.Topology.ContinuousMap.CocompactMap
+✔ [2665/2748] Built Mathlib.MeasureTheory.MeasurableSpace.Pi
+✔ [2666/2748] Built Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+✔ [2667/2748] Built Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
+✔ [2668/2749] Built Mathlib.Topology.Order.LeftRightLim
+✔ [2669/2749] Built Mathlib.Probability.ConditionalProbability
+✔ [2670/2749] Built Mathlib.Topology.ContinuousMap.Bounded.Normed
+✔ [2671/2749] Built Mathlib.MeasureTheory.Measure.Real
+✔ [2672/2750] Built Mathlib.MeasureTheory.Measure.Dirac
+✔ [2673/2760] Built Mathlib.MeasureTheory.Measure.Trim
+✔ [2674/2760] Built Mathlib.MeasureTheory.Measure.Decomposition.Exhaustion
+✔ [2675/2760] Built Mathlib.Analysis.NormedSpace.HahnBanach.Separation
+✔ [2676/2760] Built Mathlib.Topology.Algebra.Group.Compact
+✔ [2677/2760] Built Mathlib.Topology.ContinuousMap.Bounded.Star
+✔ [2678/2760] Built Mathlib.MeasureTheory.Topology
+✔ [2679/2760] Built Mathlib.MeasureTheory.Measure.Count
+✔ [2680/2760] Built Mathlib.MeasureTheory.Measure.AEMeasurable
+✔ [2681/2760] Built Mathlib.Probability.UniformOn
+✔ [2682/2763] Built Mathlib.MeasureTheory.Order.Lattice
+✔ [2683/2763] Built Mathlib.Dynamics.Ergodic.MeasurePreserving
+✔ [2684/2774] Built Mathlib.Analysis.NormedSpace.HahnBanach.SeparatingDual
+✔ [2685/2776] Built Mathlib.Order.Fin.Tuple
+✔ [2686/2777] Built Mathlib.Topology.ContinuousMap.Compact
+✔ [2687/2779] Built Mathlib.Analysis.Oscillation
+✔ [2688/2779] Built Mathlib.Analysis.BoxIntegral.Box.Basic
+✔ [2689/2780] Built Mathlib.MeasureTheory.Group.Arithmetic
+✔ [2690/2780] Built Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
+✔ [2691/2788] Built Mathlib.Analysis.BoxIntegral.Box.SubboxInduction
+✔ [2692/2788] Built Mathlib.LinearAlgebra.Orientation
+✔ [2693/2789] Built Mathlib.Topology.ContinuousMap.ContinuousMapZero
+✔ [2694/2789] Built Mathlib.MeasureTheory.Group.Pointwise
+✔ [2695/2792] Built Mathlib.Analysis.BoxIntegral.Partition.Basic
+✔ [2696/2798] Built Mathlib.Data.Int.Log
+✔ [2697/2798] Built Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+✔ [2698/2799] Built Mathlib.Analysis.Calculus.Deriv.Polynomial
+✔ [2699/2799] Built Mathlib.MeasureTheory.Group.MeasurableEquiv
+✔ [2700/2799] Built Mathlib.Analysis.BoxIntegral.Partition.Split
+✔ [2701/2799] Built Mathlib.Algebra.CharP.CharAndCard
+✔ [2702/2799] Built Mathlib.Analysis.BoxIntegral.Partition.Tagged
+✔ [2703/2799] Built Mathlib.Analysis.InnerProductSpace.Orientation
+✔ [2704/2799] Built Mathlib.FieldTheory.PolynomialGaloisGroup
+✔ [2705/2799] Built Mathlib.Tactic.NormNum.NatFactorial
+✔ [2706/2799] Built Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+✔ [2707/2799] Built Mathlib.MeasureTheory.Measure.OpenPos
+✔ [2708/2801] Built Mathlib.Analysis.SpecialFunctions.Log.Base
+✔ [2709/2802] Built Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+✔ [2710/2802] Built Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
+✔ [2711/2803] Built Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+✔ [2712/2803] Built Mathlib.Analysis.BoxIntegral.Partition.SubboxInduction
+✔ [2713/2804] Built Mathlib.Analysis.BoxIntegral.Partition.Additive
+✔ [2714/2805] Built Mathlib.Tactic.NormNum.NatLog
+✔ [2715/2805] Built Mathlib.Tactic.NormNum.NatSqrt
+✔ [2716/2805] Built Mathlib.Data.Nat.Fib.Basic
+✔ [2717/2805] Built Mathlib.MeasureTheory.Measure.Doubling
+✔ [2718/2805] Built Mathlib.Analysis.BoxIntegral.Partition.Filter
+✔ [2719/2805] Built Mathlib.MeasureTheory.Function.EssSup
+✔ [2720/2805] Built Mathlib.MeasureTheory.Measure.Regular
+✔ [2721/2806] Built Mathlib.MeasureTheory.Measure.Stieltjes
+✔ [2722/2807] Built Mathlib.Tactic.NormNum.PowMod
+✔ [2723/2808] Built Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+✔ [2724/2808] Built Mathlib.Tactic.NormNum.Prime
+✔ [2725/2808] Built Mathlib.Tactic.NormNum.NatFib
+✔ [2726/2808] Built Mathlib.Tactic.NormNum.RealSqrt
+✔ [2727/2809] Built Mathlib.Tactic.PNatToNat
+✔ [2728/2810] Built Mathlib.MeasureTheory.Measure.Content
+✔ [2729/2810] Built Mathlib.MeasureTheory.Group.Action
+✔ [2730/2810] Built Mathlib.MeasureTheory.Function.SimpleFunc
+✔ [2731/2810] Built Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+✔ [2732/2810] Built Mathlib.Tactic.Recall
+✔ [2733/2813] Built Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+✔ [2734/2813] Built Mathlib.Tactic.ProdAssoc
+✔ [2735/2813] Built Mathlib.Tactic.ReduceModChar.Ext
+✔ [2736/2813] Built Mathlib.Tactic.Replace
+✔ [2737/2815] Built Mathlib.MeasureTheory.Function.SimpleFuncDense
+✔ [2738/2815] Built Mathlib.Tactic.Polyrith
+✔ [2739/2815] Built Mathlib.Tactic.ReduceModChar
+✔ [2740/2822] Built Mathlib.Data.List.EditDistance.Defs
+✔ [2741/2822] Built Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+✔ [2742/2823] Built Mathlib.Lean.Thunk
+✔ [2743/2823] Built Batteries.Data.MLList.Heartbeats
+✔ [2744/2823] Built Mathlib.Data.List.EditDistance.Bounds
+✔ [2745/2823] Built Mathlib.Tactic.Sat.FromLRAT
+✔ [2746/2825] Built Mathlib.MeasureTheory.Integral.Lebesgue.Norm
+✔ [2747/2826] Built Mathlib.MeasureTheory.Integral.Lebesgue.Add
+✔ [2748/2826] Built Mathlib.Order.Estimator
+✔ [2749/2827] Built Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+✔ [2750/2827] Built ProofWidgets.Component.PenroseDiagram
+✔ [2751/2827] Built ProofWidgets.Presentation.Expr
+✔ [2752/2827] Built Mathlib.Tactic.Widget.GCongr
+✔ [2753/2829] Built Mathlib.MeasureTheory.Integral.Lebesgue.Map
+✔ [2754/2829] Built Mathlib.MeasureTheory.Integral.Lebesgue.Sub
+✔ [2755/2829] Built Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+✔ [2756/2829] Built Mathlib.Lean.GoalsLocation
+✔ [2757/2829] Built Mathlib.Data.List.EditDistance.Estimator
+✔ [2758/2829] Built Mathlib.Lean.Meta.KAbstractPositions
+✔ [2759/2829] Built Mathlib.MeasureTheory.Integral.MeanInequalities
+✔ [2760/2830] Built Mathlib.MeasureTheory.Function.Egorov
+✔ [2761/2830] Built Mathlib.Tactic.Widget.CommDiag
+✔ [2762/2833] Built Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+✔ [2763/2833] Built ProofWidgets.Component.Panel.Basic
+✔ [2764/2837] Built Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
+✔ [2765/2837] Built Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+✔ [2766/2837] Built Mathlib.Tactic.Widget.InteractiveUnfold
+✔ [2767/2837] Built ProofWidgets.Component.HtmlDisplay
+✔ [2768/2841] Built Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+✔ [2769/2841] Built Mathlib.MeasureTheory.Measure.GiryMonad
+✔ [2770/2841] Built Mathlib.MeasureTheory.Function.AEEqFun
+✔ [2771/2841] Built Mathlib.Data.Nat.Choose.Central
+✔ [2772/2841] Built Mathlib.Analysis.Calculus.FDeriv.Measurable
+✔ [2773/2841] Built Mathlib.MeasureTheory.Measure.Prod
+✔ [2774/2841] Built Mathlib.Tactic.Widget.StringDiagram
+✔ [2775/2841] Built Mathlib.MeasureTheory.Measure.WithDensity
+✔ [2776/2841] Built Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral
+✔ [2777/2850] Built Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+✔ [2778/2850] Built Mathlib.MeasureTheory.Function.StronglyMeasurable.Lemmas
+✔ [2779/2850] Built Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
+✔ [2780/2852] Built Mathlib.MeasureTheory.Group.Measure
+✔ [2781/2852] Built Mathlib.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
+✔ [2782/2852] Built Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
+✔ [2783/2855] Built Mathlib.MeasureTheory.Group.Prod
+✔ [2784/2855] Built Mathlib.MeasureTheory.Group.LIntegral
+✔ [2786/2856] Built Mathlib.MeasureTheory.Constructions.Pi
+✔ [2787/2856] Built Mathlib.MeasureTheory.Integral.Marginal
+✔ [2788/2856] Built Mathlib.MeasureTheory.Measure.Haar.Basic
+✔ [2789/2856] Built Mathlib.MeasureTheory.Function.LpSpace.Basic
+✔ [2790/2856] Built Mathlib.MeasureTheory.Measure.Haar.OfBasis
+✔ [2791/2856] Built Mathlib.MeasureTheory.Function.LpSpace.Complete
+✔ [2792/2856] Built Mathlib.MeasureTheory.Function.LpSpace.Indicator
+✔ [2793/2856] Built Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+✔ [2794/2856] Built Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+✔ [2795/2856] Built Mathlib.MeasureTheory.Function.LpOrder
+✔ [2796/2856] Built Mathlib.Analysis.BoxIntegral.Partition.Measure
+✔ [2797/2856] Built Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+✔ [2798/2856] Built Mathlib.Analysis.BoxIntegral.Basic
+✔ [2799/2856] Built Mathlib.MeasureTheory.Function.L1Space.Integrable
+✔ [2800/2856] Built Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+✔ [2801/2856] Built Mathlib.Analysis.BoxIntegral.DivergenceTheorem
+✔ [2802/2856] Built Mathlib.MeasureTheory.Function.L1Space.AEEqFun
+✔ [2803/2856] Built Mathlib.Data.MLList.BestFirst
+✔ [2804/2856] Built Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+✔ [2805/2856] Built Mathlib.MeasureTheory.Integral.IntegrableOn
+✔ [2806/2856] Built Mathlib.MeasureTheory.Function.LocallyIntegrable
+✔ [2807/2856] Built Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
+✔ [2808/2856] Built Mathlib.Tactic.RewriteSearch
+✔ [2809/2856] Built Mathlib.MeasureTheory.Integral.FinMeasAdditive
+✔ [2810/2856] Built Mathlib.MeasureTheory.Integral.SetToL1
+✔ [2811/2856] Built Mathlib.MeasureTheory.Integral.Bochner.L1
+✔ [2812/2856] Built Mathlib.MeasureTheory.Integral.Bochner.Basic
+✔ [2813/2856] Built Mathlib.MeasureTheory.Integral.Bochner.VitaliCaratheodory
+✔ [2814/2856] Built Mathlib.MeasureTheory.Integral.Bochner.Set
+✔ [2815/2856] Built Mathlib.MeasureTheory.Integral.Bochner.FundThmCalculus
+✔ [2816/2856] Built Mathlib.Analysis.BoxIntegral.Integrability
+✔ [2817/2856] Built Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+✔ [2818/2856] Built Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+✔ [2819/2856] Built Mathlib.MeasureTheory.Integral.DominatedConvergence
+✔ [2820/2856] Built Mathlib.MeasureTheory.Integral.Prod
+✔ [2821/2856] Built Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+✔ [2822/2856] Built Mathlib.Analysis.SpecialFunctions.NonIntegrable
+✔ [2823/2856] Built Mathlib.MeasureTheory.Integral.DivergenceTheorem
+✔ [2824/2856] Built Mathlib.MeasureTheory.Integral.CircleIntegral
+✔ [2825/2856] Built Mathlib.Analysis.Complex.CauchyIntegral
+✔ [2826/2856] Built Mathlib.Analysis.Complex.Liouville
+✔ [2827/2856] Built Mathlib.Analysis.Complex.Polynomial.Basic
+✔ [2828/2856] Built Mathlib.NumberTheory.LegendreSymbol.AddCharacter
+✔ [2829/2856] Built Mathlib.NumberTheory.GaussSum
+✔ [2830/2856] Built Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.GaussSum
+✔ [2831/2856] Built Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity
+✔ [2832/2856] Built Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
+✔ [2833/2856] Built Mathlib.Tactic.NormNum.LegendreSymbol
+✔ [2834/2856] Built Mathlib.Tactic
+ℹ [2835/2856] Built Aguilar.SubspaceCube
+info: /tmp/leanproj/Aguilar/SubspaceCube.lean:176:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/SubspaceCube.lean:177:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/SubspaceCube.lean:178:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2836/2856] Built Aguilar.HyperplaneCover
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:807:0: 'AguilarBinaryControllability.two_affine_hyperplane_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:808:0: 'AguilarBinaryControllability.two_affine_hyperplane_support_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:809:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:810:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:811:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/HyperplaneCover.lean:812:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2837/2856] Built Aguilar.SpectralKraft
+warning: /tmp/leanproj/Aguilar/SpectralKraft.lean:94:72: 'linarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: /tmp/leanproj/Aguilar/SpectralKraft.lean:372:0: 'AguilarBinaryControllability.unequal_mag_affine_le_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/SpectralKraft.lean:373:0: 'AguilarBinaryControllability.equal_mag_eigenvector_support_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/SpectralKraft.lean:374:0: 'AguilarBinaryControllability.twin_eigenvector_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/SpectralKraft.lean:375:0: 'AguilarBinaryControllability.at_most_two_twin_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/SpectralKraft.lean:376:0: 'AguilarBinaryControllability.sharp_spectral_kraft_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2838/2856] Built Aguilar.DoubleTwinR5
+info: /tmp/leanproj/Aguilar/DoubleTwinR5.lean:711:0: 'AguilarBinaryControllability.double_twin_case_A1_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/DoubleTwinR5.lean:712:0: 'AguilarBinaryControllability.double_twin_case_A2_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/DoubleTwinR5.lean:713:0: 'AguilarBinaryControllability.double_twin_r5_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2839/2856] Built Aguilar.EqualMagSlice
+info: /tmp/leanproj/Aguilar/EqualMagSlice.lean:804:0: 'AguilarBinaryControllability.boolCubeOn_weight_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/EqualMagSlice.lean:805:0: 'AguilarBinaryControllability.equal_mag_slice_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/EqualMagSlice.lean:806:0: 'AguilarBinaryControllability.affine_slice_density_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/EqualMagSlice.lean:807:0: 'AguilarBinaryControllability.equal_mag_overlap_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2840/2856] Built Aguilar.NoTwinR5Family1A
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:407:5: unused variable `hnot_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:594:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:682:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:779:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:804:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:805:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:821:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:824:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:827:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:846:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:849:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:852:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1A.lean:870:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [2841/2856] Built Aguilar.SingleTwinR5
+info: /tmp/leanproj/Aguilar/SingleTwinR5.lean:1234:0: 'AguilarBinaryControllability.single_twin_r5_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2842/2856] Built Aguilar.NoTwinR5
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:815:0: 'AguilarBinaryControllability.no_twin_tier_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:816:0: 'AguilarBinaryControllability.overlap_AA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:817:0: 'AguilarBinaryControllability.overlap_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:818:0: 'AguilarBinaryControllability.overlap_AC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:819:0: 'AguilarBinaryControllability.overlap_BB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:820:0: 'AguilarBinaryControllability.overlap_BC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:821:0: 'AguilarBinaryControllability.overlap_CC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:822:0: 'AguilarBinaryControllability.no_twin_all_tierD_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5.lean:823:0: 'AguilarBinaryControllability.no_twin_ABC_no_D_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2843/2856] Built Aguilar.HigherFactorMechanisms
+⚠ [2844/2856] Built Aguilar.NoTwinR5Part2
+warning: /tmp/leanproj/Aguilar/NoTwinR5Part2.lean:597:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Part2.lean:601:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: /tmp/leanproj/Aguilar/NoTwinR5Part2.lean:962:0: 'AguilarBinaryControllability.unequal_mag_supp6_le_15_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5Part2.lean:963:0: 'AguilarBinaryControllability.slice_inter_good_le_of_compl_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5Part2.lean:964:0: 'AguilarBinaryControllability.cond_density_equal_mag_tierD_lt_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/leanproj/Aguilar/NoTwinR5Part2.lean:965:0: 'AguilarBinaryControllability.cond_density_large_compl_lt_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2845/2856] Built Aguilar.NoTwinR5Family2A
+✔ [2846/2856] Built Aguilar.NoTwinR5Family2B
+⚠ [2847/2856] Built Aguilar.NoTwinR5Family2C
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:374:63: 'exact c4 (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:390:65: 'exact c4 (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:428:55: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:374:63: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:390:65: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:428:55: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:316:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:346:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2C.lean:378:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2848/2856] Built Aguilar.NoTwinR5Family2D
+✔ [2849/2856] Built Aguilar.NoTwinR5Family2E
+✔ [2850/2856] Built Aguilar.NoTwinR5Family2ECert
+✔ [2851/2856] Built Aguilar.NoTwinR5Family2F
+⚠ [2852/2856] Built Aguilar.NoTwinR5Family2G
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:453:5: unused variable `hne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:491:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:491:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:491:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:494:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:494:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:494:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:497:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:497:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:497:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:500:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:500:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:506:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:506:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:506:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:515:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:515:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:515:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:519:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:519:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:519:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:522:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:522:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:528:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:528:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:533:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:533:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:539:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:539:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:544:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:544:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:544:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:549:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:549:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:549:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:558:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:558:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:558:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:565:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:565:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:570:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:570:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:570:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:578:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:578:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:578:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:584:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:584:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:584:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:590:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:590:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:590:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:491:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:491:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:491:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:494:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:494:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:494:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:497:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:497:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:497:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:500:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:500:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:506:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:506:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:506:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:515:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:515:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:515:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:519:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:519:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:519:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:522:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:522:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:528:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:528:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:533:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:533:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:539:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:539:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:544:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:544:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:544:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:549:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:549:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:549:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:558:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:558:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:558:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:565:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:565:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:570:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:570:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:570:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:578:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:578:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:578:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:584:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:584:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:584:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:590:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:590:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:590:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family2G.lean:1438:10: 'all_goals try rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2853/2856] Built Aguilar.NoTwinR5Star
+✔ [2854/2856] Built Aguilar.NoTwinR5Family1B
+⚠ [2855/2856] Built Aguilar.NoTwinR5Family1
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:885:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:885:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:891:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:891:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1259:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1259:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1263:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1263:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1592:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1592:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1595:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/leanproj/Aguilar/NoTwinR5Family1.lean:1595:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2856/2856] Built Aguilar.FiveFactorTheorem
+Build completed successfully.

@@ -1,0 +1,6 @@
+2 max unequal-mag zero density 1/4 [-4  1]
+3 max unequal-mag zero density 1/4 [-4 -3  3]
+4 max unequal-mag zero density 1/4 [-4 -3  3  4]
+5 max unequal-mag zero density 1/4 [-4 -2  2  2  2]
+6 max unequal-mag zero density 15/64 [-4 -2 -2  2  2  2]
+7 max unequal-mag zero density 15/64 [-4 -2 -2  2  2  2  2]

@@ -1,0 +1,12 @@
+S anchor [ 1 -1 -1  0  0  0] cover: None
+S anchor [ 1 -1 -1  1  0  0] cover: None
+S anchor [ 1 -1  1 -1  0  0] cover: None
+S anchor [ 1 -1  1  0  0  0] cover: None
+S anchor [ 1  1 -1 -1  0  0] cover: None
+S anchor [ 1  1 -1  0  0  0] cover: None
+S anchor [ 2 -2 -2  0  0  0] cover: None
+S anchor [ 2 -2 -2  2  0  0] cover: None
+S anchor [ 2 -2  2 -2  0  0] cover: None
+S anchor [ 2 -2  2  0  0  0] cover: None
+S anchor [ 2  2 -2 -2  0  0] cover: None
+S anchor [ 2  2 -2  0  0  0] cover: None

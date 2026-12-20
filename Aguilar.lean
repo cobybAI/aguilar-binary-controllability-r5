@@ -1,0 +1,26 @@
+-- Root module: imports the whole development.
+import Aguilar.AtMostFiveFactors
+import Aguilar.DoubleTwinR5
+import Aguilar.EqualMagSlice
+import Aguilar.FiveFactorTheorem
+import Aguilar.HigherFactorMechanisms
+import Aguilar.HyperplaneCover
+import Aguilar.LittlewoodOffordOverlap
+import Aguilar.MainTheorem
+import Aguilar.NoTwinR5
+import Aguilar.NoTwinR5Family1
+import Aguilar.NoTwinR5Family1A
+import Aguilar.NoTwinR5Family1B
+import Aguilar.NoTwinR5Family2A
+import Aguilar.NoTwinR5Family2B
+import Aguilar.NoTwinR5Family2C
+import Aguilar.NoTwinR5Family2D
+import Aguilar.NoTwinR5Family2E
+import Aguilar.NoTwinR5Family2ECert
+import Aguilar.NoTwinR5Family2F
+import Aguilar.NoTwinR5Family2G
+import Aguilar.NoTwinR5Part2
+import Aguilar.NoTwinR5Star
+import Aguilar.SingleTwinR5
+import Aguilar.SpectralKraft
+import Aguilar.SubspaceCube

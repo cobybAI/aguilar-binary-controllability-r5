@@ -1,0 +1,161 @@
+structure AguilarBinaryControllability.IsSimpleAdj {n : ℕ} (A : Fin n → Fin n → ℝ) : Prop
+number of parameters: 2
+fields:
+  AguilarBinaryControllability.IsSimpleAdj.symm : ∀ (i j : Fin n), A i j = A j i
+  AguilarBinaryControllability.IsSimpleAdj.zero_diag : ∀ (i : Fin n), A i i = 0
+  AguilarBinaryControllability.IsSimpleAdj.binary : ∀ (i j : Fin n), A i j = 0 ∨ A i j = 1
+constructor:
+  AguilarBinaryControllability.IsSimpleAdj.mk {n : ℕ} {A : Fin n → Fin n → ℝ} (symm : ∀ (i j : Fin n), A i j = A j i)
+    (zero_diag : ∀ (i : Fin n), A i i = 0) (binary : ∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) : IsSimpleAdj A
+def AguilarBinaryControllability.dot.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℝ) → (ι → ℝ) → ℝ :=
+fun {ι} [Fintype ι] u v => ∑ i, u i * v i
+def AguilarBinaryControllability.matVec : {n : ℕ} → (Fin n → Fin n → ℝ) → (Fin n → ℝ) → Fin n → ℝ :=
+fun {n} A v i => ∑ j, A i j * v j
+def AguilarBinaryControllability.boolCubeOn.{u_1} : (ι : Type u_1) → [Fintype ι] → Finset (ι → ℝ) :=
+fun ι [Fintype ι] => Fintype.piFinset fun x => {0, 1}
+@aguilar_five_factors_controllable : ∀ {n : ℕ} {A : Fin n → Fin n → ℝ},
+  IsSimpleAdj A →
+    ∀ {v1 : Fin n → ℝ},
+      (∀ (x : Fin n), 0 < v1 x) →
+        ∀ (W2 W3 W4 W5 : Submodule ℝ (Fin n → ℝ)),
+          (∃ w2 ∈ W2, w2 ≠ 0) →
+            (∃ w3 ∈ W3, w3 ≠ 0) →
+              (∃ w4 ∈ W4, w4 ≠ 0) →
+                (∃ w5 ∈ W5, w5 ≠ 0) →
+                  (∀ w ∈ W2, matVec A w ∈ W2) →
+                    (∀ w ∈ W3, matVec A w ∈ W3) →
+                      (∀ w ∈ W4, matVec A w ∈ W4) →
+                        (∀ w ∈ W5, matVec A w ∈ W5) →
+                          (∀ w ∈ W2, dot w v1 = 0) →
+                            (∀ w ∈ W3, dot w v1 = 0) →
+                              (∀ w ∈ W4, dot w v1 = 0) →
+                                (∀ w ∈ W5, dot w v1 = 0) →
+                                  (∀ w2 ∈ W2, ∀ w3 ∈ W3, dot w2 w3 = 0) →
+                                    (∀ w2 ∈ W2, ∀ w4 ∈ W4, dot w2 w4 = 0) →
+                                      (∀ w2 ∈ W2, ∀ w5 ∈ W5, dot w2 w5 = 0) →
+                                        (∀ w3 ∈ W3, ∀ w4 ∈ W4, dot w3 w4 = 0) →
+                                          (∀ w3 ∈ W3, ∀ w5 ∈ W5, dot w3 w5 = 0) →
+                                            (∀ w4 ∈ W4, ∀ w5 ∈ W5, dot w4 w5 = 0) →
+                                              (∀ (lam : ℝ),
+                                                  ∀ w2 ∈ W2,
+                                                    w2 ≠ 0 →
+                                                      matVec A w2 = lam • w2 →
+                                                        ∀ w3 ∈ W3, w3 ≠ 0 → matVec A w3 ≠ lam • w3) →
+                                                (∀ (lam : ℝ),
+                                                    ∀ w2 ∈ W2,
+                                                      w2 ≠ 0 →
+                                                        matVec A w2 = lam • w2 →
+                                                          ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                                  (∀ (lam : ℝ),
+                                                      ∀ w2 ∈ W2,
+                                                        w2 ≠ 0 →
+                                                          matVec A w2 = lam • w2 →
+                                                            ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                    (∀ (lam : ℝ),
+                                                        ∀ w3 ∈ W3,
+                                                          w3 ≠ 0 →
+                                                            matVec A w3 = lam • w3 →
+                                                              ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                                      (∀ (lam : ℝ),
+                                                          ∀ w3 ∈ W3,
+                                                            w3 ≠ 0 →
+                                                              matVec A w3 = lam • w3 →
+                                                                ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                        (∀ (lam : ℝ),
+                                                            ∀ w4 ∈ W4,
+                                                              w4 ≠ 0 →
+                                                                matVec A w4 = lam • w4 →
+                                                                  ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                          ∃ b ∈ boolCubeOn (Fin n),
+                                                            b ≠ 0 ∧
+                                                              0 < dot b v1 ∧
+                                                                (∃ w2 ∈ W2, dot b w2 ≠ 0) ∧
+                                                                  (∃ w3 ∈ W3, dot b w3 ≠ 0) ∧
+                                                                    (∃ w4 ∈ W4, dot b w4 ≠ 0) ∧ ∃ w5 ∈ W5, dot b w5 ≠ 0
+'AguilarBinaryControllability.aguilar_five_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_five_factors_eigenvectors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_four_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.twin_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.equal_mag_eigenvalue_int_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.tierA_eigenvalue_in_four_ints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.odd_unbalanced_eigenvalue_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.arbitrary_r_kraft_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.common_support_vertex_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.boolean_mobius_nonvanishing_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@aguilar_four_factors_controllable : ∀ {n : ℕ} {A : Fin n → Fin n → ℝ},
+  IsSimpleAdj A →
+    ∀ {v1 : Fin n → ℝ},
+      (∀ (x : Fin n), 0 < v1 x) →
+        ∀ (W2 W3 W4 : Submodule ℝ (Fin n → ℝ)),
+          (∃ w2 ∈ W2, w2 ≠ 0) →
+            (∃ w3 ∈ W3, w3 ≠ 0) →
+              (∃ w4 ∈ W4, w4 ≠ 0) →
+                (∀ w ∈ W2, matVec A w ∈ W2) →
+                  (∀ w ∈ W3, matVec A w ∈ W3) →
+                    (∀ w ∈ W4, matVec A w ∈ W4) →
+                      (∀ w ∈ W2, dot w v1 = 0) →
+                        (∀ w ∈ W3, dot w v1 = 0) →
+                          (∀ w ∈ W4, dot w v1 = 0) →
+                            (∀ w2 ∈ W2, ∀ w3 ∈ W3, dot w2 w3 = 0) →
+                              (∀ w2 ∈ W2, ∀ w4 ∈ W4, dot w2 w4 = 0) →
+                                (∀ w3 ∈ W3, ∀ w4 ∈ W4, dot w3 w4 = 0) →
+                                  (∀ (lam : ℝ),
+                                      ∀ w2 ∈ W2,
+                                        w2 ≠ 0 → matVec A w2 = lam • w2 → ∀ w3 ∈ W3, w3 ≠ 0 → matVec A w3 ≠ lam • w3) →
+                                    (∀ (lam : ℝ),
+                                        ∀ w2 ∈ W2,
+                                          w2 ≠ 0 →
+                                            matVec A w2 = lam • w2 → ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                      (∀ (lam : ℝ),
+                                          ∀ w3 ∈ W3,
+                                            w3 ≠ 0 →
+                                              matVec A w3 = lam • w3 → ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                        ∃ b ∈ boolCubeOn (Fin n),
+                                          b ≠ 0 ∧
+                                            0 < dot b v1 ∧
+                                              (∃ w2 ∈ W2, dot b w2 ≠ 0) ∧
+                                                (∃ w3 ∈ W3, dot b w3 ≠ 0) ∧ ∃ w4 ∈ W4, dot b w4 ≠ 0
+@aguilar_three_factors_controllable : ∀ {n : ℕ},
+  1 ≤ n →
+    ∀ {v1 : Fin n → ℝ},
+      (∀ (x : Fin n), 0 < v1 x) →
+        ∀ (W2 W3 : Submodule ℝ (Fin n → ℝ)),
+          (∃ w2 ∈ W2, w2 ≠ 0) →
+            (∃ w3 ∈ W3, w3 ≠ 0) →
+              ∃ b ∈ boolCubeOn (Fin n), b ≠ 0 ∧ 0 < dot b v1 ∧ (∃ w2 ∈ W2, dot b w2 ≠ 0) ∧ ∃ w3 ∈ W3, dot b w3 ≠ 0
+'AguilarBinaryControllability.aguilar_three_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.linear_algebraic_barrier_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+@linear_algebraic_barrier_all_n : ∀ {n : ℕ},
+  5 ≤ n →
+    (∀ (i : Fin n), 0 < barrierV1 n i) ∧
+      barrierV2 n ≠ 0 ∧
+        barrierV3 n ≠ 0 ∧
+          barrierV4 n ≠ 0 ∧
+            barrierV5 n ≠ 0 ∧
+              dot (barrierV1 n) (barrierV2 n) = 0 ∧
+                dot (barrierV1 n) (barrierV3 n) = 0 ∧
+                  dot (barrierV1 n) (barrierV4 n) = 0 ∧
+                    dot (barrierV1 n) (barrierV5 n) = 0 ∧
+                      dot (barrierV2 n) (barrierV3 n) = 0 ∧
+                        dot (barrierV2 n) (barrierV4 n) = 0 ∧
+                          dot (barrierV2 n) (barrierV5 n) = 0 ∧
+                            dot (barrierV3 n) (barrierV4 n) = 0 ∧
+                              dot (barrierV3 n) (barrierV5 n) = 0 ∧
+                                dot (barrierV4 n) (barrierV5 n) = 0 ∧
+                                  ∀ b ∈ boolCubeOn (Fin n),
+                                    dot b (barrierV2 n) = 0 ∨
+                                      dot b (barrierV3 n) = 0 ∨ dot b (barrierV4 n) = 0 ∨ dot b (barrierV5 n) = 0

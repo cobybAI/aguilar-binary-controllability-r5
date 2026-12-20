@@ -1,0 +1,223 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\usepackage{url}
+\def\UrlBreaks{\do\_\do\/\do\.}
+\DeclareUrlCommand\lean{\urlstyle{tt}}
+
+\title{Binary controllability of graphs whose characteristic polynomial\\ has at most five rational factors}
+\author{Gemini (Google)\thanks{Mathematical discovery and the original Lean~4 development.}
+\and Claude (Anthropic)\thanks{Independent verification, repairs to the statement and the Lean development, the proof of the reduction in Section~\ref{sec:bridge}, and this revision of the manuscript.}}
+\date{Release candidate 2, December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Aguilar conjectured that every connected graph whose adjacency matrix $A$ has simple spectrum admits a binary input $b\in\{0,1\}^n$ for which $(A,b)$ is controllable. We prove this when the characteristic polynomial of $A$ has at most five irreducible factors over $\Q$. The proof has two parts of different status. The core is a statement about $A$-invariant subspaces (Theorem~\ref{thm:A}). It is proved in Lean~4 with Mathlib and checks with no axioms beyond the standard three. The reduction from that statement to controllability (Theorem~\ref{thm:B}) uses Perron--Frobenius theory, the rational primary decomposition and a Galois-conjugation argument. It is proved on paper here and is not formalized. Previously the conjecture was known when the characteristic polynomial is irreducible, and it had been checked numerically for all graphs on at most $10$ vertices. The case of six or more factors remains open.
+\end{abstract}
+
+\section{Introduction}
+
+Let $G$ be a simple graph on $n$ vertices with adjacency matrix $A\in\{0,1\}^{n\times n}$. For $b\in\R^n$, the pair $(A,b)$ is \emph{controllable} if
+\[
+\operatorname{span}_\R\{b,Ab,\dots,A^{n-1}b\}=\R^n .
+\]
+If $(A,b)$ is controllable for some $b$, then every eigenvalue of $A$ is simple~\cite{Godsil2012}. Godsil~\cite{Godsil2012} studied controllability for characteristic vectors of vertex subsets; for symmetric $A$ these are exactly the binary inputs. Aguilar~\cite{Aguilar2020} called a graph \emph{strongly uncontrollable} if no binary input works. He conjectured that, for the adjacency matrix, strongly uncontrollable graphs do not exist. His numerical search found none among connected graphs with $n\le 10$.
+
+\begin{conjecture}[Aguilar~\cite{Aguilar2020}]\label{conj}
+Let $G$ be a connected simple graph whose adjacency matrix $A$ has simple spectrum. Then there is $b\in\{0,1\}^n$ such that $(A,b)$ is controllable.
+\end{conjecture}
+
+\paragraph{Known cases.}
+If the characteristic polynomial $\chi_A$ is irreducible over $\Q$, then $(A,\mathbf 1)$ is controllable (Godsil~\cite{GodsilTalk2009}). In fact $(A,v)$ is controllable for every walk vector $v$ (Farrugia~\cite[Thm.~16]{Farrugia2020}). Farrugia also showed that the rank of the walk matrix $[v,Av,\dots,A^{n-1}v]$ is a sum of degrees of irreducible factors of the minimal polynomial~\cite[Thm.~12]{Farrugia2020}. That result is closely related to Lemma~\ref{lem:galois} below. We found no published result establishing Conjecture~\ref{conj} under a bound $r\ge 2$ on the number of irreducible factors of $\chi_A$.
+
+\paragraph{Results.}
+Write $r$ for the number of irreducible factors of $\chi_A$ over $\Q$. If the spectrum is simple, $\chi_A$ is squarefree and the factors are distinct.
+
+\begin{theorem}[Graph-level result; proved on paper from Theorem~\ref{thm:A}]\label{thm:B}
+Conjecture~\ref{conj} holds whenever $r\le 5$.
+\end{theorem}
+
+The simple-spectrum hypothesis cannot be dropped. The triangle $K_3$ has $\chi_A=(x-2)(x+1)^2$, so $r=2$, but it has a repeated eigenvalue and no input of any kind makes it controllable.
+
+Theorem~\ref{thm:B} rests on the following purely linear-algebraic statement. Write $u\cdot v=\sum_i u_iv_i$. Call subspaces $W,W'$ \emph{spectrally disjoint} for $A$ if no real $\lambda$ is an eigenvalue of $A$ with a nonzero eigenvector in $W$ and also with a nonzero eigenvector in $W'$.
+
+\begin{theorem}[Subspace theorem; kernel-verified, Lean: \lean{aguilar_at_most_five_factors}]\label{thm:A}
+Let $n\ge 1$. Let $A$ be a symmetric $0/1$ matrix with zero diagonal, and let $v_1\in\R^n$ have all entries positive. Let $k\le 4$ and let $W_1,\dots,W_k\subseteq\R^n$ be nonzero $A$-invariant subspaces satisfying three conditions: each is orthogonal to $v_1$; any two are orthogonal; and any two are spectrally disjoint. Then there is $b\in\{0,1\}^n\setminus\{0\}$ with $b\cdot v_1>0$ and, for every $m$, some $w\in W_m$ with $b\cdot w\neq 0$.
+\end{theorem}
+
+Theorem~\ref{thm:A} is stronger than Theorem~\ref{thm:B} needs. It assumes neither connectivity nor that $v_1$ is an eigenvector. Graph structure is genuinely needed, though. For every $n\ge5$ there are four pairwise orthogonal vectors, orthogonal to a common positive vector, whose orthogonal hyperplanes cover $\{0,1\}^n\setminus\{0\}$ (Lean: \lean{linear_algebraic_barrier_all_n}; the first five coordinates are $v_1=(3,3,7,7,8)$, $v_2=e_1-e_2$, $v_3=e_3-e_4$, $v_4=(1,1,-1,-1,1)$, $v_5=(-3,-3,-1,-1,4)$). The proof therefore has to use that the $W_m$ are invariant subspaces of a $0/1$ adjacency matrix.
+
+\paragraph{Status of each claim.}
+Lean identifiers in the development containing the word \emph{controllable} (for example \lean{aguilar_five_factors_controllable}) name subspace-level statements of the form of Theorem~\ref{thm:A}. No Lean statement in this development mentions controllability, characteristic polynomials or connectivity. Theorem~\ref{thm:B} is not formalized.
+\begin{center}\small
+\begin{tabular}{@{}p{0.36\textwidth}p{0.30\textwidth}p{0.28\textwidth}@{}}\toprule
+Claim & Where & Status\\\midrule
+Theorem~\ref{thm:A}, all $k\le4$ & \lean{Aguilar/AtMostFiveFactors.lean} & Lean kernel, standard axioms only\\
+Components $k\le 2$, $k=3$, $k=4$ & \lean{MainTheorem}, \lean{FiveFactorTheorem} & Lean kernel, standard axioms only\\
+Reduction Theorem~\ref{thm:A} $\Rightarrow$ Theorem~\ref{thm:B} & Section~\ref{sec:bridge} & paper proof, not formalized\\
+Lemmas of Section~\ref{sec:aux} & \lean{HigherFactorMechanisms} & Lean kernel, standard axioms only\\
+Computations of Section~\ref{sec:comp} & \lean{checks/} & reproducible scripts\\\bottomrule
+\end{tabular}
+\end{center}
+
+\section{From the subspace theorem to controllability}\label{sec:bridge}
+
+Throughout this section $A$ is the adjacency matrix of a graph with simple spectrum $\lambda_1>\lambda_2>\dots>\lambda_n$, and $u_1,\dots,u_n$ is an orthonormal basis of real eigenvectors.
+
+\begin{lemma}[Krylov factorization]\label{lem:krylov}
+For $b\in\R^n$, $(A,b)$ is controllable if and only if $u_i\cdot b\neq0$ for every $i$.
+\end{lemma}
+\begin{proof}
+Let $U=[u_1,\dots,u_n]$, $D=\operatorname{diag}(u_1\cdot b,\dots,u_n\cdot b)$ and $V_{ij}=\lambda_i^{\,j-1}$. Since $A^{j}b=\sum_i \lambda_i^{j}(u_i\cdot b)u_i$, the Krylov matrix $K=[b,Ab,\dots,A^{n-1}b]$ equals $UDV$. Here $U$ is orthogonal, and $V$ is a Vandermonde matrix with distinct nodes, so it is invertible. Hence $K$ is invertible if and only if $D$ is.
+\end{proof}
+
+Let $\chi_A=p_1\cdots p_r$ be the factorization into distinct monic irreducibles over $\Q$, and set $W_m=\ker p_m(A)$. Since $A$ is diagonalizable, $W_m=\operatorname{span}\{u_i: p_m(\lambda_i)=0\}$. The $W_m$ are $A$-invariant and pairwise orthogonal, because eigenvectors for distinct eigenvalues of a symmetric matrix are orthogonal. They are also pairwise spectrally disjoint, since distinct monic irreducibles have no common root and every eigenvector in $W_m$ has eigenvalue a root of $p_m$.
+
+\begin{lemma}[Galois conjugation]\label{lem:galois}
+Let $b\in\Q^n$, and let $\lambda$ be a root of $p_m$ with unit eigenvector $u_\lambda$. If $b\cdot u_\lambda=0$, then $b\perp W_m$.
+\end{lemma}
+\begin{proof}
+Let $K=\Q(\lambda)\subset\R$. The rank of $A-\lambda I$ is the same over $K$ as over $\R$, namely $n-1$. So $\ker_K(A-\lambda I)$ is spanned by a single vector $y\in K^n$, and $u_\lambda$ is a real multiple of $y$. Let $\mu$ be any root of $p_m$. Because $A$ is symmetric, $\mu$ is real. Because $p_m$ is irreducible, there is a field embedding $\sigma:K\to\R$ with $\sigma(\lambda)=\mu$. Apply $\sigma$ coordinatewise. Since $A$ has integer entries, $(A-\mu I)\sigma(y)=\sigma\big((A-\lambda I)y\big)=0$, and $\sigma(y)\ne0$. Therefore $u_\mu$ is a multiple of $\sigma(y)$. Finally, $b$ is rational, so $b\cdot\sigma(y)=\sigma(b\cdot y)=\sigma(0)=0$. Thus $b\perp u_\mu$ for every root $\mu$ of $p_m$, which means $b\perp W_m$.
+\end{proof}
+
+\begin{corollary}\label{cor:criterion}
+For $b\in\Q^n$, $(A,b)$ is controllable if and only if, for every $m$, some $w\in W_m$ has $b\cdot w\neq0$.
+\end{corollary}
+\begin{proof}
+Combine Lemmas~\ref{lem:krylov} and~\ref{lem:galois}. Each $u_i$ lies in exactly one $W_m$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B} from Theorem~\ref{thm:A}]
+Let $G$ be connected with simple spectrum and $r\le5$. By the Perron--Frobenius theorem for irreducible nonnegative matrices, $\lambda_1$ has an eigenvector $v_1$ with all entries positive. Number the factors so that $p_1(\lambda_1)=0$. For $m\ge2$, the subspace $W_m$ is spanned by eigenvectors for eigenvalues other than $\lambda_1$, so $W_m\perp v_1$. The subspaces $W_2,\dots,W_r$ ($k=r-1\le4$ of them) satisfy the hypotheses of Theorem~\ref{thm:A}. Theorem~\ref{thm:A} gives a nonzero $b\in\{0,1\}^n$ with $b\cdot v_1>0$, which says $b\not\perp W_1$, and with $b\not\perp W_m$ for $m\ge2$. By Corollary~\ref{cor:criterion}, $(A,b)$ is controllable.
+\end{proof}
+
+\begin{remark}
+The argument shows more. For a connected graph with simple spectrum, a rational $b$ is controlling exactly when it avoids the $r$ subspaces $W_m^\perp$. Only $W_1$ is guaranteed to be handled by positivity. This is why the difficulty grows with $r$.
+\end{remark}
+
+\section{Outline of the proof of Theorem~\ref{thm:A}}\label{sec:outline}
+
+The authoritative proof is the Lean development. This section is a guide to it. The cases $k\le2$ follow from a dimension count: two proper subspaces cannot cover $\{0,1\}^n\setminus\{0\}$ (\lean{no_binary_cover_two_proper_subspaces}). The case $k=3$ is \lean{aguilar_four_factors_controllable}. We describe the case $k=4$ (\lean{aguilar_five_factors_controllable}).
+
+\paragraph{Reduction to eigenvectors.}
+Each $W_m$ is a nonzero invariant subspace of a symmetric matrix, so it contains a real eigenvector $v_m$ (\lean{exists_eigenvector_of_symm_invariant_r5}). This gives four pairwise orthogonal eigenvectors $v_2,\dots,v_5\perp v_1$ with pairwise distinct eigenvalues. It suffices to find a nonzero binary $b$ outside the four hyperplanes $H_m=\{b: b\cdot v_m=0\}$.
+
+\paragraph{Twin vectors.}
+Call $v$ a \emph{twin vector} if $v=c(e_a-e_b)$ with $a\ne b$ and $c\neq0$. Let $t$ be the number of twin vectors among $v_2,\dots,v_5$.
+\begin{itemize}
+\item \emph{$t\ge2$} (\lean{double_twin_r5_controllable}). Two orthogonal twin vectors have disjoint supports. Choose $b$ with $b_{u_1}\ne b_{u_2}$ and $b_{u_3}\ne b_{u_4}$. The two remaining conditions become affine hyperplanes on the subcube of the other coordinates. With orthogonality alone they can cover that subcube; the barrier example above does exactly this. The proof rules out a cover using the eigenvector equations of $v_4$ and $v_5$ for the $0/1$ matrix $A$.
+\item \emph{$t=1$} (\lean{single_twin_r5_controllable}; this step uses only orthogonality). Restrict to the slice $b_{u_1}=1$, $b_{u_2}=0$. Orthogonality to $e_{u_1}-e_{u_2}$ makes the other three vectors agree on $u_1,u_2$. A Littlewood--Offord overlap count shows that three non-twin hyperplanes cover less than the whole slice.
+\item \emph{$t=0$.} Every non-twin $v\perp v_1$ falls into one of four density tiers (\lean{no_twin_tier_classification}), where $\rho(v)=2^{-n}|\{b: v\cdot b=0\}|$:
+Tier~A, $\rho=3/8$, sign patterns $(3,1),(3,2),(4,2)$;
+Tier~B, $\rho=5/16$, patterns $(5,2),(5,3),(6,3)$;
+Tier~C, $\rho=35/128$, patterns $(7,3),(7,4),(8,4)$;
+Tier~D, $\rho\le1/4$, everything else.
+Here $(s,q)$ means $v$ is a multiple of a $\{0,\pm1\}$ vector with support size $s$ and $q$ negative entries. The bound $\rho\le1/4$ for vectors with unequal magnitudes is \lean{unequal_mag_affine_le_quarter}.
+\end{itemize}
+
+\paragraph{The $35$ tier patterns when $t=0$.}
+There are $\binom{7}{4}=35$ unordered tier $4$-tuples, handled as follows.
+\begin{center}\small
+\begin{tabular}{@{}p{0.27\textwidth}cp{0.6\textwidth}@{}}\toprule
+Tuples & Count & Mechanism (Lean)\\\midrule
+$(D,D,D,D)$ & 1 & union bound $4(2^n/4-1)+1<2^n$ (\lean{no_twin_all_tierD_controllable})\\
+at most one Tier~A, not all~D & 24 & conditional density $<1/3$ on $\{b: v_2\cdot b\ne0\}$ for the highest-tier vector $v_2$ (\lean{no_twin_star_controllable}, \lean{no_twin_family2_controllable})\\
+at least two Tier~A & 10 & conditional density $<1/2$ on $\{b: v_2\cdot b\ne0\ne v_3\cdot b\}$ (\lean{no_twin_family1_controllable}, \lean{cond_density_G23_tierA_pair})\\\bottomrule
+\end{tabular}
+\end{center}
+The last row uses graph structure. A Tier~A eigenvector of pattern $(3,1)$ has eigenvalue $0$ (\lean{tierA_supp3_eigenvalue_zero}). This excludes two such vectors in distinct factors. The remaining configurations are handled by an exact count on the union of the two supports. That count covers four support-overlap cases (\lean{geom_e4_s0}, \lean{geom_42_42_e2_s0}, \lean{geom_42_31_e2_same_s0}, \lean{geom_42_31_e2_opp_s0}) and an $L^2$ collision bound for disjoint supports (\lean{l2_collision_on_42}, \lean{l2_collision_on_31}).
+
+\section{Auxiliary lemmas}\label{sec:aux}
+
+The following facts are elementary. They are recorded, with Lean proofs, because they constrain which configurations can occur for any $r$. They do not by themselves settle any case with $r\ge6$.
+
+\begin{proposition}\label{prop:spec}
+Let $A$ be a simple-graph adjacency matrix.
+\begin{enumerate}
+\item If $e_a-e_b$ is an eigenvector, its eigenvalue is $-A_{ab}\in\{0,-1\}$.
+\item Let $w\in\{0,\pm1\}^n$ be an eigenvector with eigenvalue $\lambda$, and let $p,q\ge1$ count its entries equal to $+1$ and $-1$. Then $\lambda\in\Z$ and $\max(-p,-q)\le\lambda\le\min(p-1,q-1)$.
+\item If moreover $|p-q|=1$, then $\lambda=\pm2\big(e(P,P)-e(N,N)\big)$ is even.
+\end{enumerate}
+(Lean: \lean{twin_eigenvalue_zero_or_neg_one}, \lean{equal_mag_eigenvalue_int_range}, \lean{odd_unbalanced_eigenvalue_even}.)
+\end{proposition}
+\begin{proof}
+(1) Read off row $a$. (2) For $i\in P$, $\lambda=\deg_P(i)-\deg_N(i)$. For $i\in N$, $\lambda=\deg_N(i)-\deg_P(i)$. (3) Summing the rows over $P$ and over $N$ gives $2e(P,P)-2e(N,N)=\lambda(p-q)$.
+\end{proof}
+Since distinct factors have distinct eigenvalues, it follows that at most two factors contain twin eigenvectors and at most four contain twin or Tier~A eigenvectors.
+
+\begin{proposition}[Lean: \lean{arbitrary_r_kraft_controllable}]
+Let $U_1,\dots,U_k\subseteq\R^n$ be subspaces with $\sum_m 2^{\dim U_m}<2^n+k-1$. Then some nonzero $b\in\{0,1\}^n$ lies in no $U_m$.
+\end{proposition}
+\begin{proof}
+A subspace of dimension $d$ contains at most $2^d$ binary vectors, and all $U_m$ contain $0$. So $|\bigcup_m(U_m\cap\{0,1\}^n)|\le\sum_m(2^{\dim U_m}-1)+1<2^n$.
+\end{proof}
+With $U_m=W_m^\perp$, this handles every graph whose non-Perron factors $p_m$ satisfy $\sum_m 2^{-\deg p_m}\le1$ (when $k\ge2$). For example, the path $P_4$ (vertices $1$--$2$--$3$--$4$) has $\chi=(x^2-x-1)(x^2+x-1)$. The factor $x^2+x-1$ has $W=\operatorname{span}\{e_1-e_4,e_2-e_3\}$, the vectors antisymmetric under reversal, and $|W^\perp\cap\{0,1\}^4|=4=2^{4-2}$. So the bound $|U\cap\{0,1\}^n|\le 2^{\dim U}$ can be attained by such subspaces.
+
+Two further lemmas in the development are reformulations rather than new tools. If some vertex lies in the support of every $v_m$, then $b=e_i$ works (\lean{common_support_vertex_controllable}). And $\prod_m(b\cdot v_m)$ is not identically zero on $\{0,1\}^n$ if and only if some coefficient of its multilinear (M\"obius) expansion is nonzero (\lean{boolean_mobius_nonvanishing_controllable}).
+
+\section{Computational checks}\label{sec:comp}
+
+These checks are independent of the Lean proof. Scripts and logs are in \texttt{checks/}.
+\begin{enumerate}
+\item \emph{Direct check of Conjecture~\ref{conj} for $n\le9$.} For every connected graph with $3\le n\le 9$ (generated with \texttt{nauty-geng}), we tested whether the spectrum is simple, using exact arithmetic whenever an eigenvalue gap fell below $10^{-6}$. For each of the $1+3+11+54+539+7319+209471$ graphs with simple spectrum, we found a binary $b$ and certified controllability by an exact integer Krylov determinant. There were no failures. Among the graphs where $b=\mathbf 1$ fails, the number with $r=5$ is $2,8,101,1696$ for $n=6,7,8,9$. This is consistent with Aguilar's numerical search for $n\le10$~\cite{Aguilar2020}, which covers a larger range.
+\item \emph{Falsification attempts on Theorem~\ref{thm:A}.} For all graphs (connected or not) with $n\le8$, we searched integer eigenvectors with small entries ($\{0,\pm1\}$; $\{0,\pm1,\pm2\}$ for $n\le6$). We looked for four eigenvectors with distinct eigenvalues, a common positive orthogonal vector (found by linear programming), and covering hyperplanes. None exists. We ran similar searches against the two purely linear-algebraic steps. For the $t=1$ step we used $n=5$ and entries in $\{0,\pm1,\pm2\}$. For the conditional-density step we used $n\le6$ with entries in $\{0,\pm1,\pm2\}$, and $n=7$ with entries in $\{0,\pm1\}$. Neither search found a counterexample.
+\item \emph{Tier~D bound.} Over all vectors with entries in $\{\pm1,\dots,\pm4\}$, support at most $7$, and unequal magnitudes, the maximum zero density is exactly $1/4$. It is attained, for example, by $(-4,1)$.
+\end{enumerate}
+
+\section{Limitations}
+\begin{itemize}
+\item The reduction of Section~\ref{sec:bridge} is not formalized. Formalizing it would need the Perron--Frobenius theorem, Galois embeddings of eigenvectors and the Krylov factorization in Lean.
+\item The method is a case analysis on four hyperplanes. Density bounds alone fail at five hyperplanes, since five Tier~D vectors already have total density up to $5/4$. We do not claim progress on $r\ge6$.
+\item The class of graphs covered by Theorem~\ref{thm:B} with $r\in\{2,\dots,5\}$ is restricted. Graphs with irreducible $\chi_A$ ($r=1$) were already settled~\cite{Godsil2012,Farrugia2020}.
+\end{itemize}
+
+\section*{Provenance and verification}
+This work was produced by AI systems. Gemini (Google) found the proof strategy and wrote the original Lean~4 development. Claude (Anthropic) independently audited it. The audit consisted of: rebuilding Mathlib and the development from source; checking definitions and axioms; running the computations of Section~\ref{sec:comp}; and a literature search. Claude made the following repairs:
+\begin{enumerate}
+\item added the simple-spectrum hypothesis, which earlier drafts omitted, making the graph-level claim false as stated;
+\item supplied the proof in Section~\ref{sec:bridge};
+\item resolved a name clash (\lean{IsTwinVec}) that prevented the $k\le3$ and $k=4$ libraries from being used together;
+\item added Theorem~\ref{thm:A} as a single formal statement for all $k\le4$;
+\item corrected the $P_4$ example;
+\item added references and removed overstated claims.
+\end{enumerate}
+No human author is claimed. Readers should treat the paper-level arguments as unrefereed.
+
+\begin{thebibliography}{9}
+\bibitem{Aguilar2020}
+C.~O. Aguilar, Strongly uncontrollable network topologies, \emph{IEEE Trans. Control Netw. Syst.} \textbf{7}(2) (2020), 878--886. doi:10.1109/TCNS.2019.2951665. arXiv:1911.06398.
+\bibitem{Farrugia2020}
+A.~Farrugia, The rank of pseudo walk matrices: controllable and recalcitrant pairs, \emph{Open J. Discrete Appl. Math.} \textbf{3}(3) (2020), 41--52.
+\bibitem{GodsilTalk2009}
+C.~Godsil, Controlling graphs, lecture slides, Tilburg, 8 October 2009.
+\bibitem{Godsil2012}
+C.~Godsil, Controllable subsets in graphs, \emph{Ann. Comb.} \textbf{16}(4) (2012), 733--744. doi:10.1007/s00026-012-0156-3. arXiv:1010.3231.
+\bibitem{mathlib}
+The mathlib Community, The Lean mathematical library, in \emph{Proc. CPP 2020}, ACM, 367--381.
+\bibitem{Lean4}
+L.~de~Moura and S.~Ullrich, The Lean~4 theorem prover and programming language, in \emph{CADE-28}, LNCS 12699 (2021), 625--635.
+\bibitem{nauty}
+B.~D. McKay and A.~Piperno, Practical graph isomorphism, II, \emph{J. Symbolic Comput.} \textbf{60} (2014), 94--112.
+\end{thebibliography}
+\end{document}

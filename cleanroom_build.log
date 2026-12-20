@@ -1,0 +1,1067 @@
+=== Stage 1: lake build + Verify on the unpacked RC1 archive (dependencies freshly cloned from lake-manifest.json) ===
+Sat Dec 19 18:00:58 UTC 2026
+ℹ [2837/2863] Built Aguilar.SubspaceCube
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SubspaceCube.lean:176:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SubspaceCube.lean:177:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SubspaceCube.lean:178:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2838/2863] Built Aguilar.HyperplaneCover
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:807:0: 'AguilarBinaryControllability.two_affine_hyperplane_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:808:0: 'AguilarBinaryControllability.two_affine_hyperplane_support_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:809:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:810:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:811:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:812:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2839/2863] Built Aguilar.SpectralKraft
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:94:72: 'linarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:372:0: 'AguilarBinaryControllability.unequal_mag_affine_le_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:373:0: 'AguilarBinaryControllability.equal_mag_eigenvector_support_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:374:0: 'AguilarBinaryControllability.twin_eigenvector_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:375:0: 'AguilarBinaryControllability.at_most_two_twin_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:376:0: 'AguilarBinaryControllability.sharp_spectral_kraft_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2840/2863] Built Aguilar.DoubleTwinR5
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/DoubleTwinR5.lean:711:0: 'AguilarBinaryControllability.double_twin_case_A1_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/DoubleTwinR5.lean:712:0: 'AguilarBinaryControllability.double_twin_case_A2_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/DoubleTwinR5.lean:713:0: 'AguilarBinaryControllability.double_twin_r5_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2841/2863] Built Aguilar.EqualMagSlice
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:804:0: 'AguilarBinaryControllability.boolCubeOn_weight_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:805:0: 'AguilarBinaryControllability.equal_mag_slice_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:806:0: 'AguilarBinaryControllability.affine_slice_density_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:807:0: 'AguilarBinaryControllability.equal_mag_overlap_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2842/2863] Built Aguilar.NoTwinR5Family1A
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:407:5: unused variable `hnot_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:594:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:682:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:779:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:804:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:805:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:821:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:824:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:827:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:846:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:849:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:852:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:870:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [2843/2863] Built Aguilar.SingleTwinR5
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SingleTwinR5.lean:1234:0: 'AguilarBinaryControllability.single_twin_r5_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2844/2863] Built Aguilar.NoTwinR5
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:815:0: 'AguilarBinaryControllability.no_twin_tier_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:816:0: 'AguilarBinaryControllability.overlap_AA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:817:0: 'AguilarBinaryControllability.overlap_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:818:0: 'AguilarBinaryControllability.overlap_AC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:819:0: 'AguilarBinaryControllability.overlap_BB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:820:0: 'AguilarBinaryControllability.overlap_BC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:821:0: 'AguilarBinaryControllability.overlap_CC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:822:0: 'AguilarBinaryControllability.no_twin_all_tierD_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:823:0: 'AguilarBinaryControllability.no_twin_ABC_no_D_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2845/2863] Built Aguilar.HigherFactorMechanisms
+⚠ [2846/2863] Built Aguilar.NoTwinR5Part2
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:597:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:601:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:962:0: 'AguilarBinaryControllability.unequal_mag_supp6_le_15_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:963:0: 'AguilarBinaryControllability.slice_inter_good_le_of_compl_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:964:0: 'AguilarBinaryControllability.cond_density_equal_mag_tierD_lt_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:965:0: 'AguilarBinaryControllability.cond_density_large_compl_lt_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2847/2863] Built Aguilar.NoTwinR5Family2A
+✔ [2848/2863] Built Aguilar.NoTwinR5Family2B
+ℹ [2849/2863] Built Aguilar.LittlewoodOffordOverlap
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1867:0: 'AguilarBinaryControllability.card_hyperplane_eq_subset_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1868:0: 'AguilarBinaryControllability.card_subset_sum_zero_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1869:0: 'AguilarBinaryControllability.choose_middle_le_five_sixteenths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1870:0: 'AguilarBinaryControllability.littlewood_offord_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1871:0: 'AguilarBinaryControllability.orthogonal_overlap_ge_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1872:0: 'AguilarBinaryControllability.no_twin_three_hyperplane_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2850/2863] Built Aguilar.MainTheorem
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:535:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:536:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:537:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:538:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:539:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:540:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:541:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:542:0: 'AguilarBinaryControllability.littlewood_offord_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:543:0: 'AguilarBinaryControllability.orthogonal_overlap_ge_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:544:0: 'AguilarBinaryControllability.no_twin_three_hyperplane_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:545:0: 'AguilarBinaryControllability.exists_eigenvector_of_symm_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:548:0: 'AguilarBinaryControllability.aguilar_three_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:549:0: 'AguilarBinaryControllability.aguilar_four_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:550:0: 'AguilarBinaryControllability.linear_algebraic_barrier_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2851/2863] Built Aguilar.NoTwinR5Family2C
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:374:63: 'exact c4 (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:390:65: 'exact c4 (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:428:55: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:374:63: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:390:65: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:428:55: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:316:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:346:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:378:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2852/2863] Built Aguilar.NoTwinR5Family2D
+✔ [2853/2863] Built Aguilar.NoTwinR5Family2E
+✔ [2854/2863] Built Aguilar.NoTwinR5Family2ECert
+✔ [2855/2863] Built Aguilar.NoTwinR5Family2F
+⚠ [2856/2863] Built Aguilar.NoTwinR5Family2G
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:453:5: unused variable `hne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:1438:10: 'all_goals try rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2857/2863] Built Aguilar.NoTwinR5Star
+✔ [2858/2863] Built Aguilar.NoTwinR5Family1B
+⚠ [2859/2863] Built Aguilar.NoTwinR5Family1
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:885:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:885:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:891:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:891:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1259:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1259:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1263:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1263:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1592:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1592:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1595:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1595:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2860/2863] Built Aguilar.FiveFactorTheorem
+ℹ [2861/2863] Built Aguilar.AtMostFiveFactors
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/AtMostFiveFactors.lean:55:0: 'AguilarBinaryControllability.aguilar_at_most_five_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2862/2863] Built Aguilar
+Build completed successfully.
+BUILD_EXIT=0
+structure AguilarBinaryControllability.IsSimpleAdj {n : ℕ} (A : Fin n → Fin n → ℝ) : Prop
+number of parameters: 2
+fields:
+  AguilarBinaryControllability.IsSimpleAdj.symm : ∀ (i j : Fin n), A i j = A j i
+  AguilarBinaryControllability.IsSimpleAdj.zero_diag : ∀ (i : Fin n), A i i = 0
+  AguilarBinaryControllability.IsSimpleAdj.binary : ∀ (i j : Fin n), A i j = 0 ∨ A i j = 1
+constructor:
+  AguilarBinaryControllability.IsSimpleAdj.mk {n : ℕ} {A : Fin n → Fin n → ℝ} (symm : ∀ (i j : Fin n), A i j = A j i)
+    (zero_diag : ∀ (i : Fin n), A i i = 0) (binary : ∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) : IsSimpleAdj A
+def AguilarBinaryControllability.dot.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℝ) → (ι → ℝ) → ℝ :=
+fun {ι} [Fintype ι] u v => ∑ i, u i * v i
+def AguilarBinaryControllability.matVec : {n : ℕ} → (Fin n → Fin n → ℝ) → (Fin n → ℝ) → Fin n → ℝ :=
+fun {n} A v i => ∑ j, A i j * v j
+def AguilarBinaryControllability.boolCubeOn.{u_1} : (ι : Type u_1) → [Fintype ι] → Finset (ι → ℝ) :=
+fun ι [Fintype ι] => Fintype.piFinset fun x => {0, 1}
+@aguilar_at_most_five_factors : ∀ {n k : ℕ},
+  1 ≤ n →
+    k ≤ 4 →
+      ∀ {A : Fin n → Fin n → ℝ},
+        IsSimpleAdj A →
+          ∀ {v1 : Fin n → ℝ},
+            (∀ (x : Fin n), 0 < v1 x) →
+              ∀ (W : Fin k → Submodule ℝ (Fin n → ℝ)),
+                (∀ (m : Fin k), ∃ w ∈ W m, w ≠ 0) →
+                  (∀ (m : Fin k), ∀ w ∈ W m, matVec A w ∈ W m) →
+                    (∀ (m : Fin k), ∀ w ∈ W m, dot w v1 = 0) →
+                      (∀ (i j : Fin k), i ≠ j → ∀ wi ∈ W i, ∀ wj ∈ W j, dot wi wj = 0) →
+                        (∀ (i j : Fin k),
+                            i ≠ j →
+                              ∀ (lam : ℝ),
+                                ∀ wi ∈ W i,
+                                  wi ≠ 0 → matVec A wi = lam • wi → ∀ wj ∈ W j, wj ≠ 0 → matVec A wj ≠ lam • wj) →
+                          ∃ b ∈ boolCubeOn (Fin n), b ≠ 0 ∧ 0 < dot b v1 ∧ ∀ (m : Fin k), ∃ w ∈ W m, dot b w ≠ 0
+'AguilarBinaryControllability.aguilar_at_most_five_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+@aguilar_five_factors_controllable : ∀ {n : ℕ} {A : Fin n → Fin n → ℝ},
+  IsSimpleAdj A →
+    ∀ {v1 : Fin n → ℝ},
+      (∀ (x : Fin n), 0 < v1 x) →
+        ∀ (W2 W3 W4 W5 : Submodule ℝ (Fin n → ℝ)),
+          (∃ w2 ∈ W2, w2 ≠ 0) →
+            (∃ w3 ∈ W3, w3 ≠ 0) →
+              (∃ w4 ∈ W4, w4 ≠ 0) →
+                (∃ w5 ∈ W5, w5 ≠ 0) →
+                  (∀ w ∈ W2, matVec A w ∈ W2) →
+                    (∀ w ∈ W3, matVec A w ∈ W3) →
+                      (∀ w ∈ W4, matVec A w ∈ W4) →
+                        (∀ w ∈ W5, matVec A w ∈ W5) →
+                          (∀ w ∈ W2, dot w v1 = 0) →
+                            (∀ w ∈ W3, dot w v1 = 0) →
+                              (∀ w ∈ W4, dot w v1 = 0) →
+                                (∀ w ∈ W5, dot w v1 = 0) →
+                                  (∀ w2 ∈ W2, ∀ w3 ∈ W3, dot w2 w3 = 0) →
+                                    (∀ w2 ∈ W2, ∀ w4 ∈ W4, dot w2 w4 = 0) →
+                                      (∀ w2 ∈ W2, ∀ w5 ∈ W5, dot w2 w5 = 0) →
+                                        (∀ w3 ∈ W3, ∀ w4 ∈ W4, dot w3 w4 = 0) →
+                                          (∀ w3 ∈ W3, ∀ w5 ∈ W5, dot w3 w5 = 0) →
+                                            (∀ w4 ∈ W4, ∀ w5 ∈ W5, dot w4 w5 = 0) →
+                                              (∀ (lam : ℝ),
+                                                  ∀ w2 ∈ W2,
+                                                    w2 ≠ 0 →
+                                                      matVec A w2 = lam • w2 →
+                                                        ∀ w3 ∈ W3, w3 ≠ 0 → matVec A w3 ≠ lam • w3) →
+                                                (∀ (lam : ℝ),
+                                                    ∀ w2 ∈ W2,
+                                                      w2 ≠ 0 →
+                                                        matVec A w2 = lam • w2 →
+                                                          ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                                  (∀ (lam : ℝ),
+                                                      ∀ w2 ∈ W2,
+                                                        w2 ≠ 0 →
+                                                          matVec A w2 = lam • w2 →
+                                                            ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                    (∀ (lam : ℝ),
+                                                        ∀ w3 ∈ W3,
+                                                          w3 ≠ 0 →
+                                                            matVec A w3 = lam • w3 →
+                                                              ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                                      (∀ (lam : ℝ),
+                                                          ∀ w3 ∈ W3,
+                                                            w3 ≠ 0 →
+                                                              matVec A w3 = lam • w3 →
+                                                                ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                        (∀ (lam : ℝ),
+                                                            ∀ w4 ∈ W4,
+                                                              w4 ≠ 0 →
+                                                                matVec A w4 = lam • w4 →
+                                                                  ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                          ∃ b ∈ boolCubeOn (Fin n),
+                                                            b ≠ 0 ∧
+                                                              0 < dot b v1 ∧
+                                                                (∃ w2 ∈ W2, dot b w2 ≠ 0) ∧
+                                                                  (∃ w3 ∈ W3, dot b w3 ≠ 0) ∧
+                                                                    (∃ w4 ∈ W4, dot b w4 ≠ 0) ∧ ∃ w5 ∈ W5, dot b w5 ≠ 0
+'AguilarBinaryControllability.aguilar_five_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_five_factors_eigenvectors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_four_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_three_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.twin_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.equal_mag_eigenvalue_int_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.tierA_eigenvalue_in_four_ints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.odd_unbalanced_eigenvalue_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.arbitrary_r_kraft_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.common_support_vertex_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.boolean_mobius_nonvanishing_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+VERIFY_EXIT=0
+Sat Dec 19 18:12:52 UTC 2026
+
+=== Stage 2: incremental rebuild after RC2 edits (docstring/comment changes in AtMostFiveFactors.lean and Verify.lean only) ===
+Sat Dec 19 18:13:31 UTC 2026
+ℹ [2812/2863] Replayed Aguilar.SubspaceCube
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SubspaceCube.lean:176:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SubspaceCube.lean:177:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SubspaceCube.lean:178:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2813/2863] Replayed Aguilar.HyperplaneCover
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:807:0: 'AguilarBinaryControllability.two_affine_hyperplane_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:808:0: 'AguilarBinaryControllability.two_affine_hyperplane_support_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:809:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:810:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:811:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/HyperplaneCover.lean:812:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2814/2863] Replayed Aguilar.SpectralKraft
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:94:72: 'linarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:372:0: 'AguilarBinaryControllability.unequal_mag_affine_le_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:373:0: 'AguilarBinaryControllability.equal_mag_eigenvector_support_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:374:0: 'AguilarBinaryControllability.twin_eigenvector_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:375:0: 'AguilarBinaryControllability.at_most_two_twin_eigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SpectralKraft.lean:376:0: 'AguilarBinaryControllability.sharp_spectral_kraft_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2815/2863] Replayed Aguilar.DoubleTwinR5
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/DoubleTwinR5.lean:711:0: 'AguilarBinaryControllability.double_twin_case_A1_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/DoubleTwinR5.lean:712:0: 'AguilarBinaryControllability.double_twin_case_A2_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/DoubleTwinR5.lean:713:0: 'AguilarBinaryControllability.double_twin_r5_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2817/2863] Replayed Aguilar.EqualMagSlice
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:804:0: 'AguilarBinaryControllability.boolCubeOn_weight_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:805:0: 'AguilarBinaryControllability.equal_mag_slice_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:806:0: 'AguilarBinaryControllability.affine_slice_density_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/EqualMagSlice.lean:807:0: 'AguilarBinaryControllability.equal_mag_overlap_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2818/2863] Replayed Aguilar.SingleTwinR5
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/SingleTwinR5.lean:1234:0: 'AguilarBinaryControllability.single_twin_r5_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2819/2863] Replayed Aguilar.NoTwinR5
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:815:0: 'AguilarBinaryControllability.no_twin_tier_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:816:0: 'AguilarBinaryControllability.overlap_AA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:817:0: 'AguilarBinaryControllability.overlap_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:818:0: 'AguilarBinaryControllability.overlap_AC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:819:0: 'AguilarBinaryControllability.overlap_BB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:820:0: 'AguilarBinaryControllability.overlap_BC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:821:0: 'AguilarBinaryControllability.overlap_CC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:822:0: 'AguilarBinaryControllability.no_twin_all_tierD_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5.lean:823:0: 'AguilarBinaryControllability.no_twin_ABC_no_D_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2820/2863] Replayed Aguilar.NoTwinR5Part2
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:597:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:601:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:962:0: 'AguilarBinaryControllability.unequal_mag_supp6_le_15_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:963:0: 'AguilarBinaryControllability.slice_inter_good_le_of_compl_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:964:0: 'AguilarBinaryControllability.cond_density_equal_mag_tierD_lt_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Part2.lean:965:0: 'AguilarBinaryControllability.cond_density_large_compl_lt_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2823/2863] Replayed Aguilar.NoTwinR5Family2C
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:374:63: 'exact c4 (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:390:65: 'exact c4 (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:428:55: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:374:63: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:390:65: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:428:55: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:316:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:346:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2C.lean:378:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2828/2863] Replayed Aguilar.NoTwinR5Family2G
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:453:5: unused variable `hne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:43: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:68: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:94: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:39: 'exact hb (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:64: 'exact hne (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:90: 'exact hsum (by linarith)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:491:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:494:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:497:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:500:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:506:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:515:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:519:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:522:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:528:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:533:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:539:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:544:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:549:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:558:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:565:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:570:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:578:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:43: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:584:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:39: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:64: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:590:90: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family2G.lean:1438:10: 'all_goals try rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2830/2863] Replayed Aguilar.NoTwinR5Family1A
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:407:5: unused variable `hnot_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:594:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:682:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:779:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:804:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:805:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:821:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:824:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:827:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:846:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:849:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:852:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1A.lean:870:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2832/2863] Replayed Aguilar.NoTwinR5Family1
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:885:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:885:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:891:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:891:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1259:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1259:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1263:91: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1263:136: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1592:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1592:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1595:90: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/NoTwinR5Family1.lean:1595:135: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [2858/2863] Replayed Aguilar.LittlewoodOffordOverlap
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1867:0: 'AguilarBinaryControllability.card_hyperplane_eq_subset_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1868:0: 'AguilarBinaryControllability.card_subset_sum_zero_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1869:0: 'AguilarBinaryControllability.choose_middle_le_five_sixteenths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1870:0: 'AguilarBinaryControllability.littlewood_offord_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1871:0: 'AguilarBinaryControllability.orthogonal_overlap_ge_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/LittlewoodOffordOverlap.lean:1872:0: 'AguilarBinaryControllability.no_twin_three_hyperplane_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2859/2863] Replayed Aguilar.MainTheorem
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:535:0: 'AguilarBinaryControllability.card_subspace_inter_bool_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:536:0: 'AguilarBinaryControllability.galois_kraft_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:537:0: 'AguilarBinaryControllability.no_binary_cover_two_proper_subspaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:538:0: 'AguilarBinaryControllability.two_affine_hyperplane_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:539:0: 'AguilarBinaryControllability.no_twin_balance_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:540:0: 'AguilarBinaryControllability.no_support3_mixed_nonzero_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:541:0: 'AguilarBinaryControllability.twin_slice_r_le_4_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:542:0: 'AguilarBinaryControllability.littlewood_offord_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:543:0: 'AguilarBinaryControllability.orthogonal_overlap_ge_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:544:0: 'AguilarBinaryControllability.no_twin_three_hyperplane_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:545:0: 'AguilarBinaryControllability.exists_eigenvector_of_symm_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:548:0: 'AguilarBinaryControllability.aguilar_three_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:549:0: 'AguilarBinaryControllability.aguilar_four_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/MainTheorem.lean:550:0: 'AguilarBinaryControllability.linear_algebraic_barrier_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2861/2863] Built Aguilar.AtMostFiveFactors
+info: /tmp/repro/aguilar-r5-binary-controllability/Aguilar/AtMostFiveFactors.lean:62:0: 'AguilarBinaryControllability.aguilar_at_most_five_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2862/2863] Built Aguilar
+Build completed successfully.
+BUILD_EXIT=0
+structure AguilarBinaryControllability.IsSimpleAdj {n : ℕ} (A : Fin n → Fin n → ℝ) : Prop
+number of parameters: 2
+fields:
+  AguilarBinaryControllability.IsSimpleAdj.symm : ∀ (i j : Fin n), A i j = A j i
+  AguilarBinaryControllability.IsSimpleAdj.zero_diag : ∀ (i : Fin n), A i i = 0
+  AguilarBinaryControllability.IsSimpleAdj.binary : ∀ (i j : Fin n), A i j = 0 ∨ A i j = 1
+constructor:
+  AguilarBinaryControllability.IsSimpleAdj.mk {n : ℕ} {A : Fin n → Fin n → ℝ} (symm : ∀ (i j : Fin n), A i j = A j i)
+    (zero_diag : ∀ (i : Fin n), A i i = 0) (binary : ∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) : IsSimpleAdj A
+def AguilarBinaryControllability.dot.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℝ) → (ι → ℝ) → ℝ :=
+fun {ι} [Fintype ι] u v => ∑ i, u i * v i
+def AguilarBinaryControllability.matVec : {n : ℕ} → (Fin n → Fin n → ℝ) → (Fin n → ℝ) → Fin n → ℝ :=
+fun {n} A v i => ∑ j, A i j * v j
+def AguilarBinaryControllability.boolCubeOn.{u_1} : (ι : Type u_1) → [Fintype ι] → Finset (ι → ℝ) :=
+fun ι [Fintype ι] => Fintype.piFinset fun x => {0, 1}
+@aguilar_at_most_five_factors : ∀ {n k : ℕ},
+  1 ≤ n →
+    k ≤ 4 →
+      ∀ {A : Fin n → Fin n → ℝ},
+        IsSimpleAdj A →
+          ∀ {v1 : Fin n → ℝ},
+            (∀ (x : Fin n), 0 < v1 x) →
+              ∀ (W : Fin k → Submodule ℝ (Fin n → ℝ)),
+                (∀ (m : Fin k), ∃ w ∈ W m, w ≠ 0) →
+                  (∀ (m : Fin k), ∀ w ∈ W m, matVec A w ∈ W m) →
+                    (∀ (m : Fin k), ∀ w ∈ W m, dot w v1 = 0) →
+                      (∀ (i j : Fin k), i ≠ j → ∀ wi ∈ W i, ∀ wj ∈ W j, dot wi wj = 0) →
+                        (∀ (i j : Fin k),
+                            i ≠ j →
+                              ∀ (lam : ℝ),
+                                ∀ wi ∈ W i,
+                                  wi ≠ 0 → matVec A wi = lam • wi → ∀ wj ∈ W j, wj ≠ 0 → matVec A wj ≠ lam • wj) →
+                          ∃ b ∈ boolCubeOn (Fin n), b ≠ 0 ∧ 0 < dot b v1 ∧ ∀ (m : Fin k), ∃ w ∈ W m, dot b w ≠ 0
+'AguilarBinaryControllability.aguilar_at_most_five_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+@aguilar_five_factors_controllable : ∀ {n : ℕ} {A : Fin n → Fin n → ℝ},
+  IsSimpleAdj A →
+    ∀ {v1 : Fin n → ℝ},
+      (∀ (x : Fin n), 0 < v1 x) →
+        ∀ (W2 W3 W4 W5 : Submodule ℝ (Fin n → ℝ)),
+          (∃ w2 ∈ W2, w2 ≠ 0) →
+            (∃ w3 ∈ W3, w3 ≠ 0) →
+              (∃ w4 ∈ W4, w4 ≠ 0) →
+                (∃ w5 ∈ W5, w5 ≠ 0) →
+                  (∀ w ∈ W2, matVec A w ∈ W2) →
+                    (∀ w ∈ W3, matVec A w ∈ W3) →
+                      (∀ w ∈ W4, matVec A w ∈ W4) →
+                        (∀ w ∈ W5, matVec A w ∈ W5) →
+                          (∀ w ∈ W2, dot w v1 = 0) →
+                            (∀ w ∈ W3, dot w v1 = 0) →
+                              (∀ w ∈ W4, dot w v1 = 0) →
+                                (∀ w ∈ W5, dot w v1 = 0) →
+                                  (∀ w2 ∈ W2, ∀ w3 ∈ W3, dot w2 w3 = 0) →
+                                    (∀ w2 ∈ W2, ∀ w4 ∈ W4, dot w2 w4 = 0) →
+                                      (∀ w2 ∈ W2, ∀ w5 ∈ W5, dot w2 w5 = 0) →
+                                        (∀ w3 ∈ W3, ∀ w4 ∈ W4, dot w3 w4 = 0) →
+                                          (∀ w3 ∈ W3, ∀ w5 ∈ W5, dot w3 w5 = 0) →
+                                            (∀ w4 ∈ W4, ∀ w5 ∈ W5, dot w4 w5 = 0) →
+                                              (∀ (lam : ℝ),
+                                                  ∀ w2 ∈ W2,
+                                                    w2 ≠ 0 →
+                                                      matVec A w2 = lam • w2 →
+                                                        ∀ w3 ∈ W3, w3 ≠ 0 → matVec A w3 ≠ lam • w3) →
+                                                (∀ (lam : ℝ),
+                                                    ∀ w2 ∈ W2,
+                                                      w2 ≠ 0 →
+                                                        matVec A w2 = lam • w2 →
+                                                          ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                                  (∀ (lam : ℝ),
+                                                      ∀ w2 ∈ W2,
+                                                        w2 ≠ 0 →
+                                                          matVec A w2 = lam • w2 →
+                                                            ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                    (∀ (lam : ℝ),
+                                                        ∀ w3 ∈ W3,
+                                                          w3 ≠ 0 →
+                                                            matVec A w3 = lam • w3 →
+                                                              ∀ w4 ∈ W4, w4 ≠ 0 → matVec A w4 ≠ lam • w4) →
+                                                      (∀ (lam : ℝ),
+                                                          ∀ w3 ∈ W3,
+                                                            w3 ≠ 0 →
+                                                              matVec A w3 = lam • w3 →
+                                                                ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                        (∀ (lam : ℝ),
+                                                            ∀ w4 ∈ W4,
+                                                              w4 ≠ 0 →
+                                                                matVec A w4 = lam • w4 →
+                                                                  ∀ w5 ∈ W5, w5 ≠ 0 → matVec A w5 ≠ lam • w5) →
+                                                          ∃ b ∈ boolCubeOn (Fin n),
+                                                            b ≠ 0 ∧
+                                                              0 < dot b v1 ∧
+                                                                (∃ w2 ∈ W2, dot b w2 ≠ 0) ∧
+                                                                  (∃ w3 ∈ W3, dot b w3 ≠ 0) ∧
+                                                                    (∃ w4 ∈ W4, dot b w4 ≠ 0) ∧ ∃ w5 ∈ W5, dot b w5 ≠ 0
+'AguilarBinaryControllability.aguilar_five_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_five_factors_eigenvectors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_four_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.aguilar_three_factors_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.twin_eigenvalue_zero_or_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.equal_mag_eigenvalue_int_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.tierA_eigenvalue_in_four_ints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.odd_unbalanced_eigenvalue_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.arbitrary_r_kraft_controllable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AguilarBinaryControllability.common_support_vertex_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AguilarBinaryControllability.boolean_mobius_nonvanishing_controllable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+VERIFY_EXIT=0
+Sat Dec 19 18:13:53 UTC 2026

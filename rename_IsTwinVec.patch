@@ -1,0 +1,63 @@
+--- /tmp/agz/Aguilar/LittlewoodOffordOverlap.lean	2026-12-18 03:39:24.966578201 +0000
++++ /tmp/leanproj/Aguilar/LittlewoodOffordOverlap.lean	2026-12-18 05:08:17.278776391 +0000
+@@ -39,7 +39,7 @@
+     ∃ c : ℝ, c ≠ 0 ∧ v = c • (stdBasis i + stdBasis j - stdBasis k)
+ 
+ /-- A twin-pair vector proportional to `e_i - e_j` for `i ≠ j`. -/
+-def IsTwinVec {n : ℕ} (v : Fin n → ℝ) : Prop :=
++def IsTwinVecLO {n : ℕ} (v : Fin n → ℝ) : Prop :=
+   ∃ i j : Fin n, i ≠ j ∧ ∃ c : ℝ, c ≠ 0 ∧ v = c • (stdBasis i - stdBasis j)
+ 
+ /-! ### Exact Factorization of Hyperplane Sections on `{0, 1}^n` -/
+@@ -664,7 +664,7 @@
+ either `16 * |v^⊥ ∩ {0,1}^n| ≤ 5 * 2^n`, OR
+ (`8 * |v^⊥ ∩ {0,1}^n| = 3 * 2^n` and `IsType4Balanced v ∨ IsType3Mixed v`). -/
+ theorem littlewood_offord_classification {n : ℕ} {v1 v : Fin n → ℝ}
+-    (hv1 : ∀ x, 0 < v1 x) (hv : v ≠ 0) (horth : dot v v1 = 0) (hnot_twin : ¬ IsTwinVec v) :
++    (hv1 : ∀ x, 0 < v1 x) (hv : v ≠ 0) (horth : dot v v1 = 0) (hnot_twin : ¬ IsTwinVecLO v) :
+     16 * ((boolCubeOn (Fin n)).filter (fun b => dot b v = 0)).card ≤ 5 * 2 ^ n ∨
+     (8 * ((boolCubeOn (Fin n)).filter (fun b => dot b v = 0)).card = 3 * 2 ^ n ∧
+       (IsType4Balanced v ∨ IsType3Mixed v)) := by
+@@ -1768,7 +1768,7 @@
+     (hv2 : v2 ≠ 0) (hv3 : v3 ≠ 0) (hv4 : v4 ≠ 0)
+     (h12 : dot v2 v1 = 0) (h13 : dot v3 v1 = 0) (h14 : dot v4 v1 = 0)
+     (h23 : dot v2 v3 = 0) (h24 : dot v2 v4 = 0) (h34 : dot v3 v4 = 0)
+-    (hnt2 : ¬ IsTwinVec v2) (hnt3 : ¬ IsTwinVec v3) (hnt4 : ¬ IsTwinVec v4) :
++    (hnt2 : ¬ IsTwinVecLO v2) (hnt3 : ¬ IsTwinVecLO v3) (hnt4 : ¬ IsTwinVecLO v4) :
+     ∃ b ∈ boolCubeOn (Fin n), b ≠ 0 ∧ dot b v2 ≠ 0 ∧ dot b v3 ≠ 0 ∧ dot b v4 ≠ 0 := by
+   let A2 := (boolCubeOn (Fin n)).filter (fun b => dot b v2 = 0)
+   let A3 := (boolCubeOn (Fin n)).filter (fun b => dot b v3 = 0)
+--- /tmp/agz/Aguilar/MainTheorem.lean	2026-12-18 03:39:24.967026186 +0000
++++ /tmp/leanproj/Aguilar/MainTheorem.lean	2026-12-18 05:08:17.280013056 +0000
+@@ -262,7 +262,7 @@
+             ∀ wb ∈ Vb, wb ≠ 0 → matVec A wb ≠ lam • wb) →
+         (∀ lam : ℝ, ∀ wa ∈ Va, wa ≠ 0 → matVec A wa = lam • wa →
+             ∀ wc ∈ Vc, wc ≠ 0 → matVec A wc ≠ lam • wc) →
+-        ∀ va ∈ Va, va ≠ 0 → (∃ lam : ℝ, matVec A va = lam • va) → IsTwinVec va →
++        ∀ va ∈ Va, va ≠ 0 → (∃ lam : ℝ, matVec A va = lam • va) → IsTwinVecLO va →
+         ∃ b ∈ boolCubeOn (Fin n), b ≠ 0 ∧
+           (∃ wa ∈ Va, dot b wa ≠ 0) ∧ (∃ wb ∈ Vb, dot b wb ≠ 0) ∧ (∃ wc ∈ Vc, dot b wc ≠ 0) := by
+     intro Va Vb Vc hVb_ne hVc_ne hinvb hinvc h1b h1c hab hac hsab hsac va hvaW hva_ne ⟨lama, hva_eig⟩ htw
+@@ -338,11 +338,11 @@
+     exact twin_slice_r_le_4_contradiction hA hv1 hu heig_tw Vb Vc hVb_ne hVc_ne
+       hinvb hinvc h1b h1c hbtw hctw hno_b hno_c hcov
+   -- Step 2: Case split on whether any of v2, v3, v4 is a twin-pair vector
+-  by_cases htw2 : IsTwinVec v2
++  by_cases htw2 : IsTwinVecLO v2
+   · rcases htwin_case W2 W3 W4 hW3_ne hW4_ne hinv3 hinv4 h13 h14 h23 h24 hspec23 hspec24
+         v2 hv2W hv2_ne ⟨lam2, hv2_eig⟩ htw2 with ⟨b, hb, hb0, hw2, hw3, hw4⟩
+     exact ⟨b, hb, hb0, hpos_v1 b hb hb0, hw2, hw3, hw4⟩
+-  · by_cases htw3 : IsTwinVec v3
++  · by_cases htw3 : IsTwinVecLO v3
+     · have h32 : ∀ w3 ∈ W3, ∀ w2 ∈ W2, dot w3 w2 = 0 := fun w3 hw3 w2 hw2 => by
+         rw [dot_comm_local]; exact h23 w2 hw2 w3 hw3
+       have hspec32 : ∀ lam : ℝ, ∀ w3 ∈ W3, w3 ≠ 0 → matVec A w3 = lam • w3 →
+@@ -351,7 +351,7 @@
+       rcases htwin_case W3 W2 W4 hW2_ne hW4_ne hinv2 hinv4 h12 h14 h32 h34 hspec32 hspec34
+           v3 hv3W hv3_ne ⟨lam3, hv3_eig⟩ htw3 with ⟨b, hb, hb0, hw3, hw2, hw4⟩
+       exact ⟨b, hb, hb0, hpos_v1 b hb hb0, hw2, hw3, hw4⟩
+-    · by_cases htw4 : IsTwinVec v4
++    · by_cases htw4 : IsTwinVecLO v4
+       · have h42 : ∀ w4 ∈ W4, ∀ w2 ∈ W2, dot w4 w2 = 0 := fun w4 hw4 w2 hw2 => by
+           rw [dot_comm_local]; exact h24 w2 hw2 w4 hw4
+         have h43 : ∀ w4 ∈ W4, ∀ w3 ∈ W3, dot w4 w3 = 0 := fun w4 hw4 w3 hw3 => by
